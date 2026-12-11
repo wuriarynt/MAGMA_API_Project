@@ -1,0 +1,39 @@
+{
+    "gunung_api": "Bromo",
+    "kode": "BRO",
+    "periode": {
+        "mulai": "2025-01-01",
+        "akhir": "2026-12-10"
+    },
+    "total_data": 1,
+    "total_halaman": 1,
+    "halaman_terunduh": 1,
+    "data": [
+        {
+            "id": "530200da-e9fb-4aa5-b6a7-1757af194fe6",
+            "code_ga": "BRO",
+            "nama_gunung_api": "Bromo",
+            "latitude": -7.942,
+            "longitude": 112.95,
+            "elevation": 2329.0,
+            "local_date": "2026-11-05",
+            "local_time": "17:11",
+            "local_datetime": "2026-11-05 17:11:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2026-11-05T10:11:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_BRO20261105173503.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "1. Masyarakat di sekitar G. Bromo dan pengunjung/wisatawan/ pendaki tidak memasuki kawasan dalam radius 1 km dari kawah aktif G. Bromo.\n2. Masyarakat di sekitar G. Bromo, pedagang, wisatawan, pendaki, dan pengelola wisata G. Bromo agar mewaspadai terjadinya letusan freatik yang bersifat tiba - tiba dan tanpa didahului oleh gejala-gejala vulkanik yang jelas.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Bromo,Jawa Timur pada hari Kamis, 05 November 2026, pukul 17:11 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 2829.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tipis hingga tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 46.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 23.0 mm dan durasi 46.0 detik."
+            },
+            "pelapor": "Budi Marwanto",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/530200da-e9fb-4aa5-b6a7-1757af194fe6/detail",
+                "description": "Telah terjadi erupsi G. Bromo,Jawa Timur pada hari Kamis, 05 November 2026, pukul 17:11 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 2829.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tipis hingga tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 23.0 mm dan durasi sementara +/- 46.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_BRO20261105173503.png"
+            }
+        }
+    ]
+}

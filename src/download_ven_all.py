@@ -20,7 +20,10 @@ with open(DATA_DIR / "ven_coverage.json", "r", encoding="utf-8") as file:
     volcanoes = json.load(file)
 
 # Hanya ambil gunung dengan total data lebih dari 0
-volcanoes = [v for v in volcanoes if v["total_data"] > 0]
+volcanoes = [
+    v for v in volcanoes
+    if v["total_data"] > 0 and v["code"] != "IBU"
+]
 
 print(f"Jumlah gunung yang akan diunduh: {len(volcanoes)}")
 print(f"Total catatan berdasarkan pemeriksaan: {sum(v['total_data'] for v in volcanoes)}")

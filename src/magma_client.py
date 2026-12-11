@@ -45,10 +45,14 @@ def login_magma():
         "expired_at": result["expired_at"]
     }
 
-    TOKEN_FILE.write_text(
+    temp_file = TOKEN_FILE.with_suffix(".tmp")
+
+    temp_file.write_text(
         json.dumps(token_data, indent=4),
         encoding="utf-8"
     )
+
+    temp_file.replace(TOKEN_FILE)
 
     return token_data
 
@@ -82,31 +86,34 @@ def is_token_valid(token_data):
         return False
 
 
+
 def get_token():
     """Menggunakan token tersimpan jika masih berlaku."""
 
-    if TOKEN_FILE.exists():
-        try:
-            token_data = json.loads(
-                TOKEN_FILE.read_text(encoding="utf-8")
-            )
-
-            if is_token_valid(token_data):
-                return token_data["token"]
-
-        except (json.JSONDecodeError, OSError):
-            raise RuntimeError(
-                "File token tidak dapat dibaca. Periksa file .token.json."
-            )
-
+    if not TOKEN_FILE.exists():
         raise RuntimeError(
-            "Token tersimpan sudah kedaluwarsa. "
-            "Jangan login ulang sebelum memastikan batas login API."
+            "File token tidak ditemukan. "
+            "Login harus dilakukan secara manual setelah memastikan "
+            "batas login MAGMA API."
         )
 
-    return login_magma()["token"]
+    try:
+        token_data = json.loads(
+            TOKEN_FILE.read_text(encoding="utf-8")
+        )
 
+    except (json.JSONDecodeError, OSError):
+        raise RuntimeError(
+            "File token tidak dapat dibaca. Periksa file .token.json."
+        )
 
+    if is_token_valid(token_data):
+        return token_data["token"]
+
+    raise RuntimeError(
+        "Token tersimpan sudah kedaluwarsa. "
+        "Pastikan batas login API sebelum melakukan login kembali."
+    )
 
 def get_data(endpoint, params=None, use_cache=False, ttl_minutes=60):
     """Mengambil data MAGMA API dengan dukungan cache."""

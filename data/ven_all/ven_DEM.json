@@ -1,0 +1,221 @@
+{
+    "gunung_api": "Dempo",
+    "kode": "DEM",
+    "periode": {
+        "mulai": "2025-01-01",
+        "akhir": "2026-12-10"
+    },
+    "total_data": 8,
+    "total_halaman": 1,
+    "halaman_terunduh": 1,
+    "data": [
+        {
+            "id": "9addfedd-2996-4be2-8b7f-7854c7a8a73d",
+            "code_ga": "DEM",
+            "nama_gunung_api": "Dempo",
+            "latitude": -4.03,
+            "longitude": 103.13,
+            "elevation": 3173.0,
+            "local_date": "2026-06-12",
+            "local_time": "07:47",
+            "local_datetime": "2026-06-12 07:47:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2026-06-12T00:47:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DEM20260612080049.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Agar masyarakat, pengunjung/wisatawan tidak mendekati dan bermalam (camping) di pusat aktivitas kawah Marapi - G. Dempo dalam radius 1 km, serta arah bukaan kawah sejauh 2 km ke sektor barat laut- utara, mengingat kawah sebagai pusat letusan dan gas-gas vulkanik yang dapat membahayakan bagi kehidupan.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Dempo,Sumatera Selatan pada hari Jumat, 12 Juni 2026, pukul 07:47 WIB dengan tinggi kolom abu teramati ± 50 m di atas puncak (± 3223.0 m di atas permukaan laut). Kolom abu teramati berwarna putih dengan intensitas tipis ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 67.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 30.0 mm dan durasi 67.0 detik."
+            },
+            "pelapor": "Megian Nugraha",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/9addfedd-2996-4be2-8b7f-7854c7a8a73d/detail",
+                "description": "Telah terjadi erupsi G. Dempo,Sumatera Selatan pada hari Jumat, 12 Juni 2026, pukul 07:47 WIB dengan tinggi kolom abu teramati ± 50 m di atas puncak (± 3223.0 m di atas permukaan laut). Kolom abu teramati berwarna putih dengan intensitas tipis ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 67.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DEM20260612080049.png"
+            }
+        },
+        {
+            "id": "ba4a22c1-4ab2-42b8-8ccb-a21452a2ec43",
+            "code_ga": "DEM",
+            "nama_gunung_api": "Dempo",
+            "latitude": -4.03,
+            "longitude": 103.13,
+            "elevation": 3173.0,
+            "local_date": "2026-04-15",
+            "local_time": "23:45",
+            "local_datetime": "2026-04-15 23:45:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2026-04-15T16:45:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DEM20260415120505.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Agar masyarakat, pengunjung/wisatawan tidak mendekati dan bermalam (camping) di pusat aktivitas kawah Marapi - G. Dempo dalam radius 1 km, serta arah bukaan kawah sejauh 2 km ke sektor utara, mengingat kawah sebagai pusat letusan dan gas-gas vulkanik yang dapat membahayakan bagi kehidupan.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Dempo,Sumatera Selatan pada hari Rabu, 15 April 2026, pukul 23:45 WIB dengan tinggi kolom abu teramati ± 3500 m di atas puncak (± 6673.0 m di atas permukaan laut). Kolom abu teramati berwarna putih dengan intensitas sedang ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 829.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 30.0 mm dan durasi 829.0 detik."
+            },
+            "pelapor": "Megian Nugraha",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/ba4a22c1-4ab2-42b8-8ccb-a21452a2ec43/detail",
+                "description": "Telah terjadi erupsi G. Dempo,Sumatera Selatan pada hari Rabu, 15 April 2026, pukul 23:45 WIB dengan tinggi kolom abu teramati ± 3500 m di atas puncak (± 6673.0 m di atas permukaan laut). Kolom abu teramati berwarna putih dengan intensitas sedang ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 829.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DEM20260415120505.png"
+            }
+        },
+        {
+            "id": "b1bad143-2d8b-4ad3-8391-1a16e4265e22",
+            "code_ga": "DEM",
+            "nama_gunung_api": "Dempo",
+            "latitude": -4.03,
+            "longitude": 103.13,
+            "elevation": 3173.0,
+            "local_date": "2026-04-07",
+            "local_time": "01:39",
+            "local_datetime": "2026-04-07 01:39:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2026-04-06T18:39:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DEM20260407045526.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Agar masyarakat, pengunjung/wisatawan tidak mendekati dan bermalam (camping) di pusat aktivitas kawah Marapi - G. Dempo dalam radius 1 km, serta arah bukaan kawah sejauh 2 km ke sektor utara, mengingat kawah sebagai pusat letusan dan gas-gas vulkanik yang dapat membahayakan bagi kehidupan.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Dempo,Sumatera Selatan pada hari Selasa, 07 April 2026, pukul 01:39 WIB dengan tinggi kolom abu teramati ± 2500 m di atas puncak (± 5673.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 176.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 30.0 mm dan durasi 176.0 detik."
+            },
+            "pelapor": "Wiwit Jlian, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/b1bad143-2d8b-4ad3-8391-1a16e4265e22/detail",
+                "description": "Telah terjadi erupsi G. Dempo,Sumatera Selatan pada hari Selasa, 07 April 2026, pukul 01:39 WIB dengan tinggi kolom abu teramati ± 2500 m di atas puncak (± 5673.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 176.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DEM20260407045526.png"
+            }
+        },
+        {
+            "id": "08ffbf48-e94f-47c1-ad89-aea6b6ecfd65",
+            "code_ga": "DEM",
+            "nama_gunung_api": "Dempo",
+            "latitude": -4.03,
+            "longitude": 103.13,
+            "elevation": 3173.0,
+            "local_date": "2025-08-29",
+            "local_time": "13:38",
+            "local_datetime": "2025-08-29 13:38:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-08-29T06:38:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DEM20250829140418.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Agar masyarakat, pengunjung/wisatawan tidak mendekati dan bermalam (camping) di pusat aktivitas kawah Marapi - G. Dempo dalam radius 1 km, serta arah bukaan kawah sejauh 2 km ke sektor utara, mengingat kawah sebagai pusat letusan dan gas-gas vulkanik yang dapat membahayakan bagi kehidupan.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Dempo,Sumatera Selatan pada hari Jumat, 29 Agustus 2025, pukul 13:38 WIB dengan tinggi kolom abu teramati ± 100 m di atas puncak (± 3273.0 m di atas permukaan laut). Kolom abu teramati berwarna putih dengan intensitas tipis ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 116.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 30.0 mm dan durasi 116.0 detik."
+            },
+            "pelapor": "Megian Nugraha",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/08ffbf48-e94f-47c1-ad89-aea6b6ecfd65/detail",
+                "description": "Telah terjadi erupsi G. Dempo,Sumatera Selatan pada hari Jumat, 29 Agustus 2025, pukul 13:38 WIB dengan tinggi kolom abu teramati ± 100 m di atas puncak (± 3273.0 m di atas permukaan laut). Kolom abu teramati berwarna putih dengan intensitas tipis ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 116.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DEM20250829140418.png"
+            }
+        },
+        {
+            "id": "eeb79a14-713a-42f8-a8a5-bd0dadc89c3b",
+            "code_ga": "DEM",
+            "nama_gunung_api": "Dempo",
+            "latitude": -4.03,
+            "longitude": 103.13,
+            "elevation": 3173.0,
+            "local_date": "2025-08-19",
+            "local_time": "07:48",
+            "local_datetime": "2025-08-19 07:48:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-08-19T00:48:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DEM20250819075217.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Agar masyarakat, pengunjung/wisatawan tidak mendekati dan bermalam (camping) di pusat aktivitas kawah Marapi - G. Dempo dalam radius 1 km, serta arah bukaan kawah sejauh 2 km ke sektor utara, mengingat kawah sebagai pusat letusan dan gas-gas vulkanik yang dapat membahayakan bagi kehidupan.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Dempo,Sumatera Selatan pada hari Selasa, 19 Agustus 2025, pukul 07:48 WIB dengan tinggi kolom abu teramati ± 1300 m di atas puncak (± 4473.0 m di atas permukaan laut). Kolom abu teramati berwarna putih dengan intensitas tebal ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 112.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 30.0 mm dan durasi 112.0 detik."
+            },
+            "pelapor": "Wiwit Jlian, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/eeb79a14-713a-42f8-a8a5-bd0dadc89c3b/detail",
+                "description": "Telah terjadi erupsi G. Dempo,Sumatera Selatan pada hari Selasa, 19 Agustus 2025, pukul 07:48 WIB dengan tinggi kolom abu teramati ± 1300 m di atas puncak (± 4473.0 m di atas permukaan laut). Kolom abu teramati berwarna putih dengan intensitas tebal ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 112.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DEM20250819075217.png"
+            }
+        },
+        {
+            "id": "7096e686-7399-4584-bf2c-bbdfce573940",
+            "code_ga": "DEM",
+            "nama_gunung_api": "Dempo",
+            "latitude": -4.03,
+            "longitude": 103.13,
+            "elevation": 3173.0,
+            "local_date": "2025-08-07",
+            "local_time": "21:38",
+            "local_datetime": "2025-08-07 21:38:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-08-07T14:38:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DEM20250807223119.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Agar masyarakat, pengunjung/wisatawan tidak mendekati dan bermalam (camping) di pusat aktivitas kawah Marapi - G. Dempo dalam radius 1 km, serta arah bukaan kawah sejauh 2 km ke sektor utara, mengingat kawah sebagai pusat letusan dan gas-gas vulkanik yang dapat membahayakan bagi kehidupan.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Dempo,Sumatera Selatan pada hari Kamis, 07 Agustus 2025, pukul 21:38 WIB dengan tinggi kolom abu teramati ± 1200 m di atas puncak (± 4373.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 239.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 30.0 mm dan durasi 239.0 detik."
+            },
+            "pelapor": "Wiwit Jlian, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/7096e686-7399-4584-bf2c-bbdfce573940/detail",
+                "description": "Telah terjadi erupsi G. Dempo,Sumatera Selatan pada hari Kamis, 07 Agustus 2025, pukul 21:38 WIB dengan tinggi kolom abu teramati ± 1200 m di atas puncak (± 4373.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 30.0 mm dan durasi sementara +/- 239.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DEM20250807223119.png"
+            }
+        },
+        {
+            "id": "3a1ff675-694b-4623-afcc-d74ea246dc5c",
+            "code_ga": "DEM",
+            "nama_gunung_api": "Dempo",
+            "latitude": -4.03,
+            "longitude": 103.13,
+            "elevation": 3173.0,
+            "local_date": "2025-02-02",
+            "local_time": "09:52",
+            "local_datetime": "2025-02-02 09:52:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-02-02T02:52:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DEM20250202110815.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Agar masyarakat, pengunjung/wisatawan tidak mendekati dan bermalam (camping) di pusat aktivitas kawah Marapi - G. Dempo dalam radius 1 km, serta arah bukaan kawah sejauh 2 km ke sektor utara, mengingat kawah sebagai pusat letusan dan gas-gas vulkanik yang dapat membahayakan bagi kehidupan.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Dempo,Sumatera Selatan pada hari Minggu, 02 Februari 2025, pukul 09:52 WIB dengan tinggi kolom abu teramati ± 50 m di atas puncak (± 3223.0 m di atas permukaan laut). Kolom abu teramati berwarna putih dengan intensitas sedang ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 24.0 mm dan durasi sementara +/- 27.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 24.0 mm dan durasi 27.0 detik."
+            },
+            "pelapor": "Megian Nugraha",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/3a1ff675-694b-4623-afcc-d74ea246dc5c/detail",
+                "description": "Telah terjadi erupsi G. Dempo,Sumatera Selatan pada hari Minggu, 02 Februari 2025, pukul 09:52 WIB dengan tinggi kolom abu teramati ± 50 m di atas puncak (± 3223.0 m di atas permukaan laut). Kolom abu teramati berwarna putih dengan intensitas sedang ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 24.0 mm dan durasi sementara +/- 27.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DEM20250202110815.png"
+            }
+        },
+        {
+            "id": "a2575b66-7f37-4759-a829-07b3afd879c8",
+            "code_ga": "DEM",
+            "nama_gunung_api": "Dempo",
+            "latitude": -4.03,
+            "longitude": 103.13,
+            "elevation": 3173.0,
+            "local_date": "2025-01-12",
+            "local_time": "06:05",
+            "local_datetime": "2025-01-12 06:05:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-01-11T23:05:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_DEM20250112062218.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Agar masyarakat, pengunjung/wisatawan tidak mendekati dan bermalam (camping) di pusat aktivitas kawah Marapi - G. Dempo dalam radius 1 km, serta arah bukaan kawah sejauh 2 km ke sektor utara, mengingat kawah sebagai pusat letusan dan gas-gas vulkanik yang dapat membahayakan bagi kehidupan.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Dempo,Sumatera Selatan pada hari Minggu, 12 Januari 2025, pukul 06:05 WIB dengan tinggi kolom abu teramati ± 20 m di atas puncak (± 3193.0 m di atas permukaan laut). Kolom abu teramati berwarna putih dengan intensitas tipis ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 24.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 25.0 mm dan durasi 24.0 detik."
+            },
+            "pelapor": "Wiwit Jlian, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/a2575b66-7f37-4759-a829-07b3afd879c8/detail",
+                "description": "Telah terjadi erupsi G. Dempo,Sumatera Selatan pada hari Minggu, 12 Januari 2025, pukul 06:05 WIB dengan tinggi kolom abu teramati ± 20 m di atas puncak (± 3193.0 m di atas permukaan laut). Kolom abu teramati berwarna putih dengan intensitas tipis ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 25.0 mm dan durasi sementara +/- 24.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_DEM20250112062218.png"
+            }
+        }
+    ]
+}

@@ -1,0 +1,1573 @@
+{
+    "gunung_api": "Karangetang",
+    "kode": "KAR",
+    "periode": {
+        "mulai": "2025-01-01",
+        "akhir": "2026-12-10"
+    },
+    "total_data": 60,
+    "total_halaman": 4,
+    "halaman_terunduh": 4,
+    "data": [
+        {
+            "id": "57ee8c25-1d57-4084-8f6e-288de7aa8f96",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-12-09",
+            "local_time": "17:31",
+            "local_datetime": "2026-12-09 17:31:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-12-09T09:31:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261209163543.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 09 Desember 2026, pukul 17:31 WITA dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 2484.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 108.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 108.0 detik."
+            },
+            "pelapor": "Vieko Kristianse Rompas, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/57ee8c25-1d57-4084-8f6e-288de7aa8f96/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 09 Desember 2026, pukul 17:31 WITA dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 2484.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 108.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261209163543.png"
+            }
+        },
+        {
+            "id": "08bcc71b-1968-46a4-95db-7a088a6c7fe9",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-12-09",
+            "local_time": "15:34",
+            "local_datetime": "2026-12-09 15:34:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-12-09T07:34:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261209143514.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 09 Desember 2026, pukul 15:34 WITA dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 2684.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur laut dan timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 52.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 52.0 detik."
+            },
+            "pelapor": "Vieko Kristianse Rompas, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/08bcc71b-1968-46a4-95db-7a088a6c7fe9/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 09 Desember 2026, pukul 15:34 WITA dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 2684.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur laut dan timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 52.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261209143514.png"
+            }
+        },
+        {
+            "id": "df075883-e828-4210-a233-62428c30e35d",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-12-08",
+            "local_time": "17:40",
+            "local_datetime": "2026-12-08 17:40:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-12-08T09:40:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261208164001.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 08 Desember 2026, pukul 17:40 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 92.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 92.0 detik."
+            },
+            "pelapor": "Vieko Kristianse Rompas, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/df075883-e828-4210-a233-62428c30e35d/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 08 Desember 2026, pukul 17:40 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 92.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261208164001.png"
+            }
+        },
+        {
+            "id": "098f9344-492d-4ce1-8d92-253bd9a62610",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-12-05",
+            "local_time": "23:38",
+            "local_datetime": "2026-12-05 23:38:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-12-05T15:38:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261205223548.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Sabtu, 05 Desember 2026, pukul 23:38 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 94.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 94.0 detik."
+            },
+            "pelapor": "Nadhif Dhaifullah",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/098f9344-492d-4ce1-8d92-253bd9a62610/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Sabtu, 05 Desember 2026, pukul 23:38 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 94.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261205223548.png"
+            }
+        },
+        {
+            "id": "d5c83f33-6c0a-4a64-a3eb-ae6fc56bb1f2",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-12-05",
+            "local_time": "23:16",
+            "local_datetime": "2026-12-05 23:16:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-12-05T15:16:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261205221831.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Sabtu, 05 Desember 2026, pukul 23:16 WITA dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 2584.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 84.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 84.0 detik."
+            },
+            "pelapor": "Nadhif Dhaifullah",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/d5c83f33-6c0a-4a64-a3eb-ae6fc56bb1f2/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Sabtu, 05 Desember 2026, pukul 23:16 WITA dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 2584.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 84.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261205221831.png"
+            }
+        },
+        {
+            "id": "a79c4c70-7640-4b3b-abda-4ca688bc3c4e",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-12-04",
+            "local_time": "13:23",
+            "local_datetime": "2026-12-04 13:23:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-12-04T05:23:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261204130941.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Jumat, 04 Desember 2026, pukul 13:23 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 4.0 mm dan durasi sementara +/- 57.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 4.0 mm dan durasi 57.0 detik."
+            },
+            "pelapor": "Vieko Kristianse Rompas, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/a79c4c70-7640-4b3b-abda-4ca688bc3c4e/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Jumat, 04 Desember 2026, pukul 13:23 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 4.0 mm dan durasi sementara +/- 57.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261204130941.png"
+            }
+        },
+        {
+            "id": "9ab752d7-ca1f-41f2-a3e6-024f63af4be8",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-12-04",
+            "local_time": "01:59",
+            "local_datetime": "2026-12-04 01:59:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-12-03T17:59:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261204010837.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Jumat, 04 Desember 2026, pukul 01:59 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 55.42 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 55.42 detik."
+            },
+            "pelapor": "Vieko Kristianse Rompas, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/9ab752d7-ca1f-41f2-a3e6-024f63af4be8/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Jumat, 04 Desember 2026, pukul 01:59 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 55.42 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261204010837.png"
+            }
+        },
+        {
+            "id": "4a368c93-3daf-4f10-b280-721e7dcf437a",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-12-01",
+            "local_time": "09:36",
+            "local_datetime": "2026-12-01 09:36:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-12-01T01:36:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261201083606.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 01 Desember 2026, pukul 09:36 WITA dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 2284.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 55.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 55.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/4a368c93-3daf-4f10-b280-721e7dcf437a/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 01 Desember 2026, pukul 09:36 WITA dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 2284.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 55.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261201083606.png"
+            }
+        },
+        {
+            "id": "1e6991c9-5668-4d2f-a40c-2e5052cbaa55",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-30",
+            "local_time": "06:09",
+            "local_datetime": "2026-11-30 06:09:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-29T22:09:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261130051302.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Senin, 30 November 2026, pukul 06:09 WITA dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 2484.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 100.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 100.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/1e6991c9-5668-4d2f-a40c-2e5052cbaa55/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Senin, 30 November 2026, pukul 06:09 WITA dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 2484.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 100.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261130051302.png"
+            }
+        },
+        {
+            "id": "0396c76c-8b03-45ae-a94e-55e0f43d1ce1",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-30",
+            "local_time": "01:19",
+            "local_datetime": "2026-11-30 01:19:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-29T17:19:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261130001837.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Senin, 30 November 2026, pukul 01:19 WITA dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 2184.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 61.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 61.0 detik."
+            },
+            "pelapor": "Nadhif Dhaifullah",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/0396c76c-8b03-45ae-a94e-55e0f43d1ce1/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Senin, 30 November 2026, pukul 01:19 WITA dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 2184.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 61.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261130001837.png"
+            }
+        },
+        {
+            "id": "fd1da7e4-84b9-469b-b64d-71985afa6e15",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-29",
+            "local_time": "23:11",
+            "local_datetime": "2026-11-29 23:11:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-29T15:11:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261129220913.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 29 November 2026, pukul 23:11 WITA dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 2084.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 41.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 41.0 detik."
+            },
+            "pelapor": "Nadhif Dhaifullah",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/fd1da7e4-84b9-469b-b64d-71985afa6e15/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 29 November 2026, pukul 23:11 WITA dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 2084.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 41.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261129220913.png"
+            }
+        },
+        {
+            "id": "c70a7e09-840b-4f3e-884e-4d1de54c0725",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-29",
+            "local_time": "22:55",
+            "local_datetime": "2026-11-29 22:55:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-29T14:55:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261129215438.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 29 November 2026, pukul 22:55 WITA dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 2384.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 95.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 95.0 detik."
+            },
+            "pelapor": "Nadhif Dhaifullah",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/c70a7e09-840b-4f3e-884e-4d1de54c0725/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 29 November 2026, pukul 22:55 WITA dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 2384.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 95.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261129215438.png"
+            }
+        },
+        {
+            "id": "7cba06b8-becf-487c-a5eb-e73a4fcf7061",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-29",
+            "local_time": "18:19",
+            "local_datetime": "2026-11-29 18:19:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-29T10:19:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261129171949.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 29 November 2026, pukul 18:19 WITA dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 2384.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 78.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 78.0 detik."
+            },
+            "pelapor": "Nadhif Dhaifullah",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/7cba06b8-becf-487c-a5eb-e73a4fcf7061/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 29 November 2026, pukul 18:19 WITA dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 2384.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 78.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261129171949.png"
+            }
+        },
+        {
+            "id": "d20b51ea-c300-4168-90e4-f1032bacbcbe",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-29",
+            "local_time": "00:40",
+            "local_datetime": "2026-11-29 00:40:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-28T16:40:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261128234501.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 29 November 2026, pukul 00:40 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 243.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 243.0 detik."
+            },
+            "pelapor": "Nadhif Dhaifullah",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/d20b51ea-c300-4168-90e4-f1032bacbcbe/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 29 November 2026, pukul 00:40 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 243.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261128234501.png"
+            }
+        },
+        {
+            "id": "be361fca-1e51-4dce-8b0c-debc2cbf8661",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-28",
+            "local_time": "23:22",
+            "local_datetime": "2026-11-28 23:22:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-28T15:22:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261128221952.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Sabtu, 28 November 2026, pukul 23:22 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 160.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 160.0 detik."
+            },
+            "pelapor": "Nadhif Dhaifullah",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/be361fca-1e51-4dce-8b0c-debc2cbf8661/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Sabtu, 28 November 2026, pukul 23:22 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 160.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261128221952.png"
+            }
+        },
+        {
+            "id": "4af7a033-cac2-4b6a-a361-e74fd5800b56",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-25",
+            "local_time": "16:17",
+            "local_datetime": "2026-11-25 16:17:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-25T08:17:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261125151909.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 25 November 2026, pukul 16:17 WITA dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 2384.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur laut dan timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 181.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 181.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/4af7a033-cac2-4b6a-a361-e74fd5800b56/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 25 November 2026, pukul 16:17 WITA dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 2384.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur laut dan timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 181.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261125151909.png"
+            }
+        },
+        {
+            "id": "57dd60fe-0b80-4bb4-8bc0-21fb2a092c41",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-24",
+            "local_time": "15:47",
+            "local_datetime": "2026-11-24 15:47:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-24T07:47:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261124145211.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 24 November 2026, pukul 15:47 WITA dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 2384.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 90.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 90.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/57dd60fe-0b80-4bb4-8bc0-21fb2a092c41/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 24 November 2026, pukul 15:47 WITA dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 2384.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 90.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261124145211.png"
+            }
+        },
+        {
+            "id": "c133a23c-4196-4de0-b1cb-e5d747b9f95a",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-22",
+            "local_time": "17:43",
+            "local_datetime": "2026-11-22 17:43:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-22T09:43:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261122164259.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 22 November 2026, pukul 17:43 WITA dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 2284.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur dan tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 56.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 56.0 detik."
+            },
+            "pelapor": "Nadhif Dhaifullah",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/c133a23c-4196-4de0-b1cb-e5d747b9f95a/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 22 November 2026, pukul 17:43 WITA dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 2284.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur dan tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 56.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261122164259.png"
+            }
+        },
+        {
+            "id": "d01e48e2-5119-4688-b0aa-3c08da57cdc8",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-22",
+            "local_time": "16:29",
+            "local_datetime": "2026-11-22 16:29:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-22T08:29:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261122152836.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 22 November 2026, pukul 16:29 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 152.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 152.0 detik."
+            },
+            "pelapor": "Nadhif Dhaifullah",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/d01e48e2-5119-4688-b0aa-3c08da57cdc8/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 22 November 2026, pukul 16:29 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 152.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261122152836.png"
+            }
+        },
+        {
+            "id": "3c0c9ef9-10b1-42be-8c50-79d789eacc67",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-19",
+            "local_time": "18:37",
+            "local_datetime": "2026-11-19 18:37:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-19T10:37:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261119174505.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Kamis, 19 November 2026, pukul 18:37 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 88.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 88.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/3c0c9ef9-10b1-42be-8c50-79d789eacc67/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Kamis, 19 November 2026, pukul 18:37 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 88.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261119174505.png"
+            }
+        },
+        {
+            "id": "fdfa1c62-8126-4bb6-8159-159146d27e47",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-17",
+            "local_time": "17:14",
+            "local_datetime": "2026-11-17 17:14:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-17T09:14:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261117161645.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 17 November 2026, pukul 17:14 WITA dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 2184.0 m di atas permukaan laut). Kolom abu teramati berwarna putih, kelabu hingga coklat dengan intensitas tebal ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 109.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 109.0 detik."
+            },
+            "pelapor": "Nadhif Dhaifullah",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/fdfa1c62-8126-4bb6-8159-159146d27e47/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 17 November 2026, pukul 17:14 WITA dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 2184.0 m di atas permukaan laut). Kolom abu teramati berwarna putih, kelabu hingga coklat dengan intensitas tebal ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 109.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261117161645.png"
+            }
+        },
+        {
+            "id": "a72aafd7-5352-4fcf-ac04-918fdf1b2d1b",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-17",
+            "local_time": "13:39",
+            "local_datetime": "2026-11-17 13:39:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-17T05:39:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261117124237.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 17 November 2026, pukul 13:39 WITA dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 2584.0 m di atas permukaan laut). Kolom abu teramati berwarna putih, kelabu hingga coklat dengan intensitas tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 206.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 206.0 detik."
+            },
+            "pelapor": "Vieko Kristianse Rompas, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/a72aafd7-5352-4fcf-ac04-918fdf1b2d1b/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 17 November 2026, pukul 13:39 WITA dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 2584.0 m di atas permukaan laut). Kolom abu teramati berwarna putih, kelabu hingga coklat dengan intensitas tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 206.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261117124237.png"
+            }
+        },
+        {
+            "id": "85ed06d0-187b-40b9-a449-1347e4590f1c",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-14",
+            "local_time": "21:47",
+            "local_datetime": "2026-11-14 21:47:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-14T13:47:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261114211610.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Sabtu, 14 November 2026, pukul 21:47 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 90.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 90.0 detik."
+            },
+            "pelapor": "Vieko Kristianse Rompas, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/85ed06d0-187b-40b9-a449-1347e4590f1c/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Sabtu, 14 November 2026, pukul 21:47 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 90.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261114211610.png"
+            }
+        },
+        {
+            "id": "9cd4be42-2bfc-4cbb-aed4-b40f03f361dd",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-13",
+            "local_time": "18:17",
+            "local_datetime": "2026-11-13 18:17:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-13T10:17:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261113173339.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Jumat, 13 November 2026, pukul 18:17 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 105.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 105.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/9cd4be42-2bfc-4cbb-aed4-b40f03f361dd/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Jumat, 13 November 2026, pukul 18:17 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 105.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261113173339.png"
+            }
+        },
+        {
+            "id": "6bb51359-5a45-4544-bed0-7787d7cdd676",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-11",
+            "local_time": "18:59",
+            "local_datetime": "2026-11-11 18:59:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-11T10:59:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261111185301.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 11 November 2026, pukul 18:59 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 100.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 100.0 detik."
+            },
+            "pelapor": "Nadhif Dhaifullah",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/6bb51359-5a45-4544-bed0-7787d7cdd676/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 11 November 2026, pukul 18:59 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 100.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261111185301.png"
+            }
+        },
+        {
+            "id": "71aeaddf-74d9-4c17-b398-ae7bcf6d0348",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-09",
+            "local_time": "19:14",
+            "local_datetime": "2026-11-09 19:14:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-09T11:14:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261109214523.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Senin, 09 November 2026, pukul 19:14 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 107.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 107.0 detik."
+            },
+            "pelapor": "Vieko Kristianse Rompas, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/71aeaddf-74d9-4c17-b398-ae7bcf6d0348/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Senin, 09 November 2026, pukul 19:14 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 107.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261109214523.png"
+            }
+        },
+        {
+            "id": "562ae42b-cb04-4b07-8fab-091041307900",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-07",
+            "local_time": "17:34",
+            "local_datetime": "2026-11-07 17:34:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-07T09:34:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261107163619.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Sabtu, 07 November 2026, pukul 17:34 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 79.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 79.0 detik."
+            },
+            "pelapor": "Nadhif Dhaifullah",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/562ae42b-cb04-4b07-8fab-091041307900/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Sabtu, 07 November 2026, pukul 17:34 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 79.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261107163619.png"
+            }
+        },
+        {
+            "id": "ec3828ed-af03-43f5-9cb4-87a90b832133",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-05",
+            "local_time": "13:14",
+            "local_datetime": "2026-11-05 13:14:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-05T05:14:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261105122650.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Kamis, 05 November 2026, pukul 13:14 WITA dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 2584.0 m di atas permukaan laut). Kolom abu teramati berwarna putih, kelabu hingga coklat dengan intensitas tebal ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 41.79 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 41.79 detik."
+            },
+            "pelapor": "Nadhif Dhaifullah",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/ec3828ed-af03-43f5-9cb4-87a90b832133/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Kamis, 05 November 2026, pukul 13:14 WITA dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 2584.0 m di atas permukaan laut). Kolom abu teramati berwarna putih, kelabu hingga coklat dengan intensitas tebal ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 41.79 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261105122650.png"
+            }
+        },
+        {
+            "id": "c9ef7224-3c2c-4817-a1ca-c4cbc6970300",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-01",
+            "local_time": "21:18",
+            "local_datetime": "2026-11-01 21:18:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-01T13:18:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261101201734.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 01 November 2026, pukul 21:18 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 88.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 88.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/c9ef7224-3c2c-4817-a1ca-c4cbc6970300/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 01 November 2026, pukul 21:18 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 88.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261101201734.png"
+            }
+        },
+        {
+            "id": "b439ead4-6fc7-4461-958f-acbc4414f7d6",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-01",
+            "local_time": "19:38",
+            "local_datetime": "2026-11-01 19:38:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-01T11:38:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261101184811.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 01 November 2026, pukul 19:38 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 151.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 151.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/b439ead4-6fc7-4461-958f-acbc4414f7d6/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 01 November 2026, pukul 19:38 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 151.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261101184811.png"
+            }
+        },
+        {
+            "id": "89eb7f7b-8fca-4084-86f6-c643ce9c73ff",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-11-01",
+            "local_time": "19:23",
+            "local_datetime": "2026-11-01 19:23:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-11-01T11:23:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261101182508.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 01 November 2026, pukul 19:23 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 93.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 93.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/89eb7f7b-8fca-4084-86f6-c643ce9c73ff/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 01 November 2026, pukul 19:23 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 93.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261101182508.png"
+            }
+        },
+        {
+            "id": "fcd502f8-cf41-44fd-8c4c-2e48177e687b",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-29",
+            "local_time": "19:27",
+            "local_datetime": "2026-10-29 19:27:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-29T11:27:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261029225558.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Kamis, 29 Oktober 2026, pukul 19:27 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 80.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 80.0 detik."
+            },
+            "pelapor": "Dewa Putu Pastika",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/fcd502f8-cf41-44fd-8c4c-2e48177e687b/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Kamis, 29 Oktober 2026, pukul 19:27 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 80.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261029225558.png"
+            }
+        },
+        {
+            "id": "cfdd06b8-ac67-4554-98f9-d44f0734e459",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-28",
+            "local_time": "21:57",
+            "local_datetime": "2026-10-28 21:57:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-28T13:57:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261028213520.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 28 Oktober 2026, pukul 21:57 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 60.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 60.0 detik."
+            },
+            "pelapor": "Vieko Kristianse Rompas, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/cfdd06b8-ac67-4554-98f9-d44f0734e459/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 28 Oktober 2026, pukul 21:57 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 60.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261028213520.png"
+            }
+        },
+        {
+            "id": "74c11605-3b5a-48ce-a2b0-8a7ab1d8e3d9",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-27",
+            "local_time": "17:26",
+            "local_datetime": "2026-10-27 17:26:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-27T09:26:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261027195128.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 27 Oktober 2026, pukul 17:26 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 75.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 75.0 detik."
+            },
+            "pelapor": "Dewa Putu Pastika",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/74c11605-3b5a-48ce-a2b0-8a7ab1d8e3d9/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 27 Oktober 2026, pukul 17:26 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 75.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261027195128.png"
+            }
+        },
+        {
+            "id": "2cc7aa6c-3e8e-4408-b0a9-66295ce20b8a",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-27",
+            "local_time": "05:43",
+            "local_datetime": "2026-10-27 05:43:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-26T21:43:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261027163509.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 27 Oktober 2026, pukul 05:43 WITA dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 2584.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 82.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 82.0 detik."
+            },
+            "pelapor": "Dewa Putu Pastika",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/2cc7aa6c-3e8e-4408-b0a9-66295ce20b8a/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 27 Oktober 2026, pukul 05:43 WITA dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 2584.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 82.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261027163509.png"
+            }
+        },
+        {
+            "id": "772e2bb2-d257-4b70-ac59-7859d2a7912b",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-27",
+            "local_time": "02:31",
+            "local_datetime": "2026-10-27 02:31:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-26T18:31:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261027013846.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 27 Oktober 2026, pukul 02:31 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 116.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 116.0 detik."
+            },
+            "pelapor": "Dewa Putu Pastika",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/772e2bb2-d257-4b70-ac59-7859d2a7912b/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 27 Oktober 2026, pukul 02:31 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 116.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261027013846.png"
+            }
+        },
+        {
+            "id": "ed84e65c-5eb0-4513-bc61-6194e4531e65",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-26",
+            "local_time": "21:52",
+            "local_datetime": "2026-10-26 21:52:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-26T13:52:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261026210532.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Senin, 26 Oktober 2026, pukul 21:52 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 108.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 108.0 detik."
+            },
+            "pelapor": "Dewa Putu Pastika",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/ed84e65c-5eb0-4513-bc61-6194e4531e65/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Senin, 26 Oktober 2026, pukul 21:52 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 108.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261026210532.png"
+            }
+        },
+        {
+            "id": "b21553ae-8fe3-4e2f-99c2-a87377a9f558",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-26",
+            "local_time": "12:41",
+            "local_datetime": "2026-10-26 12:41:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-26T04:41:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261026150749.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Senin, 26 Oktober 2026, pukul 12:41 WITA dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 2484.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 82.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 82.0 detik."
+            },
+            "pelapor": "Dewa Putu Pastika",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/b21553ae-8fe3-4e2f-99c2-a87377a9f558/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Senin, 26 Oktober 2026, pukul 12:41 WITA dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 2484.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 82.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261026150749.png"
+            }
+        },
+        {
+            "id": "35af629c-7c56-4dcf-ba6e-95bf1a49c2db",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-26",
+            "local_time": "03:20",
+            "local_datetime": "2026-10-26 03:20:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-25T19:20:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261026022710.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Senin, 26 Oktober 2026, pukul 03:20 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 210.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 210.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/35af629c-7c56-4dcf-ba6e-95bf1a49c2db/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Senin, 26 Oktober 2026, pukul 03:20 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 210.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261026022710.png"
+            }
+        },
+        {
+            "id": "1475df27-3ee4-4054-8d65-fef498f2ee0c",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-26",
+            "local_time": "01:24",
+            "local_datetime": "2026-10-26 01:24:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-25T17:24:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261026003117.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Senin, 26 Oktober 2026, pukul 01:24 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 106.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 106.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/1475df27-3ee4-4054-8d65-fef498f2ee0c/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Senin, 26 Oktober 2026, pukul 01:24 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 106.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261026003117.png"
+            }
+        },
+        {
+            "id": "e84d658f-e486-4502-af20-89dcac689dae",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-25",
+            "local_time": "23:04",
+            "local_datetime": "2026-10-25 23:04:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-25T15:04:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261025221939.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 25 Oktober 2026, pukul 23:04 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 260.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 260.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/e84d658f-e486-4502-af20-89dcac689dae/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 25 Oktober 2026, pukul 23:04 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 260.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261025221939.png"
+            }
+        },
+        {
+            "id": "1dd171cd-1139-485f-b14c-32e00b740f65",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-25",
+            "local_time": "20:40",
+            "local_datetime": "2026-10-25 20:40:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-25T12:40:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261025194332.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 25 Oktober 2026, pukul 20:40 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 241.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 241.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/1dd171cd-1139-485f-b14c-32e00b740f65/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 25 Oktober 2026, pukul 20:40 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 241.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261025194332.png"
+            }
+        },
+        {
+            "id": "19943d2e-4e51-4ba8-955f-2fc330fae0d2",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-25",
+            "local_time": "19:23",
+            "local_datetime": "2026-10-25 19:23:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-25T11:23:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261025183509.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 25 Oktober 2026, pukul 19:23 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 103.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 103.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/19943d2e-4e51-4ba8-955f-2fc330fae0d2/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 25 Oktober 2026, pukul 19:23 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 103.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261025183509.png"
+            }
+        },
+        {
+            "id": "08002433-b0d1-4754-8047-55163ea55344",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-24",
+            "local_time": "22:50",
+            "local_datetime": "2026-10-24 22:50:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-24T14:50:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261024220419.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Sabtu, 24 Oktober 2026, pukul 22:50 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 90.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 90.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/08002433-b0d1-4754-8047-55163ea55344/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Sabtu, 24 Oktober 2026, pukul 22:50 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 90.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261024220419.png"
+            }
+        },
+        {
+            "id": "6e60a369-433d-43fb-93ec-036631bcc1b9",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-24",
+            "local_time": "22:19",
+            "local_datetime": "2026-10-24 22:19:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-24T14:19:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261024212407.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Sabtu, 24 Oktober 2026, pukul 22:19 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 83.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 83.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/6e60a369-433d-43fb-93ec-036631bcc1b9/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Sabtu, 24 Oktober 2026, pukul 22:19 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 83.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261024212407.png"
+            }
+        },
+        {
+            "id": "21620e09-89f9-4bbc-abd1-17019a81c3b6",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-24",
+            "local_time": "20:23",
+            "local_datetime": "2026-10-24 20:23:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-24T12:23:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261024211149.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Sabtu, 24 Oktober 2026, pukul 20:23 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 117.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 117.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/21620e09-89f9-4bbc-abd1-17019a81c3b6/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Sabtu, 24 Oktober 2026, pukul 20:23 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 117.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261024211149.png"
+            }
+        },
+        {
+            "id": "37eb4b42-8803-4728-9c66-0eb0a059b8e0",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-21",
+            "local_time": "20:47",
+            "local_datetime": "2026-10-21 20:47:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-21T12:47:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261021223248.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 21 Oktober 2026, pukul 20:47 WITA dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 2584.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 175.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 175.0 detik."
+            },
+            "pelapor": "Dewa Putu Pastika",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/37eb4b42-8803-4728-9c66-0eb0a059b8e0/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 21 Oktober 2026, pukul 20:47 WITA dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 2584.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 175.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261021223248.png"
+            }
+        },
+        {
+            "id": "a7c02479-0844-48ff-ace9-d5f0a9a99893",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-20",
+            "local_time": "00:29",
+            "local_datetime": "2026-10-20 00:29:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-19T16:29:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261020071458.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 20 Oktober 2026, pukul 00:29 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 38.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 38.0 detik."
+            },
+            "pelapor": "Dewa Putu Pastika",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/a7c02479-0844-48ff-ace9-d5f0a9a99893/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 20 Oktober 2026, pukul 00:29 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 38.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261020071458.png"
+            }
+        },
+        {
+            "id": "77da7bc9-8448-430d-855c-93357b709810",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-11",
+            "local_time": "14:59",
+            "local_datetime": "2026-10-11 14:59:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-11T06:59:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261011143230.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 11 Oktober 2026, pukul 14:59 WITA dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 2484.0 m di atas permukaan laut). Kolom abu teramati berwarna putih, kelabu hingga coklat dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 53.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 53.0 detik."
+            },
+            "pelapor": "Nadhif Dhaifullah",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/77da7bc9-8448-430d-855c-93357b709810/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 11 Oktober 2026, pukul 14:59 WITA dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 2484.0 m di atas permukaan laut). Kolom abu teramati berwarna putih, kelabu hingga coklat dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 53.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261011143230.png"
+            }
+        },
+        {
+            "id": "faa01d9a-493d-42ee-976f-3740a5378761",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-11",
+            "local_time": "14:02",
+            "local_datetime": "2026-10-11 14:02:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-11T06:02:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261011143158.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 11 Oktober 2026, pukul 14:02 WITA dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 2484.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 38.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 38.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/faa01d9a-493d-42ee-976f-3740a5378761/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 11 Oktober 2026, pukul 14:02 WITA dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 2484.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 38.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261011143158.png"
+            }
+        },
+        {
+            "id": "6560bbd4-c369-4e55-bf5c-1ae70e409fa7",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-07",
+            "local_time": "19:14",
+            "local_datetime": "2026-10-07 19:14:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-07T11:14:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261007195843.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 07 Oktober 2026, pukul 19:14 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 50.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 50.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/6560bbd4-c369-4e55-bf5c-1ae70e409fa7/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 07 Oktober 2026, pukul 19:14 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 50.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261007195843.png"
+            }
+        },
+        {
+            "id": "17ababbf-392a-440e-b21a-9bbfbe5d678e",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-07",
+            "local_time": "03:12",
+            "local_datetime": "2026-10-07 03:12:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-06T19:12:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261007040027.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 07 Oktober 2026, pukul 03:12 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 39.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 39.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/17ababbf-392a-440e-b21a-9bbfbe5d678e/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 07 Oktober 2026, pukul 03:12 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 39.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261007040027.png"
+            }
+        },
+        {
+            "id": "4bca79bf-fe88-4874-8cc0-67c891855030",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-06",
+            "local_time": "19:39",
+            "local_datetime": "2026-10-06 19:39:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-06T11:39:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261006211301.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 06 Oktober 2026, pukul 19:39 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 76.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 76.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/4bca79bf-fe88-4874-8cc0-67c891855030/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 06 Oktober 2026, pukul 19:39 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 76.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261006211301.png"
+            }
+        },
+        {
+            "id": "ac074f76-7046-4d8b-a990-6822fa21364c",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-06",
+            "local_time": "15:28",
+            "local_datetime": "2026-10-06 15:28:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-06T07:28:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261006144728.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 06 Oktober 2026, pukul 15:28 WITA dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 2484.0 m di atas permukaan laut). Kolom abu teramati berwarna putih, kelabu hingga coklat dengan intensitas tebal ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 52.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 52.0 detik."
+            },
+            "pelapor": "Muhamad Fadlan Rasyidin Bina",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/ac074f76-7046-4d8b-a990-6822fa21364c/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 06 Oktober 2026, pukul 15:28 WITA dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 2484.0 m di atas permukaan laut). Kolom abu teramati berwarna putih, kelabu hingga coklat dengan intensitas tebal ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 52.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261006144728.png"
+            }
+        },
+        {
+            "id": "cbb91583-c6f8-4b60-9b65-3c17bfcddc22",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-10-01",
+            "local_time": "16:35",
+            "local_datetime": "2026-10-01 16:35:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-10-01T08:35:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261001162848.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Kamis, 01 Oktober 2026, pukul 16:35 WITA dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 2484.0 m di atas permukaan laut). Kolom abu teramati berwarna putih, kelabu hingga coklat dengan intensitas sedang hingga tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 74.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 74.0 detik."
+            },
+            "pelapor": "Yappie Fredrik Albert Rombot",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/cbb91583-c6f8-4b60-9b65-3c17bfcddc22/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Kamis, 01 Oktober 2026, pukul 16:35 WITA dengan tinggi kolom abu teramati ± 700 m di atas puncak (± 2484.0 m di atas permukaan laut). Kolom abu teramati berwarna putih, kelabu hingga coklat dengan intensitas sedang hingga tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 74.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261001162848.png"
+            }
+        },
+        {
+            "id": "aeb023ea-002d-4ba8-9121-e81cc18e0fd6",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-09-30",
+            "local_time": "18:07",
+            "local_datetime": "2026-09-30 18:07:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-09-30T10:07:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261001001229.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 30 September 2026, pukul 18:07 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 51.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 51.0 detik."
+            },
+            "pelapor": "Vieko Kristianse Rompas, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/aeb023ea-002d-4ba8-9121-e81cc18e0fd6/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Rabu, 30 September 2026, pukul 18:07 WITA dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 2784.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas tebal ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 51.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20261001001229.png"
+            }
+        },
+        {
+            "id": "2de75122-462a-4cb5-a9bd-6899f7bb89a7",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-08-13",
+            "local_time": "21:32",
+            "local_datetime": "2026-08-13 21:32:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-08-13T13:32:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20260814024131.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah Utara-Barat dan Barat Daya sejauh 2.5 km dari kawah utara. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Kamis, 13 Agustus 2026, pukul 21:32 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 65.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 65.0 detik."
+            },
+            "pelapor": "Vieko Kristianse Rompas, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/2de75122-462a-4cb5-a9bd-6899f7bb89a7/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Kamis, 13 Agustus 2026, pukul 21:32 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 65.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20260814024131.png"
+            }
+        },
+        {
+            "id": "fa752a29-4cd8-4cfd-9064-8f668cbed8d6",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-08-11",
+            "local_time": "23:43",
+            "local_datetime": "2026-08-11 23:43:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-08-11T15:43:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20260812072031.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah Utara-Barat dan Barat Daya sejauh 2.5 km dari kawah utara. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 11 Agustus 2026, pukul 23:43 WITA dengan tinggi kolom abu teramati ± 350 m di atas puncak (± 2134.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 40.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 40.0 detik."
+            },
+            "pelapor": "Umar Syarif",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/fa752a29-4cd8-4cfd-9064-8f668cbed8d6/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Selasa, 11 Agustus 2026, pukul 23:43 WITA dengan tinggi kolom abu teramati ± 350 m di atas puncak (± 2134.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 40.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20260812072031.png"
+            }
+        },
+        {
+            "id": "2d6a2983-a39b-46d8-98fa-8e85b840a28b",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2026-07-12",
+            "local_time": "19:13",
+            "local_datetime": "2026-07-12 19:13:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2026-07-12T11:13:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20260712214816.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 12 Juli 2026, pukul 19:13 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 153.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 50.0 mm dan durasi 153.0 detik."
+            },
+            "pelapor": "Vieko Kristianse Rompas, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/2d6a2983-a39b-46d8-98fa-8e85b840a28b/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Minggu, 12 Juli 2026, pukul 19:13 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 50.0 mm dan durasi sementara +/- 153.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20260712214816.png"
+            }
+        },
+        {
+            "id": "8b3cbdd1-ad24-4a40-87ef-8a01bb7d5549",
+            "code_ga": "KAR",
+            "nama_gunung_api": "Karangetang",
+            "latitude": 2.78,
+            "longitude": 125.406,
+            "elevation": 1784.0,
+            "local_date": "2025-10-09",
+            "local_time": "18:30",
+            "local_datetime": "2025-10-09 18:30:00",
+            "time_zone": "WITA",
+            "iso_datetime": "2025-10-09T10:30:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20251010084957.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "(1) Masyarakat dan pengunjung/wisatawan agar tidak mendekati, tidak melakukan pendakian dan tidak beraktivitas di dalam zona prakiraan bahaya yaitu radius 1.5 km dari puncak Kawah Dua (Kawah Utara) dan Kawah Utama (selatan) serta area perluasan sektoral ke arah selatan barat daya sejauh 2.5 km. \n(2) Mewaspadai guguran lava dan awan panas guguran yang dapat terjadi sewaktu-waktu dari penumpukan material lava sebelumnya karena kondisinya belum stabil dan mudah runtuh, terutama kesektor selatan, tenggara, barat dan barat daya. \n(3) Masyarakat yang tinggal di sekitar bantaran sungai-sungai yang berhulu dari puncak G. Karangetang agar meningkatkan kesiapsiagaan dari potensi ancaman lahar hujan dan banjir bandang yang dapat mengalir hingga ke pantai.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Kamis, 09 Oktober 2025, pukul 18:30 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Vieko Kristianse Rompas, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/8b3cbdd1-ad24-4a40-87ef-8a01bb7d5549/detail",
+                "description": "Telah terjadi erupsi G. Karangetang,Sulawesi Utara pada hari Kamis, 09 Oktober 2025, pukul 18:30 WITA. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_KAR20251010084957.png"
+            }
+        }
+    ]
+}

@@ -1,0 +1,1235 @@
+{
+    "gunung_api": "Raung",
+    "kode": "RAU",
+    "periode": {
+        "mulai": "2025-01-01",
+        "akhir": "2026-12-10"
+    },
+    "total_data": 47,
+    "total_halaman": 4,
+    "halaman_terunduh": 4,
+    "data": [
+        {
+            "id": "497c8766-f8e5-4a7d-9730-5ad05d3d2803",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-07-07",
+            "local_time": "03:21",
+            "local_datetime": "2025-07-07 03:21:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-07-06T20:21:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250707032655.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Senin, 07 Juli 2025, pukul 03:21 WIB dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 4132.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Burhan Alethea, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/497c8766-f8e5-4a7d-9730-5ad05d3d2803/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Senin, 07 Juli 2025, pukul 03:21 WIB dengan tinggi kolom abu teramati ± 800 m di atas puncak (± 4132.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250707032655.png"
+            }
+        },
+        {
+            "id": "69fd66e1-ee23-4d89-901a-a57142d14f15",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-07-07",
+            "local_time": "01:36",
+            "local_datetime": "2025-07-07 01:36:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-07-06T18:36:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250707014157.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Senin, 07 Juli 2025, pukul 01:36 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Burhan Alethea, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/69fd66e1-ee23-4d89-901a-a57142d14f15/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Senin, 07 Juli 2025, pukul 01:36 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250707014157.png"
+            }
+        },
+        {
+            "id": "91eb9e29-e493-4bff-8313-1320d6fb4184",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-07-05",
+            "local_time": "20:41",
+            "local_datetime": "2025-07-05 20:41:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-07-05T13:41:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250705210233.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Sabtu, 05 Juli 2025, pukul 20:41 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 3732.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Burhan Alethea, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/91eb9e29-e493-4bff-8313-1320d6fb4184/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Sabtu, 05 Juli 2025, pukul 20:41 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 3732.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250705210233.png"
+            }
+        },
+        {
+            "id": "3887d0ed-0bc4-4f1a-af66-da0f825ea8ce",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-07-04",
+            "local_time": "02:32",
+            "local_datetime": "2025-07-04 02:32:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-07-03T19:32:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250704023801.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 04 Juli 2025, pukul 02:32 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 3732.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Mukijo",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/3887d0ed-0bc4-4f1a-af66-da0f825ea8ce/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 04 Juli 2025, pukul 02:32 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 3732.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250704023801.png"
+            }
+        },
+        {
+            "id": "bb29fd08-37d0-4309-9066-5ef91fc2fc31",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-07-02",
+            "local_time": "02:16",
+            "local_datetime": "2025-07-02 02:16:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-07-01T19:16:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250702022954.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Rabu, 02 Juli 2025, pukul 02:16 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 3832.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Agung Tri Subekti, S.Tr.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/bb29fd08-37d0-4309-9066-5ef91fc2fc31/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Rabu, 02 Juli 2025, pukul 02:16 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 3832.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250702022954.png"
+            }
+        },
+        {
+            "id": "1392da99-6447-429f-954d-ba334b55651a",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-07-01",
+            "local_time": "21:05",
+            "local_datetime": "2025-07-01 21:05:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-07-01T14:05:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250701211911.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Selasa, 01 Juli 2025, pukul 21:05 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 3932.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Agung Tri Subekti, S.Tr.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/1392da99-6447-429f-954d-ba334b55651a/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Selasa, 01 Juli 2025, pukul 21:05 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 3932.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250701211911.png"
+            }
+        },
+        {
+            "id": "750473ac-71c5-449e-a3ce-ae78b68da4df",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-07-01",
+            "local_time": "00:04",
+            "local_datetime": "2025-07-01 00:04:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-30T17:04:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250701000935.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Selasa, 01 Juli 2025, pukul 00:04 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 3732.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Mukijo",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/750473ac-71c5-449e-a3ce-ae78b68da4df/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Selasa, 01 Juli 2025, pukul 00:04 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 3732.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250701000935.png"
+            }
+        },
+        {
+            "id": "99dd86de-bbb8-4228-9d71-b4729255af77",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-30",
+            "local_time": "21:40",
+            "local_datetime": "2025-06-30 21:40:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-30T14:40:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250630214208.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Senin, 30 Juni 2025, pukul 21:40 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 3732.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Mukijo",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/99dd86de-bbb8-4228-9d71-b4729255af77/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Senin, 30 Juni 2025, pukul 21:40 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 3732.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250630214208.png"
+            }
+        },
+        {
+            "id": "888f3680-95aa-43dd-965a-f1911e0d75bb",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-29",
+            "local_time": "18:03",
+            "local_datetime": "2025-06-29 18:03:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-29T11:03:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250629185749.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Minggu, 29 Juni 2025, pukul 18:03 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 3932.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Agung Tri Subekti, S.Tr.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/888f3680-95aa-43dd-965a-f1911e0d75bb/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Minggu, 29 Juni 2025, pukul 18:03 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 3932.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250629185749.png"
+            }
+        },
+        {
+            "id": "f319984c-5b28-4900-b886-f4e23bb637d6",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-24",
+            "local_time": "22:20",
+            "local_datetime": "2025-06-24 22:20:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-24T15:20:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250624223218.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Selasa, 24 Juni 2025, pukul 22:20 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 3832.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Burhan Alethea, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/f319984c-5b28-4900-b886-f4e23bb637d6/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Selasa, 24 Juni 2025, pukul 22:20 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 3832.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250624223218.png"
+            }
+        },
+        {
+            "id": "1de99bb0-614f-4f1f-95e2-57ab99b01dae",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-23",
+            "local_time": "05:23",
+            "local_datetime": "2025-06-23 05:23:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-22T22:23:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250623052754.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Senin, 23 Juni 2025, pukul 05:23 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 3932.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Agung Tri Subekti, S.Tr.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/1de99bb0-614f-4f1f-95e2-57ab99b01dae/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Senin, 23 Juni 2025, pukul 05:23 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 3932.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250623052754.png"
+            }
+        },
+        {
+            "id": "6147005b-b7e8-49d5-ad05-5542fcecf99e",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-22",
+            "local_time": "07:40",
+            "local_datetime": "2025-06-22 07:40:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-22T00:40:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250622074400.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Minggu, 22 Juni 2025, pukul 07:40 WIB dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 3632.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Mukijo",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/6147005b-b7e8-49d5-ad05-5542fcecf99e/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Minggu, 22 Juni 2025, pukul 07:40 WIB dengan tinggi kolom abu teramati ± 300 m di atas puncak (± 3632.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250622074400.png"
+            }
+        },
+        {
+            "id": "d6eea7f4-d734-439e-a3e3-1d9bbd9e3079",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-21",
+            "local_time": "05:59",
+            "local_datetime": "2025-06-21 05:59:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-20T22:59:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250621062703.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Sabtu, 21 Juni 2025, pukul 05:59 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 3732.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Burhan Alethea, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/d6eea7f4-d734-439e-a3e3-1d9bbd9e3079/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Sabtu, 21 Juni 2025, pukul 05:59 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 3732.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah utara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250621062703.png"
+            }
+        },
+        {
+            "id": "66de2dca-4e98-4e5c-9460-aeb76721c26d",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-21",
+            "local_time": "03:18",
+            "local_datetime": "2025-06-21 03:18:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-20T20:18:00Z",
+            "foto": null,
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Sabtu, 21 Juni 2025, pukul 03:18 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 3.0 mm dan durasi sementara +/- 38.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 3.0 mm dan durasi 38.0 detik."
+            },
+            "pelapor": "Burhan Alethea, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/66de2dca-4e98-4e5c-9460-aeb76721c26d/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Sabtu, 21 Juni 2025, pukul 03:18 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 3.0 mm dan durasi sementara +/- 38.0 detik.Letusan masih berlangsung saat laporan ini dibuat.",
+                "photo": null
+            }
+        },
+        {
+            "id": "f7946977-d962-4fc8-8cd3-72663b0e3c94",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-20",
+            "local_time": "21:20",
+            "local_datetime": "2025-06-20 21:20:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-20T14:20:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250620213917.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 20 Juni 2025, pukul 21:20 WIB dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 4832.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Burhan Alethea, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/f7946977-d962-4fc8-8cd3-72663b0e3c94/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 20 Juni 2025, pukul 21:20 WIB dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 4832.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250620213917.png"
+            }
+        },
+        {
+            "id": "340dc77d-ab99-4493-b592-6ceb02d6abac",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-20",
+            "local_time": "18:11",
+            "local_datetime": "2025-06-20 18:11:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-20T11:11:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250620181638.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 20 Juni 2025, pukul 18:11 WIB dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 5332.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Burhan Alethea, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/340dc77d-ab99-4493-b592-6ceb02d6abac/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 20 Juni 2025, pukul 18:11 WIB dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 5332.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250620181638.png"
+            }
+        },
+        {
+            "id": "939eefae-8041-4a51-b34c-ba1334bca601",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-20",
+            "local_time": "02:24",
+            "local_datetime": "2025-06-20 02:24:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-19T19:24:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250620023452.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 20 Juni 2025, pukul 02:24 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Mukijo",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/939eefae-8041-4a51-b34c-ba1334bca601/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 20 Juni 2025, pukul 02:24 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250620023452.png"
+            }
+        },
+        {
+            "id": "e374356d-ab2d-45d0-9821-44e8f5bae4b8",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-20",
+            "local_time": "01:38",
+            "local_datetime": "2025-06-20 01:38:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-19T18:38:00Z",
+            "foto": null,
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 20 Juni 2025, pukul 01:38 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 8.0 mm dan durasi sementara +/- 113.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 8.0 mm dan durasi 113.0 detik."
+            },
+            "pelapor": "Benny Setyawan, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/e374356d-ab2d-45d0-9821-44e8f5bae4b8/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 20 Juni 2025, pukul 01:38 WIB. Visual letusan tidak teramati. Letusan ini terekam di seismogram dengan amplitudo maksimum 8.0 mm dan durasi sementara +/- 113.0 detik.",
+                "photo": null
+            }
+        },
+        {
+            "id": "8cb2c74b-73e3-4c7d-a112-8eded5ee4f96",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-19",
+            "local_time": "23:25",
+            "local_datetime": "2025-06-19 23:25:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-19T16:25:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250619235311.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 19 Juni 2025, pukul 23:25 WIB dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 4832.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 6.0 mm dan durasi sementara +/- 1006.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 6.0 mm dan durasi 1006.0 detik."
+            },
+            "pelapor": "Benny Setyawan, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/8cb2c74b-73e3-4c7d-a112-8eded5ee4f96/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 19 Juni 2025, pukul 23:25 WIB dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 4832.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 6.0 mm dan durasi sementara +/- 1006.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250619235311.png"
+            }
+        },
+        {
+            "id": "fdaf577d-5eda-4e0e-9bbb-7ccea38907a9",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-19",
+            "local_time": "04:43",
+            "local_datetime": "2025-06-19 04:43:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-18T21:43:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250619050154.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 19 Juni 2025, pukul 04:43 WIB dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 5332.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah tenggara dan selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Agung Tri Subekti, S.Tr.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/fdaf577d-5eda-4e0e-9bbb-7ccea38907a9/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 19 Juni 2025, pukul 04:43 WIB dengan tinggi kolom abu teramati ± 2000 m di atas puncak (± 5332.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah tenggara dan selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250619050154.png"
+            }
+        },
+        {
+            "id": "8bc9e258-03e9-4ce2-a04c-7ffb8cbe710a",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-19",
+            "local_time": "00:44",
+            "local_datetime": "2025-06-19 00:44:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-18T17:44:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250619004440.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 19 Juni 2025, pukul 00:44 WIB dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 4832.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah tenggara dan selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Agung Tri Subekti, S.Tr.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/8bc9e258-03e9-4ce2-a04c-7ffb8cbe710a/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 19 Juni 2025, pukul 00:44 WIB dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 4832.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah tenggara dan selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250619004440.png"
+            }
+        },
+        {
+            "id": "60d0f29f-900a-4f33-b0c6-b48c622abcaf",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-18",
+            "local_time": "22:13",
+            "local_datetime": "2025-06-18 22:13:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-18T15:13:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250618222211.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Rabu, 18 Juni 2025, pukul 22:13 WIB dengan tinggi kolom abu teramati ± 1100 m di atas puncak (± 4432.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah timur dan tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Agung Tri Subekti, S.Tr.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/60d0f29f-900a-4f33-b0c6-b48c622abcaf/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Rabu, 18 Juni 2025, pukul 22:13 WIB dengan tinggi kolom abu teramati ± 1100 m di atas puncak (± 4432.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah timur dan tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250618222211.png"
+            }
+        },
+        {
+            "id": "7609a1d1-030b-4012-97dd-c0461a69bd54",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-18",
+            "local_time": "20:55",
+            "local_datetime": "2025-06-18 20:55:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-18T13:55:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250618210546.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Rabu, 18 Juni 2025, pukul 20:55 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah timur laut dan timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Agung Tri Subekti, S.Tr.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/7609a1d1-030b-4012-97dd-c0461a69bd54/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Rabu, 18 Juni 2025, pukul 20:55 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah timur laut dan timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250618210546.png"
+            }
+        },
+        {
+            "id": "41e6cc10-1c8d-4e58-b9a0-f48889792f0b",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-17",
+            "local_time": "17:56",
+            "local_datetime": "2025-06-17 17:56:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-17T10:56:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250617180233.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Selasa, 17 Juni 2025, pukul 17:56 WIB dengan tinggi kolom abu teramati ± 1200 m di atas puncak (± 4532.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah timur laut dan timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Benny Setyawan, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/41e6cc10-1c8d-4e58-b9a0-f48889792f0b/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Selasa, 17 Juni 2025, pukul 17:56 WIB dengan tinggi kolom abu teramati ± 1200 m di atas puncak (± 4532.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah timur laut dan timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250617180233.png"
+            }
+        },
+        {
+            "id": "082a21d9-30b2-4a07-ba8d-0de4119fe7a0",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-17",
+            "local_time": "16:13",
+            "local_datetime": "2025-06-17 16:13:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-17T09:13:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250617165651.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Selasa, 17 Juni 2025, pukul 16:13 WIB dengan tinggi kolom abu teramati ± 750 m di atas puncak (± 4082.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Benny Setyawan, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/082a21d9-30b2-4a07-ba8d-0de4119fe7a0/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Selasa, 17 Juni 2025, pukul 16:13 WIB dengan tinggi kolom abu teramati ± 750 m di atas puncak (± 4082.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250617165651.png"
+            }
+        },
+        {
+            "id": "1abfc6cc-749f-49d9-9dda-ebd7e38f1722",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-17",
+            "local_time": "05:40",
+            "local_datetime": "2025-06-17 05:40:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-16T22:40:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250618075822.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Selasa, 17 Juni 2025, pukul 05:40 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 3832.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Benny Setyawan, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/1abfc6cc-749f-49d9-9dda-ebd7e38f1722/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Selasa, 17 Juni 2025, pukul 05:40 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 3832.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250618075822.png"
+            }
+        },
+        {
+            "id": "6d982e1d-f107-4618-9ff6-2ccf3ac63b09",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-15",
+            "local_time": "06:28",
+            "local_datetime": "2025-06-15 06:28:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-14T23:28:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250615063923.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Minggu, 15 Juni 2025, pukul 06:28 WIB dengan tinggi kolom abu teramati ± 1200 m di atas puncak (± 4532.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Mukijo",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/6d982e1d-f107-4618-9ff6-2ccf3ac63b09/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Minggu, 15 Juni 2025, pukul 06:28 WIB dengan tinggi kolom abu teramati ± 1200 m di atas puncak (± 4532.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250615063923.png"
+            }
+        },
+        {
+            "id": "84fb0fef-8e31-4c9d-8f39-2c08a32e8d12",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-14",
+            "local_time": "22:58",
+            "local_datetime": "2025-06-14 22:58:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-14T15:58:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250614230738.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Sabtu, 14 Juni 2025, pukul 22:58 WIB dengan tinggi kolom abu teramati ± 750 m di atas puncak (± 4082.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Mukijo",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/84fb0fef-8e31-4c9d-8f39-2c08a32e8d12/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Sabtu, 14 Juni 2025, pukul 22:58 WIB dengan tinggi kolom abu teramati ± 750 m di atas puncak (± 4082.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250614230738.png"
+            }
+        },
+        {
+            "id": "cb380578-a68c-4ae2-bbe1-9559cff04cef",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-14",
+            "local_time": "16:43",
+            "local_datetime": "2025-06-14 16:43:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-14T09:43:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250614171506.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Sabtu, 14 Juni 2025, pukul 16:43 WIB dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 4832.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu hingga hitam dengan intensitas sedang hingga tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Mukijo",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/cb380578-a68c-4ae2-bbe1-9559cff04cef/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Sabtu, 14 Juni 2025, pukul 16:43 WIB dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 4832.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu hingga hitam dengan intensitas sedang hingga tebal ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250614171506.png"
+            }
+        },
+        {
+            "id": "b71486e2-0d36-45d3-ac7e-faa04b88306a",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-14",
+            "local_time": "05:16",
+            "local_datetime": "2025-06-14 05:16:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-13T22:16:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250614051923.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Sabtu, 14 Juni 2025, pukul 05:16 WIB dengan tinggi kolom abu teramati ± 750 m di atas puncak (± 4082.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Benny Setyawan, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/b71486e2-0d36-45d3-ac7e-faa04b88306a/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Sabtu, 14 Juni 2025, pukul 05:16 WIB dengan tinggi kolom abu teramati ± 750 m di atas puncak (± 4082.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250614051923.png"
+            }
+        },
+        {
+            "id": "afb2e581-c8aa-4aee-aea6-6a985b503249",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-14",
+            "local_time": "00:25",
+            "local_datetime": "2025-06-14 00:25:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-13T17:25:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250614003519.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Sabtu, 14 Juni 2025, pukul 00:25 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Benny Setyawan, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/afb2e581-c8aa-4aee-aea6-6a985b503249/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Sabtu, 14 Juni 2025, pukul 00:25 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250614003519.png"
+            }
+        },
+        {
+            "id": "10ce2c86-6048-48cd-b078-764340857fff",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-13",
+            "local_time": "22:29",
+            "local_datetime": "2025-06-13 22:29:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-13T15:29:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250613224046.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 13 Juni 2025, pukul 22:29 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Benny Setyawan, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/10ce2c86-6048-48cd-b078-764340857fff/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 13 Juni 2025, pukul 22:29 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah selatan dan barat daya. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250613224046.png"
+            }
+        },
+        {
+            "id": "f84a1229-d4f9-4989-aeb0-f66ffd1001a2",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-13",
+            "local_time": "17:49",
+            "local_datetime": "2025-06-13 17:49:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-13T10:49:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250613175942.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 13 Juni 2025, pukul 17:49 WIB dengan tinggi kolom abu teramati ± 750 m di atas puncak (± 4082.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Benny Setyawan, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/f84a1229-d4f9-4989-aeb0-f66ffd1001a2/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 13 Juni 2025, pukul 17:49 WIB dengan tinggi kolom abu teramati ± 750 m di atas puncak (± 4082.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250613175942.png"
+            }
+        },
+        {
+            "id": "3ab1c4b1-3a18-41c9-a899-2d30c60ff890",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-13",
+            "local_time": "03:07",
+            "local_datetime": "2025-06-13 03:07:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-12T20:07:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250613030838.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 13 Juni 2025, pukul 03:07 WIB dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 4232.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Burhan Alethea, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/3ab1c4b1-3a18-41c9-a899-2d30c60ff890/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 13 Juni 2025, pukul 03:07 WIB dengan tinggi kolom abu teramati ± 900 m di atas puncak (± 4232.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250613030838.png"
+            }
+        },
+        {
+            "id": "8edffa9a-c831-49ec-8218-d9a3d9010b4f",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-13",
+            "local_time": "02:20",
+            "local_datetime": "2025-06-13 02:20:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-12T19:20:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250613022414.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 13 Juni 2025, pukul 02:20 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 3732.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Burhan Alethea, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/8edffa9a-c831-49ec-8218-d9a3d9010b4f/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 13 Juni 2025, pukul 02:20 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 3732.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250613022414.png"
+            }
+        },
+        {
+            "id": "ca6a75b4-7238-4347-81ff-464e23dfc66a",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-12",
+            "local_time": "04:41",
+            "local_datetime": "2025-06-12 04:41:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-11T21:41:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250612054248.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 12 Juni 2025, pukul 04:41 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Mukijo",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/ca6a75b4-7238-4347-81ff-464e23dfc66a/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 12 Juni 2025, pukul 04:41 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah selatan. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250612054248.png"
+            }
+        },
+        {
+            "id": "5cb9514c-b604-4a88-b7b9-b64afbb29671",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-12",
+            "local_time": "04:30",
+            "local_datetime": "2025-06-12 04:30:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-11T21:30:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250612043712.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 12 Juni 2025, pukul 04:30 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Mukijo",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/5cb9514c-b604-4a88-b7b9-b64afbb29671/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 12 Juni 2025, pukul 04:30 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250612043712.png"
+            }
+        },
+        {
+            "id": "0f3960de-3076-42fe-9f41-79fb2fedb9d1",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-12",
+            "local_time": "03:00",
+            "local_datetime": "2025-06-12 03:00:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-11T20:00:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250612030928.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 12 Juni 2025, pukul 03:00 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Mukijo",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/0f3960de-3076-42fe-9f41-79fb2fedb9d1/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 12 Juni 2025, pukul 03:00 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250612030928.png"
+            }
+        },
+        {
+            "id": "f3284652-e39a-4eba-9a3b-a7c441714c11",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-12",
+            "local_time": "02:05",
+            "local_datetime": "2025-06-12 02:05:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-11T19:05:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250612020928.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 12 Juni 2025, pukul 02:05 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang hingga tebal ke arah tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Mukijo",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/f3284652-e39a-4eba-9a3b-a7c441714c11/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 12 Juni 2025, pukul 02:05 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang hingga tebal ke arah tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250612020928.png"
+            }
+        },
+        {
+            "id": "9282fee4-c575-44c8-8dc5-3f09c9423972",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-12",
+            "local_time": "00:55",
+            "local_datetime": "2025-06-12 00:55:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-11T17:55:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250612010004.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 12 Juni 2025, pukul 00:55 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah selatan, barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Mukijo",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/9282fee4-c575-44c8-8dc5-3f09c9423972/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 12 Juni 2025, pukul 00:55 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 4332.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah selatan, barat daya dan barat. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250612010004.png"
+            }
+        },
+        {
+            "id": "ed97da48-939b-4001-be22-6604148fa859",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-11",
+            "local_time": "19:50",
+            "local_datetime": "2025-06-11 19:50:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-11T12:50:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250611195647.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Rabu, 11 Juni 2025, pukul 19:50 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 3932.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Mukijo",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/ed97da48-939b-4001-be22-6604148fa859/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Rabu, 11 Juni 2025, pukul 19:50 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 3932.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250611195647.png"
+            }
+        },
+        {
+            "id": "e760f15a-17fc-4d06-8273-f7c38e896afc",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-11",
+            "local_time": "09:18",
+            "local_datetime": "2025-06-11 09:18:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-11T02:18:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250611092251.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Rabu, 11 Juni 2025, pukul 09:18 WIB dengan tinggi kolom abu teramati ± 750 m di atas puncak (± 4082.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah timur laut dan timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Benny Setyawan, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/e760f15a-17fc-4d06-8273-f7c38e896afc/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Rabu, 11 Juni 2025, pukul 09:18 WIB dengan tinggi kolom abu teramati ± 750 m di atas puncak (± 4082.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang hingga tebal ke arah timur laut dan timur. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250611092251.png"
+            }
+        },
+        {
+            "id": "e6ab2b56-d0f0-45be-b4b2-711bed7c5510",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-08",
+            "local_time": "23:29",
+            "local_datetime": "2025-06-08 23:29:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-08T16:29:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250608233146.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Minggu, 08 Juni 2025, pukul 23:29 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 3732.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Burhan Alethea, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/e6ab2b56-d0f0-45be-b4b2-711bed7c5510/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Minggu, 08 Juni 2025, pukul 23:29 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 3732.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250608233146.png"
+            }
+        },
+        {
+            "id": "40f4cd72-d62a-494a-a427-520808967976",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-07",
+            "local_time": "07:19",
+            "local_datetime": "2025-06-07 07:19:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-07T00:19:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250607072137.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Sabtu, 07 Juni 2025, pukul 07:19 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 3732.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Agung Tri Subekti, S.Tr.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/40f4cd72-d62a-494a-a427-520808967976/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Sabtu, 07 Juni 2025, pukul 07:19 WIB dengan tinggi kolom abu teramati ± 400 m di atas puncak (± 3732.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250607072137.png"
+            }
+        },
+        {
+            "id": "9bee8eac-f620-4329-b8f9-cd7a209cf038",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-06",
+            "local_time": "12:16",
+            "local_datetime": "2025-06-06 12:16:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-06T05:16:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250606123123.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 06 Juni 2025, pukul 12:16 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 3832.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Agung Tri Subekti, S.Tr.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/9bee8eac-f620-4329-b8f9-cd7a209cf038/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Jumat, 06 Juni 2025, pukul 12:16 WIB dengan tinggi kolom abu teramati ± 500 m di atas puncak (± 3832.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah utara dan timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250606123123.png"
+            }
+        },
+        {
+            "id": "ab3114e3-aabc-4fbc-8677-01fc01907eca",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-06-05",
+            "local_time": "12:25",
+            "local_datetime": "2025-06-05 12:25:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-06-05T05:25:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250605123420.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 05 Juni 2025, pukul 12:25 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 3932.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 0.0 mm dan durasi 0.0 detik."
+            },
+            "pelapor": "Mukijo",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/ab3114e3-aabc-4fbc-8677-01fc01907eca/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 05 Juni 2025, pukul 12:25 WIB dengan tinggi kolom abu teramati ± 600 m di atas puncak (± 3932.0 m di atas permukaan laut). Kolom abu teramati berwarna putih hingga kelabu dengan intensitas sedang ke arah timur laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 0.0 mm dan durasi sementara +/- 0.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250605123420.png"
+            }
+        },
+        {
+            "id": "2d1f649e-9f0c-4278-bb55-4f2ab22006c6",
+            "code_ga": "RAU",
+            "nama_gunung_api": "Raung",
+            "latitude": -8.125,
+            "longitude": 114.042,
+            "elevation": 3332.0,
+            "local_date": "2025-03-13",
+            "local_time": "06:59",
+            "local_datetime": "2025-03-13 06:59:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2025-03-12T23:59:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250313075134.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "Masyarakat dan pengunjung/wisatawan tidak mendekati pusat erupsi di kawah puncak dengan radius 3 km dan menuruni kaldera serta bermalam di kawasan kawah.",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 13 Maret 2025, pukul 06:59 WIB dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 4832.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 7.0 mm dan durasi sementara +/- 34.0 detik.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 7.0 mm dan durasi 34.0 detik."
+            },
+            "pelapor": "Burhan Alethea, A.Md.",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/2d1f649e-9f0c-4278-bb55-4f2ab22006c6/detail",
+                "description": "Telah terjadi erupsi G. Raung,Jawa Timur pada hari Kamis, 13 Maret 2025, pukul 06:59 WIB dengan tinggi kolom abu teramati ± 1500 m di atas puncak (± 4832.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas tebal ke arah barat dan barat laut. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 7.0 mm dan durasi sementara +/- 34.0 detik.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_RAU20250313075134.png"
+            }
+        }
+    ]
+}

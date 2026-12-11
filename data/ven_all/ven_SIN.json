@@ -1,0 +1,65 @@
+{
+    "gunung_api": "Sinabung",
+    "kode": "SIN",
+    "periode": {
+        "mulai": "2025-01-01",
+        "akhir": "2026-12-10"
+    },
+    "total_data": 2,
+    "total_halaman": 1,
+    "halaman_terunduh": 1,
+    "data": [
+        {
+            "id": "14510ec0-ecdc-40a9-907b-04c8eb537d8f",
+            "code_ga": "SIN",
+            "nama_gunung_api": "Sinabung",
+            "latitude": 3.17,
+            "longitude": 98.392,
+            "elevation": 2460.0,
+            "local_date": "2026-09-02",
+            "local_time": "07:20",
+            "local_datetime": "2026-09-02 07:20:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2026-09-02T00:20:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SIN20260902071847.png",
+            "tingkat_aktivitas": "Level III (Siaga)",
+            "rekomendasi": "1. Masyarakat dan pengunjung/wisatawan agar tidak melakukan aktivitas pada desa-desa yang sudah direlokasi, serta lokasi di dalam radius radial 3 km dari puncak G.Sinabung, serta radius 6 km untuk sektoral selatan-timur\n2. Masyarakat yang berada dan bermukim di dekat sungai-sungai yang berhulu di G. Sinabung agar tetap waspada terhadap bahaya lahar.\n3. Pemerintah Daerah Kabupaten Karo agar senantiasa berkoordinasi dengan Pusat Vulkanologi dan Mitigasi Bencana Geologi atau Pos Pengamatan Gunung api Sinabung",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Sinabung,SUMATERA UTARA pada hari Rabu, 02 September 2026, pukul 07:20 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 3460.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu hingga coklat dengan intensitas tebal ke arah timur dan tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 2.0 mm dan durasi sementara +/- 1800.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 2.0 mm dan durasi 1800.0 detik."
+            },
+            "pelapor": "Henry M.T Simatupang",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/14510ec0-ecdc-40a9-907b-04c8eb537d8f/detail",
+                "description": "Telah terjadi erupsi G. Sinabung,SUMATERA UTARA pada hari Rabu, 02 September 2026, pukul 07:20 WIB dengan tinggi kolom abu teramati ± 1000 m di atas puncak (± 3460.0 m di atas permukaan laut). Kolom abu teramati berwarna kelabu hingga coklat dengan intensitas tebal ke arah timur dan tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 2.0 mm dan durasi sementara +/- 1800.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SIN20260902071847.png"
+            }
+        },
+        {
+            "id": "6a56f164-36ee-42c7-91f9-64f076191e06",
+            "code_ga": "SIN",
+            "nama_gunung_api": "Sinabung",
+            "latitude": 3.17,
+            "longitude": 98.392,
+            "elevation": 2460.0,
+            "local_date": "2026-08-31",
+            "local_time": "10:17",
+            "local_datetime": "2026-08-31 10:17:00",
+            "time_zone": "WIB",
+            "iso_datetime": "2026-08-31T03:17:00Z",
+            "foto": "https://magma.vsi.esdm.go.id/img/crs/VEN_SIN20260831111503.png",
+            "tingkat_aktivitas": "Level II (Waspada)",
+            "rekomendasi": "1. Masyarakat dan pengunjung/wisatawan agar tidak melakukan aktivitas pada desa-desa yang sudah direlokasi, serta lokasi di dalam radius radial 3 km dari puncak G.Sinabung, serta radius 4.5 km untuk sektoral selatan-timur\n2. Masyarakat yang berada dan bermukim di dekat sungai-sungai yang berhulu di G. Sinabung agar tetap waspada terhadap bahaya lahar.\n3. Pemerintah Daerah Kabupaten Karo agar senantiasa berkoordinasi dengan Pusat Vulkanologi dan Mitigasi Bencana Geologi atau Pos Pengamatan Gunung api Sinabung",
+            "deskripsi": {
+                "visual": "Telah terjadi erupsi G. Sinabung,SUMATERA UTARA pada hari Senin, 31 Agustus 2026, pukul 10:17 WIB dengan tinggi kolom abu teramati ± 3500 m di atas puncak (± 5960.0 m di atas permukaan laut). Kolom abu teramati berwarna hitam dengan intensitas tebal ke arah timur dan tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 120.0 mm dan durasi sementara +/- 3708.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "instrumental": "Erupsi ini terekam di seismograf dengan amplitudo maksimum 120.0 mm dan durasi 3708.0 detik."
+            },
+            "pelapor": "Henry M.T Simatupang",
+            "share": {
+                "url": "https://magma.esdm.go.id/volcano/eruption-notice/6a56f164-36ee-42c7-91f9-64f076191e06/detail",
+                "description": "Telah terjadi erupsi G. Sinabung,SUMATERA UTARA pada hari Senin, 31 Agustus 2026, pukul 10:17 WIB dengan tinggi kolom abu teramati ± 3500 m di atas puncak (± 5960.0 m di atas permukaan laut). Kolom abu teramati berwarna hitam dengan intensitas tebal ke arah timur dan tenggara. \n\nLetusan ini terekam di seismogram dengan amplitudo maksimum 120.0 mm dan durasi sementara +/- 3708.0 detik.\n\nLetusan masih berlangsung saat laporan ini dibuat.",
+                "photo": "https://magma.vsi.esdm.go.id/img/crs/VEN_SIN20260831111503.png"
+            }
+        }
+    ]
+}
