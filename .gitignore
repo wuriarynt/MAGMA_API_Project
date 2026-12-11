@@ -1,5 +1,12 @@
 .venv/
 .env
+.token.json
 __pycache__/
 *.pyc
 .streamlit/secrets.toml
+
+# Cache sementara
+data/cache/
+
+# File unduhan yang belum selesai
+data/ven_all/*.tmp
