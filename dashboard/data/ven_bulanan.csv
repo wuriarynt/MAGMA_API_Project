@@ -1,0 +1,289 @@
+﻿kode,nama,periode,jumlah_catatan,dalam_jendela_gunung
+BRO,Bromo,2025-01,0,False
+BRO,Bromo,2025-02,0,False
+BRO,Bromo,2025-03,0,False
+BRO,Bromo,2025-04,0,False
+BRO,Bromo,2025-05,0,False
+BRO,Bromo,2025-06,0,False
+BRO,Bromo,2025-07,0,False
+BRO,Bromo,2025-08,0,False
+BRO,Bromo,2025-09,0,False
+BRO,Bromo,2025-10,0,False
+BRO,Bromo,2025-11,0,False
+BRO,Bromo,2025-12,0,False
+BRO,Bromo,2026-01,0,False
+BRO,Bromo,2026-02,0,False
+BRO,Bromo,2026-03,0,False
+BRO,Bromo,2026-04,0,False
+BRO,Bromo,2026-05,0,False
+BRO,Bromo,2026-06,0,False
+BRO,Bromo,2026-07,0,False
+BRO,Bromo,2026-08,0,False
+BRO,Bromo,2026-09,0,False
+BRO,Bromo,2026-10,0,False
+BRO,Bromo,2026-11,1,True
+BRO,Bromo,2026-12,0,False
+DEM,Dempo,2025-01,1,True
+DEM,Dempo,2025-02,1,True
+DEM,Dempo,2025-03,0,True
+DEM,Dempo,2025-04,0,True
+DEM,Dempo,2025-05,0,True
+DEM,Dempo,2025-06,0,True
+DEM,Dempo,2025-07,0,True
+DEM,Dempo,2025-08,3,True
+DEM,Dempo,2025-09,0,True
+DEM,Dempo,2025-10,0,True
+DEM,Dempo,2025-11,0,True
+DEM,Dempo,2025-12,0,True
+DEM,Dempo,2026-01,0,True
+DEM,Dempo,2026-02,0,True
+DEM,Dempo,2026-03,0,True
+DEM,Dempo,2026-04,2,True
+DEM,Dempo,2026-05,0,True
+DEM,Dempo,2026-06,1,True
+DEM,Dempo,2026-07,0,False
+DEM,Dempo,2026-08,0,False
+DEM,Dempo,2026-09,0,False
+DEM,Dempo,2026-10,0,False
+DEM,Dempo,2026-11,0,False
+DEM,Dempo,2026-12,0,False
+DUK,Dukono,2025-01,3,True
+DUK,Dukono,2025-02,10,True
+DUK,Dukono,2025-03,51,True
+DUK,Dukono,2025-04,56,True
+DUK,Dukono,2025-05,103,True
+DUK,Dukono,2025-06,147,True
+DUK,Dukono,2025-07,88,True
+DUK,Dukono,2025-08,31,True
+DUK,Dukono,2025-09,11,True
+DUK,Dukono,2025-10,0,True
+DUK,Dukono,2025-11,0,True
+DUK,Dukono,2025-12,0,True
+DUK,Dukono,2026-01,0,True
+DUK,Dukono,2026-02,1,True
+DUK,Dukono,2026-03,6,True
+DUK,Dukono,2026-04,77,True
+DUK,Dukono,2026-05,70,True
+DUK,Dukono,2026-06,62,True
+DUK,Dukono,2026-07,9,True
+DUK,Dukono,2026-08,4,True
+DUK,Dukono,2026-09,6,True
+DUK,Dukono,2026-10,17,True
+DUK,Dukono,2026-11,19,True
+DUK,Dukono,2026-12,0,False
+IBU,Ibu,2025-01,0,False
+IBU,Ibu,2025-02,0,False
+IBU,Ibu,2025-03,0,False
+IBU,Ibu,2025-04,0,False
+IBU,Ibu,2025-05,0,False
+IBU,Ibu,2025-06,0,False
+IBU,Ibu,2025-07,0,False
+IBU,Ibu,2025-08,0,False
+IBU,Ibu,2025-09,0,False
+IBU,Ibu,2025-10,0,False
+IBU,Ibu,2025-11,0,False
+IBU,Ibu,2025-12,0,False
+IBU,Ibu,2026-01,0,False
+IBU,Ibu,2026-02,0,False
+IBU,Ibu,2026-03,0,False
+IBU,Ibu,2026-04,0,False
+IBU,Ibu,2026-05,0,False
+IBU,Ibu,2026-06,0,False
+IBU,Ibu,2026-07,0,False
+IBU,Ibu,2026-08,0,False
+IBU,Ibu,2026-09,16,True
+IBU,Ibu,2026-10,241,True
+IBU,Ibu,2026-11,240,True
+IBU,Ibu,2026-12,73,True
+KAR,Karangetang,2025-01,0,False
+KAR,Karangetang,2025-02,0,False
+KAR,Karangetang,2025-03,0,False
+KAR,Karangetang,2025-04,0,False
+KAR,Karangetang,2025-05,0,False
+KAR,Karangetang,2025-06,0,False
+KAR,Karangetang,2025-07,0,False
+KAR,Karangetang,2025-08,0,False
+KAR,Karangetang,2025-09,0,False
+KAR,Karangetang,2025-10,1,True
+KAR,Karangetang,2025-11,0,True
+KAR,Karangetang,2025-12,0,True
+KAR,Karangetang,2026-01,0,True
+KAR,Karangetang,2026-02,0,True
+KAR,Karangetang,2026-03,0,True
+KAR,Karangetang,2026-04,0,True
+KAR,Karangetang,2026-05,0,True
+KAR,Karangetang,2026-06,0,True
+KAR,Karangetang,2026-07,1,True
+KAR,Karangetang,2026-08,2,True
+KAR,Karangetang,2026-09,1,True
+KAR,Karangetang,2026-10,24,True
+KAR,Karangetang,2026-11,23,True
+KAR,Karangetang,2026-12,8,True
+KRA,Anak Krakatau,2025-01,0,False
+KRA,Anak Krakatau,2025-02,0,False
+KRA,Anak Krakatau,2025-03,0,False
+KRA,Anak Krakatau,2025-04,0,False
+KRA,Anak Krakatau,2025-05,0,False
+KRA,Anak Krakatau,2025-06,0,False
+KRA,Anak Krakatau,2025-07,0,False
+KRA,Anak Krakatau,2025-08,0,False
+KRA,Anak Krakatau,2025-09,0,False
+KRA,Anak Krakatau,2025-10,0,False
+KRA,Anak Krakatau,2025-11,0,False
+KRA,Anak Krakatau,2025-12,0,False
+KRA,Anak Krakatau,2026-01,0,False
+KRA,Anak Krakatau,2026-02,0,False
+KRA,Anak Krakatau,2026-03,0,False
+KRA,Anak Krakatau,2026-04,0,False
+KRA,Anak Krakatau,2026-05,0,False
+KRA,Anak Krakatau,2026-06,0,False
+KRA,Anak Krakatau,2026-07,21,True
+KRA,Anak Krakatau,2026-08,89,True
+KRA,Anak Krakatau,2026-09,20,True
+KRA,Anak Krakatau,2026-10,56,True
+KRA,Anak Krakatau,2026-11,0,False
+KRA,Anak Krakatau,2026-12,0,False
+LEW,Ili Lewotolok,2025-01,10,True
+LEW,Ili Lewotolok,2025-02,16,True
+LEW,Ili Lewotolok,2025-03,19,True
+LEW,Ili Lewotolok,2025-04,9,True
+LEW,Ili Lewotolok,2025-05,19,True
+LEW,Ili Lewotolok,2025-06,54,True
+LEW,Ili Lewotolok,2025-07,73,True
+LEW,Ili Lewotolok,2025-08,51,True
+LEW,Ili Lewotolok,2025-09,34,True
+LEW,Ili Lewotolok,2025-10,5,True
+LEW,Ili Lewotolok,2025-11,1,True
+LEW,Ili Lewotolok,2025-12,0,True
+LEW,Ili Lewotolok,2026-01,20,True
+LEW,Ili Lewotolok,2026-02,4,True
+LEW,Ili Lewotolok,2026-03,5,True
+LEW,Ili Lewotolok,2026-04,6,True
+LEW,Ili Lewotolok,2026-05,2,True
+LEW,Ili Lewotolok,2026-06,10,True
+LEW,Ili Lewotolok,2026-07,14,True
+LEW,Ili Lewotolok,2026-08,20,True
+LEW,Ili Lewotolok,2026-09,81,True
+LEW,Ili Lewotolok,2026-10,9,True
+LEW,Ili Lewotolok,2026-11,3,True
+LEW,Ili Lewotolok,2026-12,0,False
+LWK,Lewotobi Laki-laki,2025-01,35,True
+LWK,Lewotobi Laki-laki,2025-02,77,True
+LWK,Lewotobi Laki-laki,2025-03,118,True
+LWK,Lewotobi Laki-laki,2025-04,153,True
+LWK,Lewotobi Laki-laki,2025-05,34,True
+LWK,Lewotobi Laki-laki,2025-06,18,True
+LWK,Lewotobi Laki-laki,2025-07,12,True
+LWK,Lewotobi Laki-laki,2025-08,53,True
+LWK,Lewotobi Laki-laki,2025-09,162,True
+LWK,Lewotobi Laki-laki,2025-10,40,True
+LWK,Lewotobi Laki-laki,2025-11,0,True
+LWK,Lewotobi Laki-laki,2025-12,0,True
+LWK,Lewotobi Laki-laki,2026-01,0,True
+LWK,Lewotobi Laki-laki,2026-02,0,True
+LWK,Lewotobi Laki-laki,2026-03,16,True
+LWK,Lewotobi Laki-laki,2026-04,42,True
+LWK,Lewotobi Laki-laki,2026-05,0,True
+LWK,Lewotobi Laki-laki,2026-06,295,True
+LWK,Lewotobi Laki-laki,2026-07,326,True
+LWK,Lewotobi Laki-laki,2026-08,180,True
+LWK,Lewotobi Laki-laki,2026-09,0,False
+LWK,Lewotobi Laki-laki,2026-10,0,False
+LWK,Lewotobi Laki-laki,2026-11,0,False
+LWK,Lewotobi Laki-laki,2026-12,0,False
+MAR,Marapi,2025-01,12,True
+MAR,Marapi,2025-02,8,True
+MAR,Marapi,2025-03,9,True
+MAR,Marapi,2025-04,20,True
+MAR,Marapi,2025-05,15,True
+MAR,Marapi,2025-06,3,True
+MAR,Marapi,2025-07,13,True
+MAR,Marapi,2025-08,10,True
+MAR,Marapi,2025-09,15,True
+MAR,Marapi,2025-10,4,True
+MAR,Marapi,2025-11,4,True
+MAR,Marapi,2025-12,9,True
+MAR,Marapi,2026-01,10,True
+MAR,Marapi,2026-02,12,True
+MAR,Marapi,2026-03,10,True
+MAR,Marapi,2026-04,8,True
+MAR,Marapi,2026-05,7,True
+MAR,Marapi,2026-06,4,True
+MAR,Marapi,2026-07,1,True
+MAR,Marapi,2026-08,0,True
+MAR,Marapi,2026-09,2,True
+MAR,Marapi,2026-10,7,True
+MAR,Marapi,2026-11,6,True
+MAR,Marapi,2026-12,3,True
+RAU,Raung,2025-01,0,False
+RAU,Raung,2025-02,0,False
+RAU,Raung,2025-03,1,True
+RAU,Raung,2025-04,0,True
+RAU,Raung,2025-05,0,True
+RAU,Raung,2025-06,39,True
+RAU,Raung,2025-07,7,True
+RAU,Raung,2025-08,0,False
+RAU,Raung,2025-09,0,False
+RAU,Raung,2025-10,0,False
+RAU,Raung,2025-11,0,False
+RAU,Raung,2025-12,0,False
+RAU,Raung,2026-01,0,False
+RAU,Raung,2026-02,0,False
+RAU,Raung,2026-03,0,False
+RAU,Raung,2026-04,0,False
+RAU,Raung,2026-05,0,False
+RAU,Raung,2026-06,0,False
+RAU,Raung,2026-07,0,False
+RAU,Raung,2026-08,0,False
+RAU,Raung,2026-09,0,False
+RAU,Raung,2026-10,0,False
+RAU,Raung,2026-11,0,False
+RAU,Raung,2026-12,0,False
+SIN,Sinabung,2025-01,0,False
+SIN,Sinabung,2025-02,0,False
+SIN,Sinabung,2025-03,0,False
+SIN,Sinabung,2025-04,0,False
+SIN,Sinabung,2025-05,0,False
+SIN,Sinabung,2025-06,0,False
+SIN,Sinabung,2025-07,0,False
+SIN,Sinabung,2025-08,0,False
+SIN,Sinabung,2025-09,0,False
+SIN,Sinabung,2025-10,0,False
+SIN,Sinabung,2025-11,0,False
+SIN,Sinabung,2025-12,0,False
+SIN,Sinabung,2026-01,0,False
+SIN,Sinabung,2026-02,0,False
+SIN,Sinabung,2026-03,0,False
+SIN,Sinabung,2026-04,0,False
+SIN,Sinabung,2026-05,0,False
+SIN,Sinabung,2026-06,0,False
+SIN,Sinabung,2026-07,0,False
+SIN,Sinabung,2026-08,1,True
+SIN,Sinabung,2026-09,1,True
+SIN,Sinabung,2026-10,0,False
+SIN,Sinabung,2026-11,0,False
+SIN,Sinabung,2026-12,0,False
+SMR,Semeru,2025-01,460,True
+SMR,Semeru,2025-02,365,True
+SMR,Semeru,2025-03,350,True
+SMR,Semeru,2025-04,282,True
+SMR,Semeru,2025-05,278,True
+SMR,Semeru,2025-06,219,True
+SMR,Semeru,2025-07,209,True
+SMR,Semeru,2025-08,202,True
+SMR,Semeru,2025-09,169,True
+SMR,Semeru,2025-10,194,True
+SMR,Semeru,2025-11,147,True
+SMR,Semeru,2025-12,269,True
+SMR,Semeru,2026-01,219,True
+SMR,Semeru,2026-02,194,True
+SMR,Semeru,2026-03,249,True
+SMR,Semeru,2026-04,241,True
+SMR,Semeru,2026-05,228,True
+SMR,Semeru,2026-06,246,True
+SMR,Semeru,2026-07,186,True
+SMR,Semeru,2026-08,209,True
+SMR,Semeru,2026-09,178,True
+SMR,Semeru,2026-10,182,True
+SMR,Semeru,2026-11,185,True
+SMR,Semeru,2026-12,70,True

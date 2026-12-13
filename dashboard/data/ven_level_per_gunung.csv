@@ -1,0 +1,21 @@
+﻿kode,nama,tingkat_aktivitas,jumlah
+BRO,Bromo,Level II (Waspada),1
+DEM,Dempo,Level II (Waspada),8
+DUK,Dukono,Level II (Waspada),770
+DUK,Dukono,Level IV (Awas),1
+IBU,Ibu,Level II (Waspada),570
+KAR,Karangetang,Level II (Waspada),60
+KRA,Anak Krakatau,Level II (Waspada),17
+KRA,Anak Krakatau,Level III (Siaga),169
+LEW,Ili Lewotolok,Level II (Waspada),300
+LEW,Ili Lewotolok,Level III (Siaga),165
+LWK,Lewotobi Laki-laki,Level II (Waspada),58
+LWK,Lewotobi Laki-laki,Level III (Siaga),1275
+LWK,Lewotobi Laki-laki,Level IV (Awas),228
+MAR,Marapi,Level II (Waspada),192
+RAU,Raung,Level II (Waspada),47
+SIN,Sinabung,Level II (Waspada),1
+SIN,Sinabung,Level III (Siaga),1
+SMR,Semeru,Level II (Waspada),2802
+SMR,Semeru,Level III (Siaga),2663
+SMR,Semeru,Level IV (Awas),66
