@@ -8823,3 +8823,577 @@ da96b897-234f-4a03-88e8-2a8b7ce9d8d6,SMR,Semeru,2025-01-01 05:43:00,False,,,,,,2
 aa6c37b7-3deb-431a-8a23-adb429c760d1,SMR,Semeru,2025-01-01 01:27:00,False,,,,,,20.0,119.0,20.0,119.0,False,False,True,visual tidak teramati
 1410c256-9cb1-4d4f-9de0-b10eebade330,SMR,Semeru,2025-01-01 01:14:00,False,,,,,,16.0,62.0,16.0,62.0,False,False,True,visual tidak teramati
 2ca3d7c5-05b9-4820-bdb9-d78c8fae33ef,SMR,Semeru,2025-01-01 01:12:00,False,,,,,,15.0,57.0,15.0,57.0,False,False,True,visual tidak teramati
+15bb41f0-a32e-4b0b-b246-3b611fcea446,IBU,Ibu,2026-12-10 22:18:00,True,600.0,1925.0,kelabu,sedang,barat,28.0,65.0,28.0,65.0,False,False,False,abu teramati
+3acd6e72-76e0-43b9-8c43-b0d720f75835,IBU,Ibu,2026-12-10 20:17:00,True,300.0,1625.0,kelabu,sedang,barat,28.0,47.0,28.0,47.0,False,False,False,abu teramati
+37c2e6fd-45aa-49da-93fe-e1071a70cec0,IBU,Ibu,2026-12-10 17:23:00,False,,,,,,28.0,65.0,28.0,65.0,False,False,False,visual tidak teramati
+ce3ec005-4832-44d9-81a0-e28448839893,IBU,Ibu,2026-12-10 12:18:00,True,400.0,1725.0,kelabu,sedang,barat laut,28.0,55.0,28.0,55.0,False,False,False,abu teramati
+da59fb9e-0674-4ff2-b154-e2bbd803cf23,IBU,Ibu,2026-12-10 10:33:00,True,600.0,1925.0,kelabu,sedang,barat laut,28.0,63.0,28.0,63.0,False,False,False,abu teramati
+0088f7b7-64b7-429c-ac1c-fa2684a70852,IBU,Ibu,2026-12-10 00:43:00,False,,,,,,28.0,49.0,28.0,49.0,False,False,False,visual tidak teramati
+454563f0-88cd-48d0-9214-e7e382fba6e9,IBU,Ibu,2026-12-09 22:32:00,False,,,,,,28.0,53.0,28.0,53.0,False,False,False,visual tidak teramati
+ae6bafef-a7d6-4b26-b3b6-ae982bdeeb2a,IBU,Ibu,2026-12-09 21:37:00,True,200.0,1525.0,kelabu,sedang,tenggara,28.0,41.0,28.0,41.0,False,False,False,abu teramati
+e2678af9-ac86-4d82-a328-26cc1e22b243,IBU,Ibu,2026-12-09 21:06:00,True,500.0,1825.0,kelabu,sedang,tenggara,28.0,50.0,28.0,50.0,False,False,False,abu teramati
+fbfec817-dc5e-41b2-a154-c7bf69439e37,IBU,Ibu,2026-12-09 15:04:00,False,,,,,,28.0,42.0,28.0,42.0,False,False,False,visual tidak teramati
+3ab74518-a717-4c8f-b32a-764526f25f88,IBU,Ibu,2026-12-09 11:08:00,False,,,,,,28.0,53.0,28.0,53.0,False,False,False,visual tidak teramati
+3c9559b7-2752-4043-8998-10bda8caf599,IBU,Ibu,2026-12-09 09:35:00,False,,,,,,28.0,41.0,28.0,41.0,False,False,False,visual tidak teramati
+25ae5f00-153f-4edd-bd0a-f1d6943fe8a3,IBU,Ibu,2026-12-09 01:21:00,True,500.0,1825.0,kelabu,tebal,selatan,28.0,77.0,28.0,77.0,False,False,False,abu teramati
+d27dea91-7ce0-4982-bbcf-5332fb8097fd,IBU,Ibu,2026-12-08 23:10:00,True,500.0,1825.0,kelabu,tebal,selatan,28.0,69.0,28.0,69.0,False,False,False,abu teramati
+581c53f0-ac9f-4df1-8594-fe1827de75ea,IBU,Ibu,2026-12-08 22:00:00,True,500.0,1825.0,kelabu,tebal,selatan,28.0,58.0,28.0,58.0,False,False,False,abu teramati
+5ccff5ff-a9ea-41ea-86e7-4b4ca7302e1d,IBU,Ibu,2026-12-08 20:56:00,True,500.0,1825.0,kelabu,tebal,selatan,28.0,65.0,28.0,65.0,False,False,False,abu teramati
+cc2d77ea-8ca7-4985-b6e6-e97774f634ab,IBU,Ibu,2026-12-08 19:58:00,True,500.0,1825.0,kelabu,tebal,barat daya,28.0,46.0,28.0,46.0,False,False,False,abu teramati
+4b27bf93-d3e5-48a8-9551-54cc2d6727db,IBU,Ibu,2026-12-08 13:12:00,False,,,,,,28.0,47.0,28.0,47.0,False,False,False,visual tidak teramati
+4fd555b7-6b3f-4c02-b172-fb2b4ae98722,IBU,Ibu,2026-12-08 10:30:00,True,600.0,1925.0,kelabu,tebal,barat daya,28.0,66.0,28.0,66.0,False,False,False,abu teramati
+61783824-db70-47b7-aa44-49ccf471c69c,IBU,Ibu,2026-12-08 09:13:00,False,,,,,,28.0,65.0,28.0,65.0,False,False,False,visual tidak teramati
+5368961b-dbd4-4913-a4c8-628435603a8c,IBU,Ibu,2026-12-08 08:00:00,True,500.0,1825.0,kelabu,tebal,barat daya,28.0,64.0,28.0,64.0,False,False,False,abu teramati
+b438f98c-c5b9-4a0a-939f-34d0efed7f9a,IBU,Ibu,2026-12-08 06:39:00,True,200.0,1525.0,kelabu,tebal,barat daya,28.0,62.0,28.0,62.0,False,False,False,abu teramati
+e7abe39f-2b82-4da4-a5d2-9466239557b2,IBU,Ibu,2026-12-08 00:12:00,True,600.0,1925.0,kelabu,sedang,barat laut,28.0,53.0,28.0,53.0,False,False,False,abu teramati
+4aae4368-443e-4862-996c-4897da9ffb5c,IBU,Ibu,2026-12-07 22:49:00,True,300.0,1625.0,kelabu,sedang,timur laut,28.0,48.0,28.0,48.0,False,False,False,abu teramati
+7a28032d-7aec-4e9c-a309-55c8c12a9a74,IBU,Ibu,2026-12-07 20:51:00,True,300.0,1625.0,kelabu,sedang,barat laut,28.0,57.0,28.0,57.0,False,False,False,abu teramati
+8bc13bb6-33fb-4f9c-b678-ffc918eb6cfc,IBU,Ibu,2026-12-07 15:30:00,False,,,,,,28.0,61.0,28.0,61.0,False,False,False,visual tidak teramati
+df488cf0-6f6a-496d-aa29-711a6ac59a23,IBU,Ibu,2026-12-07 13:10:00,False,,,,,,28.0,52.0,28.0,52.0,False,False,False,visual tidak teramati
+e59b8d16-0b5f-43ce-9484-23d5b9c9b7a2,IBU,Ibu,2026-12-07 10:07:00,True,300.0,1625.0,kelabu,sedang,timur laut,28.0,49.0,28.0,49.0,False,False,False,abu teramati
+2b79e86e-3c60-42e6-82aa-92be8c402adb,IBU,Ibu,2026-12-07 01:05:00,True,600.0,1925.0,kelabu,sedang,timur laut,28.0,51.0,28.0,51.0,False,False,False,abu teramati
+9be4ce62-ce90-4c65-b219-c84f1c8fb7f9,IBU,Ibu,2026-12-06 23:24:00,False,,,,,,28.0,48.0,28.0,48.0,False,False,False,visual tidak teramati
+0db883f5-206d-4f72-a6d3-ea84d10e1af1,IBU,Ibu,2026-12-06 20:49:00,False,,,,,,28.0,87.0,28.0,87.0,False,False,False,visual tidak teramati
+0f45b9c9-c0c1-4231-bcd0-8ca09c347ec6,IBU,Ibu,2026-12-06 19:08:00,True,500.0,1825.0,kelabu,sedang,barat laut,28.0,47.0,28.0,47.0,False,False,False,abu teramati
+5ca26082-6794-40b5-a53d-c4762900ca2b,IBU,Ibu,2026-12-06 15:40:00,True,300.0,1625.0,kelabu,sedang,timur laut,28.0,51.0,28.0,51.0,False,False,False,abu teramati
+9bf069ea-af11-4bb4-927d-3fd3a79485fb,IBU,Ibu,2026-12-06 13:38:00,True,500.0,1825.0,kelabu,sedang,timur laut,28.0,35.0,28.0,35.0,False,False,False,abu teramati
+0e5b7fdb-43bc-48d9-83d9-78631edd9134,IBU,Ibu,2026-12-06 09:41:00,False,,,,,,28.0,45.0,28.0,45.0,False,False,False,visual tidak teramati
+318134d0-3fa9-4daa-bb6c-c26f34b1aefc,IBU,Ibu,2026-12-06 02:06:00,True,500.0,1825.0,kelabu,tebal,barat laut,28.0,57.0,28.0,57.0,False,False,False,abu teramati
+f89fc71a-3ce6-4eb8-adfb-27b2d8a1bc95,IBU,Ibu,2026-12-06 01:03:00,True,600.0,1925.0,kelabu,tebal,barat,28.0,67.0,28.0,67.0,False,False,False,abu teramati
+560fbc4f-9735-4deb-9eae-a61bb6a5f243,IBU,Ibu,2026-12-05 23:22:00,False,,,,,,28.0,63.0,28.0,63.0,False,False,False,visual tidak teramati
+31120778-f2dd-49d3-b716-71d63525ee35,IBU,Ibu,2026-12-05 21:36:00,True,600.0,1925.0,kelabu,tebal,barat laut,28.0,57.0,28.0,57.0,False,False,False,abu teramati
+9ce5cb8c-c656-4f16-b251-cccc328b2b39,IBU,Ibu,2026-12-05 19:53:00,False,,,,,,28.0,49.0,28.0,49.0,False,False,False,visual tidak teramati
+ad36d488-b37a-4c46-9ef1-12ffba102f81,IBU,Ibu,2026-12-05 18:45:00,False,,,,,,28.0,54.0,28.0,54.0,False,False,False,visual tidak teramati
+568ec1d2-d1eb-4bac-a135-37e313be6503,IBU,Ibu,2026-12-05 12:33:00,True,400.0,1725.0,kelabu,tebal,barat,28.0,63.0,28.0,63.0,False,False,False,abu teramati
+48c669a3-9839-4e4e-8f78-9f857c270434,IBU,Ibu,2026-12-05 11:43:00,True,400.0,1725.0,kelabu,tebal,barat,28.0,52.0,28.0,52.0,False,False,False,abu teramati
+edcb3d34-6bee-4328-837a-1fab07ace746,IBU,Ibu,2026-12-05 10:24:00,True,400.0,1725.0,kelabu,tebal,barat,28.0,69.0,28.0,69.0,False,False,False,abu teramati
+745dbf7d-c839-4b0a-b900-6f2ba0dad145,IBU,Ibu,2026-12-05 09:04:00,True,400.0,1725.0,kelabu,tebal,barat,28.0,65.0,28.0,65.0,False,False,False,abu teramati
+7e8c032f-6ffa-476d-8ba7-88832eaa3190,IBU,Ibu,2026-12-04 23:53:00,True,200.0,1525.0,kelabu,sedang,timur laut,28.0,40.0,28.0,40.0,False,False,False,abu teramati
+9cc2411f-5df4-4923-9423-460e451b14cb,IBU,Ibu,2026-12-04 22:13:00,True,500.0,1825.0,kelabu,sedang,timur laut,28.0,40.0,28.0,40.0,False,False,False,abu teramati
+96e2264b-2c50-4011-ad41-4282cc6feaab,IBU,Ibu,2026-12-04 19:59:00,True,600.0,1925.0,kelabu,sedang,barat laut,28.0,49.0,28.0,49.0,False,False,False,abu teramati
+3063d1fd-c0d7-45b8-937e-ccee4d5aecad,IBU,Ibu,2026-12-04 17:05:00,False,,,,,,28.0,46.0,28.0,46.0,False,False,False,visual tidak teramati
+900e0bb7-eb5c-4abb-ad87-96262510696d,IBU,Ibu,2026-12-04 16:24:00,True,300.0,1625.0,kelabu,sedang,timur laut,28.0,50.0,28.0,50.0,False,False,False,abu teramati
+4b978917-d10e-41a6-9735-dce549c6e752,IBU,Ibu,2026-12-04 14:47:00,True,300.0,1625.0,kelabu,sedang,timur laut,28.0,50.0,28.0,50.0,False,False,False,abu teramati
+1b3629e6-5ffb-4e9f-9608-411ac3dfcabc,IBU,Ibu,2026-12-03 23:30:00,True,400.0,1725.0,kelabu,sedang,timur laut,28.0,44.0,28.0,44.0,False,False,False,abu teramati
+d56de288-6af8-4112-91c1-cca698e56924,IBU,Ibu,2026-12-03 17:07:00,False,,,,,,28.0,64.0,28.0,64.0,False,False,False,visual tidak teramati
+ac5ab7ff-eb45-4022-9a21-3ff07f0b2a4b,IBU,Ibu,2026-12-03 15:59:00,False,,,,,,28.0,36.0,28.0,36.0,False,False,False,visual tidak teramati
+c1d38d85-edb2-41b0-841b-c8f7be6a3585,IBU,Ibu,2026-12-03 15:48:00,False,,,,,,28.0,35.0,28.0,35.0,False,False,False,visual tidak teramati
+9189b1b7-bd04-4e80-adff-f69381f56d20,IBU,Ibu,2026-12-03 11:01:00,False,,,,,,28.0,85.0,28.0,85.0,False,False,False,visual tidak teramati
+f013605b-be20-4bc1-99e9-21f2edba47bd,IBU,Ibu,2026-12-03 09:15:00,True,400.0,1725.0,kelabu,sedang,timur laut,28.0,42.0,28.0,42.0,False,False,False,abu teramati
+09264c3c-61a0-44f6-9cd4-c29f002f6864,IBU,Ibu,2026-12-03 01:21:00,False,,,,,,28.0,51.0,28.0,51.0,False,False,False,visual tidak teramati
+181d3573-953f-4d58-b54f-67bbb6eb6d59,IBU,Ibu,2026-12-02 22:09:00,False,,,,,,28.0,62.0,28.0,62.0,False,False,False,visual tidak teramati
+d11054b6-313f-4529-bf21-0e7502bf457c,IBU,Ibu,2026-12-02 21:17:00,False,,,,,,28.0,56.0,28.0,56.0,False,False,False,visual tidak teramati
+460d3145-5031-4b54-8bc6-d31176950954,IBU,Ibu,2026-12-02 20:18:00,False,,,,,,28.0,55.0,28.0,55.0,False,False,False,visual tidak teramati
+eea1a4f6-c968-4a98-a848-d25a5c7d3d50,IBU,Ibu,2026-12-02 19:16:00,False,,,,,,28.0,47.0,28.0,47.0,False,False,False,visual tidak teramati
+448a493c-e8a7-4179-a398-67db1cf5b971,IBU,Ibu,2026-12-02 16:04:00,False,,,,,,28.0,54.0,28.0,54.0,False,False,False,visual tidak teramati
+d7bc8c11-0124-47bd-960b-2282039d1c92,IBU,Ibu,2026-12-02 15:00:00,False,,,,,,28.0,50.0,28.0,50.0,False,False,False,visual tidak teramati
+53b8736a-89a1-43e3-b2f9-8db5b411d20c,IBU,Ibu,2026-12-02 14:32:00,False,,,,,,28.0,47.0,28.0,47.0,False,False,False,visual tidak teramati
+62428c07-3052-45ea-990b-4372c1bd4b0e,IBU,Ibu,2026-12-02 08:08:00,True,400.0,1725.0,kelabu,tebal,timur laut,28.0,83.0,28.0,83.0,False,False,False,abu teramati
+04af093f-d479-4190-a7bd-9fadb8210576,IBU,Ibu,2026-12-02 05:49:00,True,300.0,1625.0,kelabu,tebal,timur laut,28.0,65.0,28.0,65.0,False,False,False,abu teramati
+a4af4fd0-72af-4721-bfc1-f76e9c486bc1,IBU,Ibu,2026-12-01 21:08:00,False,,,,,,28.0,43.0,28.0,43.0,False,False,False,visual tidak teramati
+5a423b4d-0b95-429d-8fb5-daf2eca2ae12,IBU,Ibu,2026-12-01 16:43:00,True,400.0,1725.0,kelabu,sedang,timur,28.0,49.0,28.0,49.0,False,False,False,abu teramati
+cb9c3e1f-56c2-44b0-8e39-b2a4fffd695f,IBU,Ibu,2026-12-01 16:19:00,True,500.0,1825.0,kelabu,sedang,timur laut,28.0,56.0,28.0,56.0,False,False,False,abu teramati
+24a91239-2625-497f-b02d-1f32d0129a82,IBU,Ibu,2026-12-01 15:59:00,False,,,,,,28.0,48.0,28.0,48.0,False,False,False,visual tidak teramati
+98072dec-52c9-42d5-8adc-ba598d0a4622,IBU,Ibu,2026-12-01 10:42:00,True,400.0,1725.0,kelabu,sedang,timur,28.0,49.0,28.0,49.0,False,False,False,abu teramati
+5b2a9f4b-ae25-42a0-a719-0e85fe582d62,IBU,Ibu,2026-12-01 08:39:00,True,300.0,1625.0,kelabu,sedang,selatan,28.0,69.0,28.0,69.0,False,False,False,abu teramati
+e46f2eea-8c00-404b-b899-782495676368,IBU,Ibu,2026-11-30 21:37:00,False,,,,,,28.0,53.0,28.0,53.0,False,False,False,visual tidak teramati
+568311c6-3c7e-4f8f-abf0-4fac262f36aa,IBU,Ibu,2026-11-30 16:00:00,False,,,,,,28.0,43.0,28.0,43.0,False,False,False,visual tidak teramati
+6574fbc4-c963-4525-8b26-8e2e5a95884c,IBU,Ibu,2026-11-30 11:42:00,True,400.0,1725.0,kelabu,sedang,timur,28.0,58.0,28.0,58.0,False,False,False,abu teramati
+9c5029e0-0cb2-4de0-bb9f-a001e5d6162a,IBU,Ibu,2026-11-30 09:24:00,True,300.0,1625.0,kelabu,sedang,timur,28.0,59.0,28.0,59.0,False,False,False,abu teramati
+7b96d16f-7a5a-4bb0-ba1b-8740ecb79ac2,IBU,Ibu,2026-11-30 00:55:00,True,600.0,1925.0,kelabu,tebal,selatan dan barat daya,28.0,66.0,28.0,66.0,False,False,False,abu teramati
+fe1aeb5c-ab9f-473f-9cbe-8b76773ad55e,IBU,Ibu,2026-11-30 00:02:00,True,400.0,1725.0,kelabu,tebal,selatan dan barat daya,28.0,62.0,28.0,62.0,False,False,False,abu teramati
+ce1a76df-49a5-4885-a6c3-a46e37bb7ca7,IBU,Ibu,2026-11-29 23:01:00,True,400.0,1725.0,kelabu,tebal,barat daya,28.0,60.0,28.0,60.0,False,False,False,abu teramati
+e157e502-51af-45b2-a505-f2da6bb23305,IBU,Ibu,2026-11-29 21:48:00,True,300.0,1625.0,kelabu,tebal,selatan,28.0,64.0,28.0,64.0,False,False,False,abu teramati
+b2bb115b-5379-4218-bc09-ac47ed212d12,IBU,Ibu,2026-11-29 20:53:00,True,500.0,1825.0,kelabu,tebal,selatan,28.0,54.0,28.0,54.0,False,False,False,abu teramati
+3cc1297d-d80c-4218-a58d-a9cfd9fec97f,IBU,Ibu,2026-11-29 19:19:00,True,600.0,1925.0,kelabu,tebal,timur,28.0,69.0,28.0,69.0,False,False,False,abu teramati
+3099684e-5448-4113-a913-45b13f44472f,IBU,Ibu,2026-11-29 13:12:00,False,,,,,,28.0,64.0,28.0,64.0,False,False,False,visual tidak teramati
+9b0d8bde-3fb0-4926-ad3e-a024acbc5d7a,IBU,Ibu,2026-11-29 12:32:00,False,,,,,,28.0,63.0,28.0,63.0,False,False,False,visual tidak teramati
+f0693e7c-f5e5-44e9-bdb0-9f2632bdf618,IBU,Ibu,2026-11-29 11:28:00,False,,,,,,28.0,51.0,28.0,51.0,False,False,False,visual tidak teramati
+53274508-d671-45f9-ade6-082e6cac902a,IBU,Ibu,2026-11-28 23:47:00,True,300.0,1625.0,kelabu,sedang,timur laut,28.0,41.0,28.0,41.0,False,False,False,abu teramati
+925137eb-211e-4cbe-ad0a-5a54f5a94c64,IBU,Ibu,2026-11-28 22:24:00,True,200.0,1525.0,kelabu,sedang,timur laut,28.0,44.0,28.0,44.0,False,False,False,abu teramati
+9f3e10eb-d96d-4295-8a45-678776268b8b,IBU,Ibu,2026-11-28 20:44:00,True,200.0,1525.0,kelabu,sedang,barat laut,25.0,42.0,25.0,42.0,False,False,False,abu teramati
+c70bd8ce-22c9-461c-a56e-49dcc9d25cd9,IBU,Ibu,2026-11-28 18:01:00,False,,,,,,28.0,50.0,28.0,50.0,False,False,False,visual tidak teramati
+347a752a-9287-4e0b-a190-e02cefc88683,IBU,Ibu,2026-11-28 13:40:00,False,,,,,,28.0,56.0,28.0,56.0,False,False,False,visual tidak teramati
+ce87d504-c71c-4dea-be73-4eb9cb7742aa,IBU,Ibu,2026-11-28 09:47:00,True,300.0,1625.0,kelabu,sedang,barat laut,28.0,86.0,28.0,86.0,False,False,False,abu teramati
+7cab67e4-f212-4c5f-842d-ed1fc85f3ffc,IBU,Ibu,2026-11-28 00:05:00,True,600.0,1925.0,kelabu,sedang,barat laut,28.0,90.0,28.0,90.0,False,False,False,abu teramati
+42e674d1-21fc-4c2a-944e-99c1360705aa,IBU,Ibu,2026-11-27 22:27:00,True,300.0,1625.0,kelabu,sedang,barat,28.0,47.0,28.0,47.0,False,False,False,abu teramati
+2e8e9e9b-3bb4-45e0-afe8-2b44efeb4faa,IBU,Ibu,2026-11-27 20:44:00,False,,,,,,28.0,57.0,28.0,57.0,False,False,False,visual tidak teramati
+2f0c244a-af09-450e-9501-989e0b81d500,IBU,Ibu,2026-11-27 15:38:00,False,,,,,,28.0,53.0,28.0,53.0,False,False,False,visual tidak teramati
+49d2131e-4eef-4495-93b1-e4fafab338ad,IBU,Ibu,2026-11-27 10:06:00,False,,,,,,28.0,69.0,28.0,69.0,False,False,False,visual tidak teramati
+507ed6c6-7700-4c6d-8c75-96a8a8b2afc7,IBU,Ibu,2026-11-27 00:18:00,False,,,,,,28.0,73.0,28.0,73.0,False,False,False,visual tidak teramati
+a17b9d6f-cbb2-499e-9417-11a628ea8bb3,IBU,Ibu,2026-11-26 23:30:00,True,600.0,1925.0,kelabu,tebal,selatan,28.0,70.0,28.0,70.0,False,False,False,abu teramati
+86aaf4ff-564d-4bd2-a00e-0c885281b201,IBU,Ibu,2026-11-26 22:13:00,False,,,,,,28.0,62.0,28.0,62.0,False,False,False,visual tidak teramati
+b9b28bb3-b5fe-4bac-a9dc-4ad68fe21202,IBU,Ibu,2026-11-26 20:52:00,False,,,,,,28.0,53.0,28.0,53.0,False,False,False,visual tidak teramati
+86f075ab-e217-4ecc-aebf-e9ebdd4f7d8f,IBU,Ibu,2026-11-26 17:44:00,False,,,,,,28.0,42.0,28.0,42.0,False,False,False,visual tidak teramati
+65388661-016e-4f71-8177-c495a94bf42b,IBU,Ibu,2026-11-26 12:02:00,True,200.0,1525.0,kelabu,tebal,tenggara,28.0,56.0,28.0,56.0,False,False,False,abu teramati
+01026bb9-5cd6-433a-b0cf-5fcb87b042ae,IBU,Ibu,2026-11-26 09:38:00,True,500.0,1825.0,kelabu,tebal,tenggara dan selatan,28.0,65.0,28.0,65.0,False,False,False,abu teramati
+df3b7ce9-6168-4e69-a6e0-88cf293044c3,IBU,Ibu,2026-11-26 09:01:00,True,400.0,1725.0,kelabu,tebal,timur,28.0,62.0,28.0,62.0,False,False,False,abu teramati
+41644226-ad62-46db-ba14-3748e805c801,IBU,Ibu,2026-11-26 07:26:00,True,200.0,1525.0,putih hingga kelabu,tebal,timur,28.0,63.0,28.0,63.0,False,False,False,abu teramati
+c6dfc3a6-54c8-4bd6-bb71-796b250ae16f,IBU,Ibu,2026-11-26 07:14:00,True,300.0,1625.0,kelabu,tebal,timur,28.0,64.0,28.0,64.0,False,False,False,abu teramati
+d7fa81e9-7636-4b8c-b3f7-cf0b3e9711ab,IBU,Ibu,2026-11-25 23:29:00,True,500.0,1825.0,kelabu,sedang,timur laut,28.0,60.0,28.0,60.0,False,False,False,abu teramati
+96f5e3ef-30ff-4b6f-91e2-78c8e725fa80,IBU,Ibu,2026-11-25 19:45:00,True,300.0,1625.0,kelabu,sedang,timur laut,28.0,58.0,28.0,58.0,False,False,False,abu teramati
+2eb6a20f-9b70-42eb-831e-3e8b0d43c3f7,IBU,Ibu,2026-11-25 15:16:00,True,500.0,1825.0,kelabu,sedang,timur laut,28.0,60.0,28.0,60.0,False,False,False,abu teramati
+c97e9ca5-c13e-4da0-9857-2e1ebb5b90ad,IBU,Ibu,2026-11-25 12:34:00,True,300.0,1625.0,kelabu,sedang,timur laut,28.0,76.0,28.0,76.0,False,False,False,abu teramati
+1c07228a-e12b-4574-8924-8944138a4f24,IBU,Ibu,2026-11-25 10:06:00,True,500.0,1825.0,kelabu,sedang,timur laut,28.0,51.0,28.0,51.0,False,False,False,abu teramati
+1b8ed93a-19ef-4257-a423-b9d722f93308,IBU,Ibu,2026-11-25 00:34:00,True,400.0,1725.0,kelabu,sedang,timur,28.0,48.0,28.0,48.0,False,False,False,abu teramati
+a99cb625-3847-4391-a798-cfb33e9b929a,IBU,Ibu,2026-11-24 21:52:00,True,300.0,1625.0,kelabu,sedang,timur laut,28.0,41.0,28.0,41.0,False,False,False,abu teramati
+59165461-ad5f-480d-8874-e251b89029f5,IBU,Ibu,2026-11-24 21:33:00,True,400.0,1725.0,kelabu,sedang,timur,28.0,45.0,28.0,45.0,False,False,False,abu teramati
+451662d2-d7d6-4c69-afc7-e425e531e3b7,IBU,Ibu,2026-11-24 16:35:00,False,,,,,,28.0,49.0,28.0,49.0,False,False,False,visual tidak teramati
+8860c73e-65f0-4553-9788-a1f83a35d54e,IBU,Ibu,2026-11-24 16:09:00,False,,,,,,28.0,65.0,28.0,65.0,False,False,False,visual tidak teramati
+2d06f707-9a0d-4cf9-bf84-5d3dcfc44090,IBU,Ibu,2026-11-24 10:39:00,True,500.0,1825.0,kelabu,sedang,timur,28.0,54.0,28.0,54.0,False,False,False,abu teramati
+e109f198-945b-4961-85a0-5af03d91e263,IBU,Ibu,2026-11-24 09:33:00,True,300.0,1625.0,kelabu,sedang,timur,23.0,35.0,23.0,35.0,False,False,False,abu teramati
+d358355e-6033-4cd7-bddc-f15d428c9421,IBU,Ibu,2026-11-24 00:13:00,True,600.0,1925.0,kelabu,tebal,tenggara,28.0,73.0,28.0,73.0,False,False,False,abu teramati
+d3a8d1cf-2cad-499b-9c05-881f1773f7e6,IBU,Ibu,2026-11-23 22:47:00,True,400.0,1725.0,kelabu,tebal,tenggara,28.0,59.0,28.0,59.0,False,False,False,abu teramati
+10ec792f-783a-41b7-86dd-fc36de963f62,IBU,Ibu,2026-11-23 21:47:00,True,600.0,1925.0,kelabu,tebal,tenggara,28.0,64.0,28.0,64.0,False,False,False,abu teramati
+150bddde-0d1d-4e94-91c0-644ec871fc7d,IBU,Ibu,2026-11-23 20:45:00,True,400.0,1725.0,kelabu,tebal,tenggara,28.0,58.0,28.0,58.0,False,False,False,abu teramati
+3dbf59b6-36f7-4541-8428-2665023ee6a8,IBU,Ibu,2026-11-23 18:12:00,True,400.0,1725.0,kelabu,tebal,timur,28.0,72.0,28.0,72.0,False,False,False,abu teramati
+b078a7b9-7854-4ba6-a162-a7b083ee0233,IBU,Ibu,2026-11-23 17:17:00,True,400.0,1725.0,kelabu,tebal,tenggara,28.0,56.0,28.0,56.0,False,False,False,abu teramati
+503fc36b-5633-49fe-bf92-c3247b4ec0c5,IBU,Ibu,2026-11-23 16:12:00,True,400.0,1725.0,kelabu,tebal,tenggara,28.0,56.0,28.0,56.0,False,False,False,abu teramati
+526422f1-609b-482f-8b68-2576ed010e3b,IBU,Ibu,2026-11-23 08:11:00,True,400.0,1725.0,kelabu,tebal,tenggara,28.0,70.0,28.0,70.0,False,False,False,abu teramati
+0893077d-fa8f-4074-9f27-556d50043b2a,IBU,Ibu,2026-11-23 07:33:00,True,200.0,1525.0,kelabu,tebal,timur,28.0,78.0,28.0,78.0,False,False,False,abu teramati
+e2bc313e-6d83-4864-9848-191337aca674,IBU,Ibu,2026-11-23 06:02:00,False,,,,,,28.0,52.0,28.0,52.0,False,False,False,visual tidak teramati
+dd8269bc-d5bd-420f-9a71-4f357515bbb8,IBU,Ibu,2026-11-22 23:45:00,True,300.0,1625.0,kelabu,sedang,timur laut,28.0,58.0,28.0,58.0,False,False,False,abu teramati
+51c52076-1a08-43e5-979b-d8d07865f78d,IBU,Ibu,2026-11-22 21:06:00,True,500.0,1825.0,kelabu,sedang,timur laut,28.0,58.0,28.0,58.0,False,False,False,abu teramati
+eee109a8-55ba-4ed2-a67f-ad1420dd2422,IBU,Ibu,2026-11-22 19:41:00,False,,,,,,28.0,49.0,28.0,49.0,False,False,False,visual tidak teramati
+dfb51c54-e2ba-45c9-b18f-c0abde34d97f,IBU,Ibu,2026-11-22 17:39:00,True,500.0,1825.0,kelabu,sedang,timur laut,28.0,59.0,28.0,59.0,False,False,False,abu teramati
+6d081152-93c9-4f5a-8b72-3da7033c9a7c,IBU,Ibu,2026-11-22 12:38:00,True,200.0,1525.0,kelabu,sedang,barat,28.0,54.0,28.0,54.0,False,False,False,abu teramati
+b1eeb2ed-c649-4cdd-9940-42285d8182bc,IBU,Ibu,2026-11-22 10:12:00,False,,,,,,28.0,54.0,28.0,54.0,False,False,False,visual tidak teramati
+6ea235f9-b618-415d-b3e3-b62872dd5b76,IBU,Ibu,2026-11-22 07:35:00,True,400.0,1725.0,kelabu,sedang,timur,28.0,49.0,28.0,49.0,False,False,False,abu teramati
+ca1c8a9c-0d22-4009-a4ab-1f4d41d07b02,IBU,Ibu,2026-11-21 21:34:00,True,400.0,1725.0,kelabu,sedang,barat daya,28.0,62.0,28.0,62.0,False,False,False,abu teramati
+e1fbdf07-b145-4554-ab9d-a8b17fe37c6f,IBU,Ibu,2026-11-21 16:15:00,True,400.0,1725.0,kelabu,sedang,timur,26.0,62.0,26.0,62.0,False,False,False,abu teramati
+b6d33cb1-1bf6-4a44-a091-dcfb786729b7,IBU,Ibu,2026-11-21 15:25:00,True,400.0,1725.0,kelabu,sedang,timur,28.0,51.0,28.0,51.0,False,False,False,abu teramati
+5f602bac-625b-483c-986c-d988e8d0661f,IBU,Ibu,2026-11-21 13:57:00,False,,,,,,28.0,33.0,28.0,33.0,False,False,False,visual tidak teramati
+fe88f58b-278b-49d2-87df-b9617e2a686e,IBU,Ibu,2026-11-21 11:18:00,False,,,,,,28.0,38.0,28.0,38.0,False,False,False,visual tidak teramati
+b9ac75cd-1efb-492b-8a24-d0ec2e3edc41,IBU,Ibu,2026-11-21 10:54:00,True,400.0,1725.0,kelabu hingga coklat,sedang,barat daya,28.0,40.0,28.0,40.0,False,False,False,abu teramati
+5c7129a7-37a9-4095-9343-49f243cc99e0,IBU,Ibu,2026-11-21 10:38:00,True,300.0,1625.0,kelabu,sedang,timur,15.0,37.0,15.0,37.0,False,False,False,abu teramati
+aff513a9-f76f-4516-9f05-97da9be30c91,IBU,Ibu,2026-11-21 10:20:00,True,500.0,1825.0,kelabu,sedang,timur,28.0,37.0,28.0,37.0,False,False,False,abu teramati
+4485d469-ddd0-4cba-b96b-0d1691b2bcbf,IBU,Ibu,2026-11-21 01:13:00,False,,,,,,28.0,47.0,28.0,47.0,False,False,False,visual tidak teramati
+122dcd53-cfac-486f-9b42-16f02ecfec8f,IBU,Ibu,2026-11-20 23:58:00,False,,,,,,28.0,72.0,28.0,72.0,False,False,False,visual tidak teramati
+20a7b6f8-9286-4837-a0d5-464c0744dded,IBU,Ibu,2026-11-20 22:49:00,False,,,,,,28.0,50.0,28.0,50.0,False,False,False,visual tidak teramati
+30da9884-2d2b-4ec9-ba75-915a8283bf99,IBU,Ibu,2026-11-20 18:15:00,False,,,,,,28.0,57.0,28.0,57.0,False,False,False,visual tidak teramati
+f8eff7bb-09a6-4f4c-b784-a115c8e26f4c,IBU,Ibu,2026-11-20 15:35:00,False,,,,,,28.0,71.0,28.0,71.0,False,False,False,visual tidak teramati
+77a106f7-9085-4dd5-bf9d-37381b934e31,IBU,Ibu,2026-11-20 14:30:00,True,400.0,1725.0,kelabu,tebal,timur laut,28.0,57.0,28.0,57.0,False,False,False,abu teramati
+7a1169a6-4bcb-41e6-bc08-ce85956f5bd8,IBU,Ibu,2026-11-20 13:23:00,True,400.0,1725.0,kelabu,tebal,timur laut,28.0,59.0,28.0,59.0,False,False,False,abu teramati
+02cdedcd-60be-4c89-89db-b7ef959d8b3b,IBU,Ibu,2026-11-20 08:30:00,True,600.0,1925.0,kelabu,tebal,timur laut,28.0,53.0,28.0,53.0,False,False,True,abu teramati
+8d216d15-3ba0-4f03-8693-7dfd79a4108e,IBU,Ibu,2026-11-20 07:54:00,True,500.0,1825.0,kelabu,tebal,timur laut,28.0,52.0,28.0,52.0,False,False,False,abu teramati
+8832e3d5-7cfd-45f9-95af-3d94a80fa121,IBU,Ibu,2026-11-19 23:09:00,False,,,,,,28.0,43.0,28.0,43.0,False,False,False,visual tidak teramati
+49f2888b-45ed-494d-bf17-ebf96594a70f,IBU,Ibu,2026-11-19 21:23:00,False,,,,,,28.0,50.0,28.0,50.0,False,False,False,visual tidak teramati
+9b8b7264-fb70-41d5-9bd0-156f4ee20bbe,IBU,Ibu,2026-11-19 20:01:00,True,300.0,1625.0,kelabu,sedang,barat,28.0,37.0,28.0,37.0,False,False,False,abu teramati
+852e4036-01ef-4ad3-a0f9-1696f61f5445,IBU,Ibu,2026-11-19 16:11:00,False,,,,,,28.0,46.0,28.0,46.0,False,False,False,visual tidak teramati
+19fd85a0-319a-4913-b365-ff989e89e821,IBU,Ibu,2026-11-19 13:13:00,False,,,,,,28.0,55.0,28.0,55.0,False,False,False,visual tidak teramati
+e4fc8a97-5c9b-4406-84bd-b07b745cacac,IBU,Ibu,2026-11-19 08:51:00,True,300.0,1625.0,kelabu,sedang,barat laut,28.0,49.0,28.0,49.0,False,False,False,abu teramati
+88e41985-90f4-4945-b0ec-bb117989f864,IBU,Ibu,2026-11-19 01:22:00,False,,,,,,28.0,43.0,28.0,43.0,False,False,False,visual tidak teramati
+fe3a6d5b-8996-40f8-a010-9612425ed505,IBU,Ibu,2026-11-18 21:11:00,False,,,,,,28.0,44.0,28.0,44.0,False,False,False,visual tidak teramati
+b14f0cbd-2c94-4a04-8463-0e2405037115,IBU,Ibu,2026-11-18 16:54:00,False,,,,,,28.0,43.0,28.0,43.0,False,False,False,visual tidak teramati
+f09bf506-198c-485a-9ba0-a368572a6612,IBU,Ibu,2026-11-18 16:30:00,False,,,,,,28.0,38.0,28.0,38.0,False,False,False,visual tidak teramati
+0938ab90-d705-47b2-bb31-236ecfc4963e,IBU,Ibu,2026-11-18 14:31:00,False,,,,,,28.0,51.0,28.0,51.0,False,False,False,visual tidak teramati
+eba8ee7b-75b0-4855-8c75-d7fb52cda6ca,IBU,Ibu,2026-11-18 10:56:00,True,500.0,1825.0,kelabu,sedang,barat daya,28.0,60.0,28.0,60.0,False,False,False,abu teramati
+f735c351-b214-4c49-9fed-61778ff6344b,IBU,Ibu,2026-11-18 09:29:00,True,500.0,1825.0,kelabu,sedang,barat daya,28.0,43.0,28.0,43.0,False,False,False,abu teramati
+ceef32e4-6691-44e1-8ddf-f4c357a59a8d,IBU,Ibu,2026-11-18 00:26:00,True,500.0,1825.0,kelabu,tebal,barat daya,28.0,69.0,28.0,69.0,False,False,False,abu teramati
+8fa5e7ed-abe2-4c52-972b-e15798c05f71,IBU,Ibu,2026-11-17 23:02:00,True,300.0,1625.0,kelabu,tebal,barat daya,28.0,70.0,28.0,70.0,False,False,False,abu teramati
+b23400ab-d7fb-418b-acb6-8ee04ddaf6a6,IBU,Ibu,2026-11-17 22:10:00,True,400.0,1725.0,kelabu,tebal,barat daya,28.0,62.0,28.0,62.0,False,False,False,abu teramati
+9ac46310-d7fa-4ac1-8dfc-a27d518c732b,IBU,Ibu,2026-11-17 20:50:00,False,,,,,,28.0,55.0,28.0,55.0,False,False,False,visual tidak teramati
+8a763e42-4690-4f57-86a4-2d46eaaeb690,IBU,Ibu,2026-11-17 20:05:00,True,400.0,1725.0,kelabu,tebal,barat daya,28.0,69.0,28.0,69.0,False,False,False,abu teramati
+17aad017-9351-4c85-acdd-e15d45f7dd59,IBU,Ibu,2026-11-17 18:25:00,False,,,,,,28.0,46.0,28.0,46.0,False,False,False,visual tidak teramati
+85d0ff49-f623-4a57-b2a3-8efbb91f60a2,IBU,Ibu,2026-11-17 17:03:00,False,,,,,,28.0,65.0,28.0,65.0,False,False,False,visual tidak teramati
+45df111b-c999-4028-964f-7c4f2c33e98a,IBU,Ibu,2026-11-17 16:21:00,True,500.0,1825.0,kelabu,tebal,barat,28.0,51.0,28.0,51.0,False,False,True,abu teramati
+45e0d5f3-1ac9-4276-aaa5-1ba2f57e9ce9,IBU,Ibu,2026-11-17 15:50:00,True,500.0,1825.0,kelabu,tebal,barat,28.0,69.0,28.0,69.0,False,False,False,abu teramati
+0111675e-fa56-48c0-97d8-58f5128073d0,IBU,Ibu,2026-11-17 15:28:00,True,500.0,1825.0,kelabu,tebal,barat daya,28.0,54.0,28.0,54.0,False,False,False,abu teramati
+88b7f027-c012-488d-9202-e0a8a05e7a05,IBU,Ibu,2026-11-17 13:06:00,False,,,,,,28.0,61.0,28.0,61.0,False,False,False,visual tidak teramati
+48aade8d-0f81-4275-8793-7ea3485cba46,IBU,Ibu,2026-11-16 23:33:00,True,600.0,1925.0,kelabu,sedang,timur laut,28.0,58.0,28.0,58.0,False,False,False,abu teramati
+7f77552f-12fe-404e-8a0c-6331c407af3f,IBU,Ibu,2026-11-16 20:04:00,False,,,,,,28.0,37.0,28.0,37.0,False,False,False,visual tidak teramati
+5a3d1792-555e-4fbf-8e18-c80ff984c5de,IBU,Ibu,2026-11-16 14:55:00,False,,,,,,28.0,64.0,28.0,64.0,False,False,False,visual tidak teramati
+5cf73726-4853-481c-8966-dac35061c6b8,IBU,Ibu,2026-11-16 11:53:00,False,,,,,,28.0,63.0,28.0,63.0,False,False,False,visual tidak teramati
+590938a8-142d-41bf-9bde-e8eac06ab9c5,IBU,Ibu,2026-11-16 09:18:00,False,,,,,,28.0,54.0,28.0,54.0,False,False,False,visual tidak teramati
+d1d305ff-6e4d-4b80-a734-217930159bc7,IBU,Ibu,2026-11-15 23:54:00,True,500.0,1825.0,kelabu,tebal,barat daya,28.0,46.0,28.0,46.0,False,False,False,abu teramati
+1acc9370-e101-4dd2-9a20-a4ebfcbf4102,IBU,Ibu,2026-11-15 22:00:00,True,400.0,1725.0,kelabu,tebal,selatan,28.0,52.0,28.0,52.0,False,False,False,abu teramati
+18ed007f-6e7b-4765-ab25-bee8f413d275,IBU,Ibu,2026-11-15 21:02:00,True,500.0,1825.0,kelabu,tebal,barat daya,28.0,65.0,28.0,65.0,False,False,False,abu teramati
+1f12717c-cad7-4718-99c8-0c892702b195,IBU,Ibu,2026-11-15 20:01:00,False,,,,,,28.0,67.0,28.0,67.0,False,False,False,visual tidak teramati
+5ade6778-5f5b-4d84-94af-fe080c776ea0,IBU,Ibu,2026-11-15 16:34:00,True,500.0,1825.0,kelabu,tebal,barat,28.0,67.0,28.0,67.0,False,False,False,abu teramati
+81f7a00c-412e-4d8a-ae0e-a01cd69ddba9,IBU,Ibu,2026-11-15 15:08:00,True,400.0,1725.0,kelabu,tebal,selatan,28.0,44.0,28.0,44.0,False,False,False,abu teramati
+ef0e24ae-6355-4840-a523-7309b4c9f9dc,IBU,Ibu,2026-11-15 14:34:00,False,,,,,,28.0,38.0,28.0,38.0,False,False,False,visual tidak teramati
+b49926a3-3d38-49f4-9e04-0d9c0c9d5438,IBU,Ibu,2026-11-15 09:18:00,True,400.0,1725.0,kelabu,sedang,barat daya,28.0,46.0,28.0,46.0,False,False,False,abu teramati
+9ae525b0-4ada-469d-820f-e170a5fb0f43,IBU,Ibu,2026-11-15 00:34:00,True,500.0,1825.0,kelabu,tebal,barat daya,28.0,50.0,28.0,50.0,False,False,False,abu teramati
+8b92a4a3-d6ba-417a-8e6a-0d1188f11790,IBU,Ibu,2026-11-14 23:03:00,True,400.0,1725.0,kelabu,tebal,barat,28.0,56.0,28.0,56.0,False,False,False,abu teramati
+1807c891-69c2-4acd-b6ed-2510e9cb39c9,IBU,Ibu,2026-11-14 21:33:00,False,,,,,,28.0,61.0,28.0,61.0,False,False,False,visual tidak teramati
+704494a3-ff25-427e-acb1-42547048bd0c,IBU,Ibu,2026-11-14 20:28:00,True,400.0,1725.0,kelabu,tebal,barat,28.0,70.0,28.0,70.0,False,False,False,abu teramati
+67cbae42-66c2-4164-ad75-9f9c4048d325,IBU,Ibu,2026-11-14 18:04:00,False,,,,,,28.0,56.0,28.0,56.0,False,False,False,visual tidak teramati
+fbc52aef-6264-45f8-b571-c732d02b53a0,IBU,Ibu,2026-11-14 16:44:00,False,,,,,,28.0,66.0,28.0,66.0,False,False,False,visual tidak teramati
+3dd88415-34f6-437b-a895-d0f2a46d2ba4,IBU,Ibu,2026-11-14 15:34:00,False,,,,,,28.0,61.0,28.0,61.0,False,False,False,visual tidak teramati
+7f194337-5819-49b3-bfbd-1801cb359529,IBU,Ibu,2026-11-14 15:07:00,False,,,,,,28.0,62.0,28.0,62.0,False,False,False,visual tidak teramati
+70cb78a9-d576-470f-9272-db523c2d9c91,IBU,Ibu,2026-11-14 14:03:00,False,,,,,,28.0,53.0,28.0,53.0,False,False,False,visual tidak teramati
+a9d1dea9-96ef-4bde-be3e-20beb0b6680d,IBU,Ibu,2026-11-14 06:48:00,True,500.0,1825.0,kelabu,tebal,barat laut,28.0,79.0,28.0,79.0,False,False,False,abu teramati
+6b8b0f44-1c70-4f87-be2e-a187c8a015ee,IBU,Ibu,2026-11-14 06:01:00,True,500.0,1825.0,kelabu,tebal,barat laut,28.0,53.0,28.0,53.0,False,False,False,abu teramati
+291365d1-85a3-44bf-b873-18e1429edb7f,IBU,Ibu,2026-11-13 21:04:00,False,,,,,,28.0,52.0,28.0,52.0,False,False,False,visual tidak teramati
+e9798ff9-50b8-4c85-92dc-26f74af09b3b,IBU,Ibu,2026-11-13 16:32:00,False,,,,,,28.0,63.0,28.0,63.0,False,False,False,visual tidak teramati
+244747b3-744b-4a8e-a8ea-a828720a9d8b,IBU,Ibu,2026-11-13 15:55:00,False,,,,,,28.0,54.0,28.0,54.0,False,False,False,visual tidak teramati
+0e77a1af-97c8-4b46-9677-04c035264a2c,IBU,Ibu,2026-11-13 14:44:00,False,,,,,,28.0,57.0,28.0,57.0,False,False,False,visual tidak teramati
+e54dbe7b-c03c-4fce-8c52-8ae3ce40fb3a,IBU,Ibu,2026-11-13 11:58:00,False,,,,,,28.0,56.0,28.0,56.0,False,False,False,visual tidak teramati
+4f27f9df-24ce-4edb-b9dd-22fcb0d267a0,IBU,Ibu,2026-11-13 10:07:00,True,300.0,1625.0,kelabu,sedang,barat,28.0,41.0,28.0,41.0,False,False,False,abu teramati
+63da2515-00a3-4cee-a48d-e1ac361bbd30,IBU,Ibu,2026-11-13 07:40:00,True,600.0,1925.0,kelabu,sedang,barat laut,28.0,46.0,28.0,46.0,False,False,False,abu teramati
+e97dcdd6-c01f-46dc-96c3-15cb3323b18c,IBU,Ibu,2026-11-13 01:41:00,True,400.0,1725.0,kelabu,sedang,barat daya,28.0,39.0,28.0,39.0,False,False,False,abu teramati
+ef84f809-4880-4c2b-ab22-94f660f13bc4,IBU,Ibu,2026-11-12 21:20:00,False,,,,,,28.0,69.0,28.0,69.0,False,False,False,visual tidak teramati
+83e4cfa8-8035-4b00-822a-b0a592f85ec1,IBU,Ibu,2026-11-12 15:11:00,False,,,,,,28.0,39.0,28.0,39.0,False,False,False,visual tidak teramati
+4a34b685-dfb7-4948-93ec-a6a6e7d1186f,IBU,Ibu,2026-11-12 11:47:00,False,,,,,,28.0,37.0,28.0,37.0,False,False,False,visual tidak teramati
+0d4ce15b-b811-4227-a8ee-cff280da2564,IBU,Ibu,2026-11-12 11:32:00,False,,,,,,28.0,69.0,28.0,69.0,False,False,False,visual tidak teramati
+383e5a9f-c251-4a25-b719-c0469fea8efc,IBU,Ibu,2026-11-12 09:37:00,True,400.0,1725.0,kelabu,sedang,barat daya,28.0,58.0,28.0,58.0,False,False,False,abu teramati
+6cab6c8a-0bc9-49b8-a551-0913ed651d88,IBU,Ibu,2026-11-12 09:02:00,True,400.0,1725.0,kelabu,sedang,barat daya,28.0,36.0,28.0,36.0,False,False,False,abu teramati
+1d5e732a-365f-449a-b061-d4493151c737,IBU,Ibu,2026-11-12 01:11:00,True,500.0,1825.0,kelabu,tebal,barat daya,28.0,64.0,28.0,64.0,False,False,False,abu teramati
+48fcd11d-8679-4610-815d-a6f89e423d8d,IBU,Ibu,2026-11-11 23:00:00,True,500.0,1825.0,kelabu,tebal,barat,28.0,61.0,28.0,61.0,False,False,False,abu teramati
+83cfa106-f68f-48fc-bc59-fdc0fad70fa0,IBU,Ibu,2026-11-11 21:27:00,True,400.0,1725.0,kelabu,tebal,barat,28.0,75.0,28.0,75.0,False,False,False,abu teramati
+56aa09ed-9373-4032-8397-fae976723ddf,IBU,Ibu,2026-11-11 20:13:00,True,500.0,1825.0,kelabu,tebal,barat,28.0,64.0,28.0,64.0,False,False,False,abu teramati
+56084d0a-a0f0-4d8a-b3ff-8c112ee99e88,IBU,Ibu,2026-11-11 18:30:00,True,600.0,1925.0,kelabu,tebal,barat daya,28.0,84.0,28.0,84.0,False,False,False,abu teramati
+b19d6907-b4b7-4603-ab00-d76a2d37c525,IBU,Ibu,2026-11-11 16:54:00,True,400.0,1725.0,kelabu,tebal,barat,28.0,69.0,28.0,69.0,False,False,False,abu teramati
+b1685def-34e1-4c45-8424-fd5de52edf2d,IBU,Ibu,2026-11-11 15:40:00,False,,,,,,28.0,53.0,28.0,53.0,False,False,False,visual tidak teramati
+163cdff1-247c-446f-92ff-f9ae84027280,IBU,Ibu,2026-11-11 10:48:00,True,500.0,1825.0,kelabu,tebal,barat,28.0,57.0,28.0,57.0,False,False,False,abu teramati
+95016143-f143-4c8b-8291-d38adddba8ff,IBU,Ibu,2026-11-11 07:14:00,True,400.0,1725.0,kelabu,tebal,barat daya,28.0,63.0,28.0,63.0,False,False,False,abu teramati
+80cf5e30-b0f1-472c-8d19-068e746e695b,IBU,Ibu,2026-11-11 07:04:00,True,500.0,1825.0,kelabu,tebal,barat daya,28.0,67.0,28.0,67.0,False,False,False,abu teramati
+994d1854-6ce7-4cb4-a485-404437c4a3f4,IBU,Ibu,2026-11-11 00:10:00,False,,,,,,28.0,54.0,28.0,54.0,False,False,False,visual tidak teramati
+4e9bf635-97a7-498b-bc45-65b48d26fc23,IBU,Ibu,2026-11-10 22:54:00,False,,,,,,28.0,55.0,28.0,55.0,False,False,False,visual tidak teramati
+5539fa88-34bd-4186-8c9e-2d0deb037772,IBU,Ibu,2026-11-10 19:34:00,False,,,,,,28.0,53.0,28.0,53.0,False,False,False,visual tidak teramati
+4d5269df-7064-4c04-b69e-6978bfb1c311,IBU,Ibu,2026-11-10 15:46:00,False,,,,,,28.0,56.0,28.0,56.0,False,False,False,visual tidak teramati
+98157b3a-08ad-4c5c-85ce-1ce27474d587,IBU,Ibu,2026-11-10 14:04:00,False,,,,,,28.0,56.0,28.0,56.0,False,False,False,visual tidak teramati
+cec4733f-d0cd-4cc5-a78b-be87b16dad55,IBU,Ibu,2026-11-10 09:36:00,False,,,,,,28.0,41.0,28.0,41.0,False,False,False,visual tidak teramati
+069f0d66-ded1-4f83-aa82-90c4420734e0,IBU,Ibu,2026-11-10 00:22:00,True,200.0,1525.0,kelabu,sedang,barat daya,28.0,49.0,28.0,49.0,False,False,False,abu teramati
+f371ede3-4a94-4151-b32c-c547d78831dd,IBU,Ibu,2026-11-09 23:59:00,False,,,,,,20.0,38.0,20.0,38.0,False,False,False,visual tidak teramati
+e583a261-1433-475b-bd50-c7c2890abaac,IBU,Ibu,2026-11-09 23:39:00,True,400.0,1725.0,kelabu,sedang,timur laut,28.0,44.0,28.0,44.0,False,False,False,abu teramati
+a11e7a6d-b7cb-43fc-b530-dab5ac7d380b,IBU,Ibu,2026-11-09 21:47:00,True,600.0,1925.0,kelabu,sedang,barat daya,28.0,49.0,28.0,49.0,False,False,False,abu teramati
+363ffe66-c52d-4267-9d35-89ce63407b50,IBU,Ibu,2026-11-09 17:03:00,False,,,,,,28.0,38.0,28.0,38.0,False,False,False,visual tidak teramati
+57939d08-d6fa-4192-80b4-1def08d6e104,IBU,Ibu,2026-11-09 14:55:00,False,,,,,,28.0,32.0,28.0,32.0,False,False,False,visual tidak teramati
+aa164151-cfd1-4a5c-bf14-e7c944b37473,IBU,Ibu,2026-11-09 09:37:00,False,,,,,,28.0,44.0,28.0,44.0,False,False,False,visual tidak teramati
+b7d1defd-0238-4e2f-8367-eba2793fd7ad,IBU,Ibu,2026-11-09 09:18:00,False,,,,,,28.0,37.0,28.0,37.0,False,False,False,visual tidak teramati
+c5041e68-aae9-4af8-81df-c134fcbcdb79,IBU,Ibu,2026-11-09 09:18:00,False,,,,,,28.0,37.0,28.0,37.0,False,False,False,visual tidak teramati
+5d526fc9-7ea6-4957-9893-60ead4b03dc9,IBU,Ibu,2026-11-09 08:56:00,True,500.0,1825.0,kelabu,sedang,timur laut,28.0,49.0,28.0,49.0,False,False,False,abu teramati
+0ee4e7bb-fdf2-4719-83bd-b804844c63a5,IBU,Ibu,2026-11-09 00:52:00,True,400.0,1725.0,kelabu,tebal,timur laut,28.0,53.0,28.0,53.0,False,False,False,abu teramati
+f0340ef9-98b2-46e9-afaa-2cc69358ee3b,IBU,Ibu,2026-11-08 21:42:00,True,500.0,1825.0,kelabu,tebal,utara,28.0,68.0,28.0,68.0,False,False,False,abu teramati
+54296cd1-348f-41ae-874b-229102567c86,IBU,Ibu,2026-11-08 20:13:00,True,500.0,1825.0,kelabu,tebal,timur laut,28.0,64.0,28.0,64.0,False,False,False,abu teramati
+4c313f29-9511-4afd-805f-b4dc5a3d4922,IBU,Ibu,2026-11-08 18:15:00,True,400.0,1725.0,kelabu,tebal,timur laut,28.0,72.0,28.0,72.0,False,False,False,abu teramati
+2ade4e01-d338-44d5-b5df-09718d6f8ffa,IBU,Ibu,2026-11-08 17:41:00,True,500.0,1825.0,kelabu,tebal,utara,28.0,59.0,28.0,59.0,False,False,False,abu teramati
+25bd503e-0d64-41ed-8296-c07f22ceadb4,IBU,Ibu,2026-11-08 15:55:00,True,400.0,1725.0,kelabu,tebal,timur laut,28.0,63.0,28.0,63.0,False,False,False,abu teramati
+65664b9d-598f-4b19-9cee-c94796576c6a,IBU,Ibu,2026-11-08 15:04:00,False,,,,,,28.0,62.0,28.0,62.0,False,False,False,visual tidak teramati
+2732eb4c-d80e-4deb-ba75-07dfab008959,IBU,Ibu,2026-11-08 14:29:00,False,,,,,,28.0,53.0,28.0,53.0,False,False,False,visual tidak teramati
+73799df1-eb4f-43b3-a844-e11c2529589e,IBU,Ibu,2026-11-08 06:27:00,True,500.0,1825.0,kelabu,tebal,timur laut,28.0,51.0,28.0,51.0,False,False,False,abu teramati
+0c9b43a0-cbdb-4b52-846c-2ac3a51e6ca4,IBU,Ibu,2026-11-08 00:06:00,True,500.0,1825.0,kelabu,sedang,timur laut,28.0,47.0,28.0,47.0,False,False,False,abu teramati
+6890d863-7950-4bfe-bce0-2419ce8b3570,IBU,Ibu,2026-11-07 23:31:00,False,,,,,,28.0,58.0,28.0,58.0,False,False,False,visual tidak teramati
+1fae4c50-2d34-4325-8902-233da12558d4,IBU,Ibu,2026-11-07 23:25:00,False,,,,,,28.0,55.0,28.0,55.0,False,False,False,visual tidak teramati
+884acfdc-c2a0-4bd2-8701-68be826aaab5,IBU,Ibu,2026-11-07 19:54:00,False,,,,,,28.0,59.0,28.0,59.0,False,False,False,visual tidak teramati
+5d87245c-d444-4c23-a2cd-fe59df3ccf48,IBU,Ibu,2026-11-07 17:27:00,True,200.0,1525.0,kelabu,sedang,barat laut,28.0,44.0,28.0,44.0,False,False,False,abu teramati
+c97cd84f-f0b3-4775-8cf4-6fe080322260,IBU,Ibu,2026-11-07 15:36:00,True,200.0,1525.0,kelabu,sedang,utara,28.0,45.0,28.0,45.0,False,False,False,abu teramati
+1a247c9a-ce4b-43ab-8923-7e2bb1ad9837,IBU,Ibu,2026-11-07 12:58:00,False,,,,,,28.0,53.0,28.0,53.0,False,False,False,visual tidak teramati
+b21c773d-f598-453e-b0a4-2990d833895c,IBU,Ibu,2026-11-07 11:40:00,True,300.0,1625.0,kelabu,sedang,barat,28.0,43.0,28.0,43.0,False,False,False,abu teramati
+38788f4b-3a29-43de-9b03-c1a37325bd4f,IBU,Ibu,2026-11-07 10:30:00,False,,,,,,28.0,40.0,28.0,40.0,False,False,True,visual tidak teramati
+27ecb493-ce56-4669-afd9-a0aeb29075c2,IBU,Ibu,2026-11-07 07:41:00,True,500.0,1825.0,kelabu,sedang,barat,28.0,56.0,28.0,56.0,False,False,False,abu teramati
+65dc1916-7083-47d7-88ca-6f505673703e,IBU,Ibu,2026-11-07 00:13:00,True,400.0,1725.0,kelabu,sedang,barat daya,28.0,46.0,28.0,46.0,False,False,False,abu teramati
+80ff98df-7d45-4320-a7f3-6a2ea564ca03,IBU,Ibu,2026-11-07 00:03:00,False,,,,,,28.0,50.0,28.0,50.0,False,False,False,visual tidak teramati
+dd1101e8-8265-4134-9d34-73297f412511,IBU,Ibu,2026-11-06 23:18:00,False,,,,,,28.0,68.0,28.0,68.0,False,False,False,visual tidak teramati
+0dc3e237-ef99-453a-8217-007c74b1e647,IBU,Ibu,2026-11-06 21:14:00,True,500.0,1825.0,kelabu,sedang,barat daya,28.0,46.0,28.0,46.0,False,False,False,abu teramati
+27e126c9-8f69-44ea-af9c-99dcf3e2a9c1,IBU,Ibu,2026-11-06 16:00:00,False,,,,,,28.0,36.0,28.0,36.0,False,False,False,visual tidak teramati
+91fd0c8d-e14d-494f-b41d-c8f6e815646a,IBU,Ibu,2026-11-06 14:40:00,False,,,,,,28.0,41.0,28.0,41.0,False,False,False,visual tidak teramati
+54ef6329-0163-41bd-8da0-e52f319b6c6e,IBU,Ibu,2026-11-06 11:30:00,False,,,,,,28.0,46.0,28.0,46.0,False,False,False,visual tidak teramati
+52032c44-0074-4f79-8d22-ffe76b08a506,IBU,Ibu,2026-11-06 09:33:00,False,,,,,,28.0,44.0,28.0,44.0,False,False,False,visual tidak teramati
+a9a212ce-aace-45ca-ad2c-051407e240fa,IBU,Ibu,2026-11-06 09:09:00,True,400.0,1725.0,kelabu,sedang,barat daya,28.0,37.0,28.0,37.0,False,False,False,abu teramati
+92317ecb-75fe-4b7f-9cfa-e9f06192e696,IBU,Ibu,2026-11-06 08:40:00,True,400.0,1725.0,kelabu,sedang,barat daya,28.0,55.0,28.0,55.0,False,False,False,abu teramati
+f7132030-f5fd-4ec6-bd66-2012162c2ef8,IBU,Ibu,2026-11-06 00:35:00,True,500.0,1825.0,kelabu,tebal,barat,28.0,61.0,28.0,61.0,False,False,False,abu teramati
+4cfcb736-1588-43fa-9c3a-3068f9f9df42,IBU,Ibu,2026-11-05 23:13:00,True,500.0,1825.0,kelabu,tebal,barat,28.0,60.0,28.0,60.0,False,False,False,abu teramati
+76ef5823-d5cf-4a0e-9468-ec168f6c066b,IBU,Ibu,2026-11-05 22:20:00,True,500.0,1825.0,kelabu,tebal,barat,28.0,66.0,28.0,66.0,False,False,False,abu teramati
+339ebdc0-dd63-44ae-ba6b-8095fe4ffbc2,IBU,Ibu,2026-11-05 21:57:00,True,600.0,1925.0,kelabu,tebal,barat,28.0,57.0,28.0,57.0,False,False,False,abu teramati
+ae5d017c-e968-44b3-bde8-d54f64e6bfc6,IBU,Ibu,2026-11-05 20:57:00,True,600.0,1925.0,kelabu,tebal,barat,28.0,84.0,28.0,84.0,False,False,False,abu teramati
+14baf2fa-9a5f-4919-af67-5a3af5921cc9,IBU,Ibu,2026-11-05 19:12:00,True,600.0,1925.0,kelabu,tebal,barat,28.0,64.0,28.0,64.0,False,False,False,abu teramati
+97aa01c9-7b79-4437-a181-bbd5ac71683b,IBU,Ibu,2026-11-05 15:00:00,False,,,,,,28.0,43.0,28.0,43.0,False,False,False,visual tidak teramati
+489b485b-1812-4857-aca1-eae5021b64fb,IBU,Ibu,2026-11-05 07:57:00,True,500.0,1825.0,kelabu,tebal,barat,28.0,55.0,28.0,55.0,False,False,False,abu teramati
+6cd9baab-ba8a-4abb-a392-8b414e15bba5,IBU,Ibu,2026-11-05 06:57:00,True,300.0,1625.0,kelabu,tebal,barat,28.0,43.0,28.0,43.0,False,False,False,abu teramati
+2206097c-f1c7-485e-a41b-998c5fc15f85,IBU,Ibu,2026-11-05 05:48:00,True,400.0,1725.0,kelabu,tebal,barat,28.0,72.0,28.0,72.0,False,False,False,abu teramati
+33ac0349-433e-4dd1-8994-797aba2e2a6c,IBU,Ibu,2026-11-05 00:16:00,False,,,,,,28.0,46.0,28.0,46.0,False,False,False,visual tidak teramati
+a5d40178-346f-4187-bc82-dc679c475e08,IBU,Ibu,2026-11-04 23:01:00,False,,,,,,28.0,52.0,28.0,52.0,False,False,False,visual tidak teramati
+9a0eb763-177b-46c2-a66d-01b35c0baf42,IBU,Ibu,2026-11-04 19:50:00,False,,,,,,28.0,55.0,28.0,55.0,False,False,True,visual tidak teramati
+38e33b25-9c5a-40b5-a82f-a10106783e4c,IBU,Ibu,2026-11-04 17:08:00,False,,,,,,28.0,52.0,28.0,52.0,False,False,True,visual tidak teramati
+638502ea-eea2-4ffa-a5b3-3aae63200aae,IBU,Ibu,2026-11-04 16:11:00,False,,,,,,20.0,44.0,20.0,44.0,False,False,False,visual tidak teramati
+d8024b29-ae72-4010-9467-a75f7ecf5997,IBU,Ibu,2026-11-04 13:21:00,False,,,,,,28.0,39.0,28.0,39.0,False,False,False,visual tidak teramati
+3de51eb9-47e4-41e4-91ad-cab63dc3ad07,IBU,Ibu,2026-11-04 10:20:00,False,,,,,,28.0,54.0,28.0,54.0,False,False,False,visual tidak teramati
+a212ad78-da94-4c93-8b22-c76fd17b0bc2,IBU,Ibu,2026-11-04 08:10:00,False,,,,,,28.0,33.0,28.0,33.0,False,False,False,visual tidak teramati
+db915fdc-5deb-45f7-ac29-eabdfda5eca0,IBU,Ibu,2026-11-03 21:23:00,False,,,,,,28.0,36.0,28.0,36.0,False,False,False,visual tidak teramati
+593632b9-d18e-4664-8fc3-0ca38aa87481,IBU,Ibu,2026-11-03 17:04:00,False,,,,,,20.0,36.0,20.0,36.0,False,False,False,visual tidak teramati
+c5ef52fe-1ac9-4ff1-9c00-2d365391728c,IBU,Ibu,2026-11-03 17:02:00,False,,,,,,19.0,38.0,19.0,38.0,False,False,False,visual tidak teramati
+bad7a1f0-26e3-4b42-bd4f-4132f385a773,IBU,Ibu,2026-11-03 15:35:00,False,,,,,,28.0,52.0,28.0,52.0,False,False,False,visual tidak teramati
+de63155d-b35d-4310-a815-6ce107988440,IBU,Ibu,2026-11-03 15:11:00,True,400.0,1725.0,kelabu,sedang,barat daya,28.0,47.0,28.0,47.0,False,False,False,abu teramati
+a664c639-277b-4bc8-be0f-01599b983a03,IBU,Ibu,2026-11-03 11:27:00,True,200.0,1525.0,kelabu,sedang,barat,28.0,39.0,28.0,39.0,False,False,False,abu teramati
+024d4ed0-6deb-44f7-9d99-f713f0cc8dc4,IBU,Ibu,2026-11-03 09:31:00,True,500.0,1825.0,kelabu,sedang,barat,28.0,40.0,28.0,40.0,False,False,False,abu teramati
+5d94ec42-2813-41f4-8ca3-eb11128a9eae,IBU,Ibu,2026-11-03 09:25:00,True,400.0,1725.0,kelabu,sedang,barat,28.0,35.0,28.0,35.0,False,False,False,abu teramati
+3e4e7b12-f32c-420e-8caf-2d392f60d008,IBU,Ibu,2026-11-03 08:53:00,False,,,,,,18.0,37.0,18.0,37.0,False,False,False,visual tidak teramati
+a2af92df-5fc7-43ea-82c5-e9572f57ed5d,IBU,Ibu,2026-11-03 01:21:00,True,600.0,1925.0,kelabu,tebal,barat,28.0,65.0,28.0,65.0,False,False,False,abu teramati
+3ed5180c-6aad-48bc-aa03-235714253132,IBU,Ibu,2026-11-02 21:46:00,True,500.0,1825.0,kelabu,tebal,barat daya,28.0,57.0,28.0,57.0,False,False,False,abu teramati
+2dd550f9-69c5-43d6-83b5-cbc3387072b1,IBU,Ibu,2026-11-02 20:54:00,True,400.0,1725.0,kelabu,tebal,barat,28.0,57.0,28.0,57.0,False,False,False,abu teramati
+398dd838-9ff6-4cd8-ad4a-11c77b0702d7,IBU,Ibu,2026-11-02 19:19:00,False,,,,,,28.0,61.0,28.0,61.0,False,False,False,visual tidak teramati
+a22bd62e-8a62-4003-b604-eb49faab2768,IBU,Ibu,2026-11-02 16:59:00,True,500.0,1825.0,kelabu,tebal,barat,28.0,45.0,28.0,45.0,False,False,False,abu teramati
+687ba070-43e0-4153-8204-e1a8a1399247,IBU,Ibu,2026-11-02 14:55:00,False,,,,,,28.0,49.0,28.0,49.0,False,False,False,visual tidak teramati
+5101b7f0-1a9b-4352-af04-0d6d88b3d2c3,IBU,Ibu,2026-11-02 12:27:00,False,,,,,,28.0,44.0,28.0,44.0,False,False,False,visual tidak teramati
+4f8462ac-2540-4b29-af4d-22a6722df556,IBU,Ibu,2026-11-02 10:30:00,True,400.0,1725.0,kelabu,sedang,barat,28.0,46.0,28.0,46.0,False,False,False,abu teramati
+7c525688-2fa8-405c-868c-17c5685cb61d,IBU,Ibu,2026-11-02 05:57:00,True,500.0,1825.0,kelabu,tebal,barat,28.0,65.0,28.0,65.0,False,False,True,abu teramati
+451a8570-6a59-440d-b063-28fe2f400ecb,IBU,Ibu,2026-11-02 00:01:00,False,,,,,,15.0,50.0,15.0,50.0,False,False,False,visual tidak teramati
+f0b9c0e7-c4ae-446e-bf8c-ee8c9af4af4f,IBU,Ibu,2026-11-01 19:19:00,False,,,,,,28.0,44.0,28.0,44.0,False,False,False,visual tidak teramati
+5294dde4-5a67-4b9b-bd1f-0d24ced0b57f,IBU,Ibu,2026-11-01 16:06:00,False,,,,,,28.0,71.0,28.0,71.0,False,False,False,visual tidak teramati
+855629d0-2e02-44ac-8d63-cc68df8ac035,IBU,Ibu,2026-11-01 10:39:00,True,300.0,1625.0,kelabu,sedang,barat,28.0,68.0,28.0,68.0,False,False,False,abu teramati
+ab40c903-1fb3-43fc-81d7-2c57eadf3f86,IBU,Ibu,2026-11-01 09:51:00,True,300.0,1625.0,kelabu,sedang,barat,28.0,48.0,28.0,48.0,False,False,False,abu teramati
+8d0a88ac-a045-40c2-bd8e-e9ac92863167,IBU,Ibu,2026-11-01 07:28:00,True,200.0,1525.0,kelabu,sedang,barat,28.0,46.0,28.0,46.0,False,False,False,abu teramati
+3e6a6141-c002-4a62-bb0c-9b4fc158f683,IBU,Ibu,2026-11-01 07:05:00,True,300.0,1625.0,kelabu,sedang,barat,28.0,50.0,28.0,50.0,False,False,False,abu teramati
+703c0563-ddce-4c4e-a536-8218878fee8a,IBU,Ibu,2026-10-31 22:27:00,True,400.0,1725.0,kelabu,sedang,barat daya,28.0,37.0,28.0,37.0,False,False,False,abu teramati
+7a5ebc2d-e56d-4b13-ae9c-791582e638a8,IBU,Ibu,2026-10-31 17:04:00,True,400.0,1725.0,kelabu,sedang,timur,24.0,56.0,24.0,56.0,False,False,False,abu teramati
+92687d02-f376-4edc-a9c9-76cc71ae2faf,IBU,Ibu,2026-10-31 15:05:00,False,,,,,,20.0,59.0,20.0,59.0,False,False,False,visual tidak teramati
+72084c3f-60b5-4a1f-a085-05f00f0278a6,IBU,Ibu,2026-10-31 12:28:00,False,,,,,,20.0,36.0,20.0,36.0,False,False,False,visual tidak teramati
+19b5d168-38da-4fd7-9b87-be59f87537f1,IBU,Ibu,2026-10-31 10:50:00,False,,,,,,20.0,61.0,20.0,61.0,False,False,False,visual tidak teramati
+1f1ffc38-dd70-4906-b81d-0181c15698cd,IBU,Ibu,2026-10-31 09:40:00,False,,,,,,28.0,37.0,28.0,37.0,False,False,False,visual tidak teramati
+fd692caf-838b-457c-bdc2-84c80fd7ca9e,IBU,Ibu,2026-10-31 00:29:00,True,500.0,1825.0,kelabu,tebal,barat laut,28.0,48.0,28.0,48.0,False,False,False,abu teramati
+fa648431-f983-4b48-9bcb-8756129c8713,IBU,Ibu,2026-10-30 23:16:00,True,500.0,1825.0,kelabu,tebal,barat laut,28.0,43.0,28.0,43.0,False,False,False,abu teramati
+8d0ac925-68b6-4e09-97eb-1108f1e6e665,IBU,Ibu,2026-10-30 21:55:00,True,500.0,1825.0,kelabu,tebal,utara,28.0,57.0,28.0,57.0,False,False,False,abu teramati
+0ed9c142-9243-4e67-9a6f-b4773c32e7fd,IBU,Ibu,2026-10-30 20:41:00,True,400.0,1725.0,kelabu,tebal,utara,28.0,56.0,28.0,56.0,False,False,False,abu teramati
+2169a269-f885-456d-b6c3-876a16a06054,IBU,Ibu,2026-10-30 18:21:00,True,500.0,1825.0,kelabu,tebal,utara,28.0,66.0,28.0,66.0,False,False,False,abu teramati
+24f4f126-9efb-44db-8d89-07fa325410cc,IBU,Ibu,2026-10-30 16:34:00,False,,,,,,28.0,54.0,28.0,54.0,False,False,False,visual tidak teramati
+ca5d2830-aba3-4e8f-b599-4071988f9ad2,IBU,Ibu,2026-10-30 15:06:00,False,,,,,,28.0,48.0,28.0,48.0,False,False,False,visual tidak teramati
+d981e37e-2b22-46a4-93a0-86b3c202cf20,IBU,Ibu,2026-10-30 13:23:00,True,500.0,1825.0,kelabu,tebal,barat laut,28.0,80.0,28.0,80.0,False,False,False,abu teramati
+8527cb07-6994-4cc7-8dda-9d424f88df15,IBU,Ibu,2026-10-30 10:51:00,False,,,,,,28.0,46.0,28.0,46.0,False,False,False,visual tidak teramati
+664e6862-3c41-4193-b5d4-7708ecddd3e1,IBU,Ibu,2026-10-30 10:18:00,False,,,,,,28.0,55.0,28.0,55.0,False,False,False,visual tidak teramati
+6dd64fb6-3620-4e2b-b401-f6e5032d7cf6,IBU,Ibu,2026-10-29 23:35:00,False,,,,,,28.0,40.0,28.0,40.0,False,False,False,visual tidak teramati
+b7a8dcdc-ccb8-4181-b1a3-f09a15b3d7c9,IBU,Ibu,2026-10-29 21:04:00,False,,,,,,28.0,49.0,28.0,49.0,False,False,False,visual tidak teramati
+704bcd99-2903-403f-b32b-aa408acc311d,IBU,Ibu,2026-10-29 16:56:00,False,,,,,,28.0,60.0,28.0,60.0,False,False,False,visual tidak teramati
+10f06f1d-b8bc-4bbf-a05e-74e8b2d4b3cd,IBU,Ibu,2026-10-29 11:08:00,False,,,,,,28.0,42.0,28.0,42.0,False,False,False,visual tidak teramati
+4163f9c1-4775-479c-9941-02a478ff65d3,IBU,Ibu,2026-10-29 10:28:00,False,,,,,,28.0,57.0,28.0,57.0,False,False,False,visual tidak teramati
+56abf895-0849-40ea-8c8a-a877baf6c8f5,IBU,Ibu,2026-10-29 06:44:00,True,500.0,1825.0,kelabu,sedang,barat laut,28.0,45.0,28.0,45.0,False,False,False,abu teramati
+aae17136-c80e-4716-8765-3db68e6b7c0b,IBU,Ibu,2026-10-29 02:10:00,True,300.0,1625.0,kelabu,sedang,barat,19.0,43.0,19.0,43.0,False,False,False,abu teramati
+728feb1a-d542-4c78-aa02-3929a8b8e18c,IBU,Ibu,2026-10-28 23:01:00,True,400.0,1725.0,kelabu,sedang,barat,28.0,41.0,28.0,41.0,False,False,False,abu teramati
+3d6ccfbc-f619-47e1-9674-349882506d8b,IBU,Ibu,2026-10-28 22:31:00,False,,,,,,28.0,37.0,28.0,37.0,False,False,False,visual tidak teramati
+702eff54-726a-4429-b8a8-6c820eb1e1b4,IBU,Ibu,2026-10-28 21:39:00,True,400.0,1725.0,kelabu,sedang,barat,28.0,43.0,28.0,43.0,False,False,False,abu teramati
+df33a77c-b988-4baf-b8ae-319a63290074,IBU,Ibu,2026-10-28 14:57:00,False,,,,,,28.0,59.0,28.0,59.0,False,False,False,visual tidak teramati
+898934c5-7e28-4917-b2f6-2112bdf1d5fe,IBU,Ibu,2026-10-28 11:18:00,False,,,,,,28.0,49.0,28.0,49.0,False,False,False,visual tidak teramati
+dc059bca-2525-48b9-8044-274770c1f601,IBU,Ibu,2026-10-28 10:37:00,False,,,,,,28.0,45.0,28.0,45.0,False,False,False,visual tidak teramati
+a50ef41a-08cc-4efd-848d-d93f1023543d,IBU,Ibu,2026-10-28 09:19:00,False,,,,,,28.0,51.0,28.0,51.0,False,False,False,visual tidak teramati
+84018529-70d4-40df-85c7-a269e583e009,IBU,Ibu,2026-10-28 08:40:00,True,400.0,1725.0,kelabu,sedang,timur laut,20.0,34.0,20.0,34.0,False,False,False,abu teramati
+d43c69b9-1f24-43b6-83c5-66744af58407,IBU,Ibu,2026-10-27 23:44:00,True,600.0,1925.0,kelabu,sedang,barat,28.0,69.0,28.0,69.0,False,False,False,abu teramati
+a7c62fcc-e0ab-4a3e-b2ee-75706a56ed3e,IBU,Ibu,2026-10-27 21:07:00,True,500.0,1825.0,kelabu,sedang,barat,28.0,75.0,28.0,75.0,False,False,False,abu teramati
+e5b0fc43-4e31-48fe-b5da-67f67011f103,IBU,Ibu,2026-10-27 19:06:00,True,600.0,1925.0,kelabu,sedang,barat,28.0,55.0,28.0,55.0,False,False,False,abu teramati
+474aa476-c042-42fe-9569-92f9bbc2bd19,IBU,Ibu,2026-10-27 14:57:00,True,300.0,1625.0,kelabu,sedang,timur laut,28.0,82.0,28.0,82.0,False,False,False,abu teramati
+5efad9ae-e0f9-4646-9d67-5b1b480c62cc,IBU,Ibu,2026-10-27 13:55:00,True,400.0,1725.0,kelabu,sedang,barat,28.0,61.0,28.0,61.0,False,False,False,abu teramati
+30d29bef-b2c2-48aa-a6eb-4bd9aa74f5c8,IBU,Ibu,2026-10-27 10:41:00,False,,,,,,28.0,50.0,28.0,50.0,False,False,False,visual tidak teramati
+5459aece-5ffc-4c2d-a294-4b7aaeb0a3a6,IBU,Ibu,2026-10-27 08:50:00,False,,,,,,28.0,63.0,28.0,63.0,False,False,True,visual tidak teramati
+2fec58b1-73b3-4183-9212-a680d5532698,IBU,Ibu,2026-10-26 23:54:00,True,400.0,1725.0,kelabu,sedang,barat,28.0,74.0,28.0,74.0,False,False,False,abu teramati
+3165979c-4e6f-4f99-a3c0-b01402a4cecb,IBU,Ibu,2026-10-26 23:18:00,True,300.0,1625.0,kelabu,sedang,barat laut,28.0,93.0,28.0,93.0,False,False,False,abu teramati
+6a117d59-613e-407f-890f-cbcfbe9d932d,IBU,Ibu,2026-10-26 20:35:00,True,300.0,1625.0,kelabu,sedang,barat,20.0,45.0,20.0,45.0,False,False,False,abu teramati
+28c23ed6-d008-4dd7-9f27-e2f913fb395b,IBU,Ibu,2026-10-26 18:22:00,False,,,,,,20.0,49.0,20.0,49.0,False,False,False,visual tidak teramati
+964420fe-83d8-40d7-8922-171ebadab501,IBU,Ibu,2026-10-26 16:25:00,True,300.0,1625.0,kelabu,sedang,barat,28.0,55.0,28.0,55.0,False,False,False,abu teramati
+d2f7f51a-cd7d-4948-a904-579b693ea5cc,IBU,Ibu,2026-10-26 13:52:00,False,,,,,,28.0,47.0,28.0,47.0,False,False,False,visual tidak teramati
+b9fb9404-aff6-4a11-9fbb-bd121841b511,IBU,Ibu,2026-10-26 11:39:00,True,300.0,1625.0,kelabu,sedang,barat,28.0,60.0,28.0,60.0,False,False,False,abu teramati
+bbb6fd13-af72-4bd7-9198-b88264cff0ca,IBU,Ibu,2026-10-26 08:34:00,True,500.0,1825.0,kelabu,tebal,barat laut,28.0,52.0,28.0,52.0,False,False,False,abu teramati
+6103014e-a702-4e2f-b36a-a9367c2d6ec6,IBU,Ibu,2026-10-26 03:39:00,True,400.0,1725.0,kelabu,sedang,barat,28.0,40.0,28.0,40.0,False,False,False,abu teramati
+7752cbd3-77ba-41fc-9134-99245523d879,IBU,Ibu,2026-10-26 02:19:00,False,,,,,,28.0,33.0,28.0,33.0,False,False,False,visual tidak teramati
+f3b4ab8a-3c15-491e-af61-84a84fda9a56,IBU,Ibu,2026-10-26 01:01:00,True,400.0,1725.0,kelabu,sedang,barat laut,28.0,45.0,28.0,45.0,False,False,False,abu teramati
+ab18cf75-8c88-4149-8935-88cf5037ce51,IBU,Ibu,2026-10-25 22:38:00,False,,,,,,20.0,33.0,20.0,33.0,False,False,False,visual tidak teramati
+9ac60b7c-6e4b-4f4f-b6eb-0627f439890e,IBU,Ibu,2026-10-25 21:55:00,True,400.0,1725.0,kelabu,sedang,barat laut,28.0,42.0,28.0,42.0,False,False,False,abu teramati
+a7137480-aba7-4836-a690-9e6a64cf4059,IBU,Ibu,2026-10-25 15:44:00,False,,,,,,28.0,45.0,28.0,45.0,False,False,False,visual tidak teramati
+a586f163-9ef8-445c-b9b6-e724f4e3a65e,IBU,Ibu,2026-10-25 15:19:00,False,,,,,,28.0,37.0,28.0,37.0,False,False,False,visual tidak teramati
+af62aef9-f246-4512-89db-79ab6f1256ee,IBU,Ibu,2026-10-25 14:51:00,False,,,,,,28.0,41.0,28.0,41.0,False,False,False,visual tidak teramati
+ae4d29cf-441d-4b69-aecd-698cdf39b4ca,IBU,Ibu,2026-10-25 10:59:00,False,,,,,,28.0,37.0,28.0,37.0,False,False,False,visual tidak teramati
+62433f6b-eb60-4d93-b5e3-b4f6f8e90a3b,IBU,Ibu,2026-10-25 10:50:00,False,,,,,,28.0,45.0,28.0,45.0,False,False,False,visual tidak teramati
+b9d2518d-c9fb-4f7f-ae8f-14a3ce91484e,IBU,Ibu,2026-10-24 23:09:00,True,500.0,1825.0,kelabu,tebal,barat laut,28.0,53.0,28.0,53.0,False,False,False,abu teramati
+571580b7-ff4c-49ac-b926-b00a3c26d516,IBU,Ibu,2026-10-24 21:37:00,True,400.0,1725.0,kelabu,tebal,barat laut,28.0,83.0,28.0,83.0,False,False,False,abu teramati
+96d450dc-3392-4455-9865-5ad1e5510667,IBU,Ibu,2026-10-24 19:27:00,False,,,,,,28.0,58.0,28.0,58.0,False,False,False,visual tidak teramati
+1e80624d-5b5d-4f8a-a86f-6169c95ccfe4,IBU,Ibu,2026-10-24 18:41:00,False,,,,,,28.0,46.0,28.0,46.0,False,False,False,visual tidak teramati
+cd35a555-d0c7-4dfa-bcfb-e17ecdbf083b,IBU,Ibu,2026-10-24 17:35:00,False,,,,,,28.0,58.0,28.0,58.0,False,False,False,visual tidak teramati
+d7a79cfa-c713-43d9-b412-6ff4e447dd2e,IBU,Ibu,2026-10-24 16:34:00,False,,,,,,20.0,53.0,20.0,53.0,False,False,False,visual tidak teramati
+3d5ee607-6f74-4645-ac4b-05c674332db2,IBU,Ibu,2026-10-24 16:17:00,False,,,,,,28.0,88.0,28.0,88.0,False,False,False,visual tidak teramati
+e8fec001-56cd-4043-bbc6-388f6abb92a0,IBU,Ibu,2026-10-24 14:56:00,True,300.0,1625.0,kelabu,tebal,utara,28.0,46.0,28.0,46.0,False,False,False,abu teramati
+780dcb55-ae15-468f-8ce3-c7b0ff95ba2a,IBU,Ibu,2026-10-24 00:20:00,False,,,,,,28.0,62.0,28.0,62.0,False,False,False,visual tidak teramati
+baa384cd-8c78-4f63-a468-7b005806b69e,IBU,Ibu,2026-10-23 22:53:00,True,400.0,1725.0,kelabu,tebal,barat laut,28.0,43.0,28.0,43.0,False,False,False,abu teramati
+91ba1979-b8c6-4f95-a49a-e5ee8c2ebf38,IBU,Ibu,2026-10-23 21:40:00,True,300.0,1625.0,kelabu,tebal,barat laut,28.0,48.0,28.0,48.0,False,False,False,abu teramati
+88ca7d8e-0518-4ba8-abda-59f37ee02b69,IBU,Ibu,2026-10-23 20:15:00,True,500.0,1825.0,kelabu,tebal,barat laut,28.0,60.0,28.0,60.0,False,False,False,abu teramati
+2daced04-f426-4ce4-81be-2795b4eaad1b,IBU,Ibu,2026-10-23 18:42:00,False,,,,,,28.0,56.0,28.0,56.0,False,False,False,visual tidak teramati
+f58437dc-4a80-4e0c-be22-df7681a8b540,IBU,Ibu,2026-10-23 17:59:00,False,,,,,,28.0,56.0,28.0,56.0,False,False,False,visual tidak teramati
+70b3236d-99fe-47b1-9e96-f234e87601dc,IBU,Ibu,2026-10-23 17:35:00,False,,,,,,28.0,46.0,28.0,46.0,False,False,False,visual tidak teramati
+3216c0b5-7dc6-4916-9ccc-f953ba95a8ff,IBU,Ibu,2026-10-23 13:32:00,True,400.0,1725.0,kelabu,tebal,barat laut,28.0,50.0,28.0,50.0,False,False,False,abu teramati
+38ce3a72-1681-443f-a74d-a56295115274,IBU,Ibu,2026-10-23 00:56:00,False,,,,,,28.0,38.0,28.0,38.0,False,False,False,visual tidak teramati
+955ccf23-2218-431a-8f90-af3d29225e02,IBU,Ibu,2026-10-22 22:32:00,False,,,,,,19.0,47.0,19.0,47.0,False,False,False,visual tidak teramati
+bb4f6dde-1946-494b-8796-00ff1ef26dd1,IBU,Ibu,2026-10-22 22:28:00,False,,,,,,15.0,34.0,15.0,34.0,False,False,False,visual tidak teramati
+0a9175f2-af19-4d64-aa98-37a3bd9a2643,IBU,Ibu,2026-10-22 14:35:00,False,,,,,,23.0,44.0,23.0,44.0,False,False,False,visual tidak teramati
+a9cd6a26-d2f7-47f5-8509-2551a5e2b3be,IBU,Ibu,2026-10-22 14:11:00,False,,,,,,28.0,60.0,28.0,60.0,False,False,False,visual tidak teramati
+574f9ee2-63fc-44ee-a12e-ec0cba58bf92,IBU,Ibu,2026-10-22 11:38:00,False,,,,,,28.0,42.0,28.0,42.0,False,False,False,visual tidak teramati
+41c5e7fb-a083-463b-a2a7-0c54823ad904,IBU,Ibu,2026-10-22 11:30:00,False,,,,,,28.0,40.0,28.0,40.0,False,False,False,visual tidak teramati
+00bb3188-591f-4747-b870-8162095073f0,IBU,Ibu,2026-10-22 11:03:00,False,,,,,,25.0,33.0,25.0,33.0,False,False,False,visual tidak teramati
+46478da8-fcc4-43ba-aaaa-453628e4de04,IBU,Ibu,2026-10-22 10:44:00,False,,,,,,28.0,36.0,28.0,36.0,False,False,False,visual tidak teramati
+6ff399ed-c206-4ba5-8b40-33934c95dd3c,IBU,Ibu,2026-10-22 10:36:00,False,,,,,,28.0,44.0,28.0,44.0,False,False,False,visual tidak teramati
+2cd3f25e-c63e-49ab-97b8-ccaa7b8d6d75,IBU,Ibu,2026-10-22 01:18:00,True,500.0,1825.0,kelabu,tebal,timur laut,28.0,56.0,28.0,56.0,False,False,False,abu teramati
+32be2818-f50a-4fe3-b204-b9e42dbc0363,IBU,Ibu,2026-10-21 21:53:00,True,400.0,1725.0,kelabu,tebal,barat laut,28.0,54.0,28.0,54.0,False,False,False,abu teramati
+f8eff42a-63c8-4f20-9e8f-9f460d26dc11,IBU,Ibu,2026-10-21 20:17:00,True,500.0,1825.0,kelabu,tebal,utara,28.0,47.0,28.0,47.0,False,False,False,abu teramati
+ea8f5203-77b9-4bcd-a969-ed37f4ab569c,IBU,Ibu,2026-10-21 18:22:00,True,400.0,1725.0,kelabu,tebal,barat laut,28.0,50.0,28.0,50.0,False,False,False,abu teramati
+a24c38d2-8d31-4b8d-87c7-ee7e2cd5a02a,IBU,Ibu,2026-10-21 17:31:00,True,200.0,1525.0,kelabu,tebal,barat laut,20.0,55.0,20.0,55.0,False,False,False,abu teramati
+7d35574d-3604-413d-99b1-bdc2681a0cdc,IBU,Ibu,2026-10-21 15:52:00,True,200.0,1525.0,kelabu,tebal,barat laut,28.0,50.0,28.0,50.0,False,False,False,abu teramati
+49d8e7b1-b9ee-4723-a564-46d56d16162b,IBU,Ibu,2026-10-21 14:21:00,True,400.0,1725.0,hitam,tebal,barat laut,28.0,54.0,28.0,54.0,False,False,False,abu teramati
+fe4bc31a-682a-4289-a4f8-44b6cce17dab,IBU,Ibu,2026-10-21 09:41:00,True,400.0,1725.0,kelabu,tebal,utara,28.0,51.0,28.0,51.0,False,False,False,abu teramati
+e20f6f67-3ad7-4ab6-835d-08b2ece6d9e0,IBU,Ibu,2026-10-21 09:41:00,True,0.0,1325.0,,tebal,utara,28.0,51.0,28.0,51.0,False,False,False,abu teramati
+2404b4f4-16d9-4fff-b0fa-12dafdb532a4,IBU,Ibu,2026-10-21 00:08:00,True,600.0,1925.0,kelabu,sedang,timur,28.0,51.0,28.0,51.0,False,False,False,abu teramati
+09ae9d88-2c18-401d-ae2b-46d31a8521fd,IBU,Ibu,2026-10-20 21:03:00,True,500.0,1825.0,kelabu,sedang,barat,28.0,50.0,28.0,50.0,False,False,False,abu teramati
+298bb5b3-fe79-4dc4-ab6e-ef6fb26f13d7,IBU,Ibu,2026-10-20 20:00:00,True,500.0,1825.0,kelabu,sedang,barat,28.0,43.0,28.0,43.0,False,False,False,abu teramati
+cdc8239d-6e3c-4504-b9c3-44065c2176cc,IBU,Ibu,2026-10-20 18:16:00,True,100.0,1425.0,kelabu,tipis,barat,20.0,49.0,20.0,49.0,False,False,False,abu teramati
+31a7e12b-8ab7-49e9-a0cd-b0dd2f581aac,IBU,Ibu,2026-10-20 14:39:00,True,300.0,1625.0,kelabu,sedang,timur laut,28.0,43.0,28.0,43.0,False,False,False,abu teramati
+aab45079-2353-48e1-8fa8-3262e7beeec7,IBU,Ibu,2026-10-20 13:10:00,True,300.0,1625.0,kelabu,sedang,barat,28.0,58.0,28.0,58.0,False,False,True,abu teramati
+f114281b-599c-4fe0-a634-d6d6f0927c7f,IBU,Ibu,2026-10-20 10:30:00,True,500.0,1825.0,kelabu,sedang,barat laut,28.0,73.0,28.0,73.0,False,False,False,abu teramati
+00efd228-ba38-4f2d-90fd-ac82a1039077,IBU,Ibu,2026-10-20 09:55:00,True,300.0,1625.0,kelabu,sedang,timur laut,28.0,84.0,28.0,84.0,False,False,False,abu teramati
+b83e4f11-ad0b-4537-be7c-d7305eddf0c2,IBU,Ibu,2026-10-20 05:01:00,True,400.0,1725.0,kelabu,sedang,timur,28.0,61.0,28.0,61.0,False,False,False,abu teramati
+f4b96108-b605-46e6-b1a3-8f66912e0632,IBU,Ibu,2026-10-20 03:52:00,True,300.0,1625.0,kelabu,sedang,timur,28.0,37.0,28.0,37.0,False,False,False,abu teramati
+1692abe0-b84c-4e71-b67d-7011ee1f7298,IBU,Ibu,2026-10-19 17:00:00,False,,,,,,18.0,36.0,18.0,36.0,False,False,False,visual tidak teramati
+2fb5d1b4-21ba-4eb6-90e6-c28662b4200f,IBU,Ibu,2026-10-19 15:06:00,False,,,,,,26.0,33.0,26.0,33.0,False,False,False,visual tidak teramati
+0277ae72-ab2d-4dd8-91cf-ccdded0c21c3,IBU,Ibu,2026-10-19 14:02:00,True,400.0,1725.0,kelabu,sedang,timur laut,28.0,46.0,28.0,46.0,False,False,False,abu teramati
+552df533-dca8-4401-97f0-9effa8add0b0,IBU,Ibu,2026-10-19 11:07:00,False,,,,,,28.0,39.0,28.0,39.0,False,False,False,visual tidak teramati
+e045dee8-b027-4fec-8f9d-30fe921de6c0,IBU,Ibu,2026-10-19 09:36:00,False,,,,,,28.0,47.0,28.0,47.0,False,False,False,visual tidak teramati
+94d5e522-643b-403c-b284-cbe42a07c95b,IBU,Ibu,2026-10-19 09:06:00,True,600.0,1925.0,kelabu,sedang,barat laut,28.0,44.0,28.0,44.0,False,False,False,abu teramati
+69b6b081-0429-4cb9-b7ea-d4f6ee62a067,IBU,Ibu,2026-10-19 00:18:00,True,400.0,1725.0,kelabu,tebal,timur laut,28.0,51.0,28.0,51.0,False,False,False,abu teramati
+3d3b4aeb-0dff-47fb-886e-f210ff4cbf21,IBU,Ibu,2026-10-18 22:23:00,True,200.0,1525.0,kelabu,tebal,timur laut,28.0,40.0,28.0,40.0,False,False,False,abu teramati
+611b4e7e-32c7-4b1e-a2d4-261a41d04d19,IBU,Ibu,2026-10-18 21:30:00,False,,,,,,28.0,50.0,28.0,50.0,False,False,False,visual tidak teramati
+1173c1ea-2164-4ea4-833b-e8dff10828e2,IBU,Ibu,2026-10-18 19:55:00,True,500.0,1825.0,kelabu,tebal,timur laut,28.0,52.0,28.0,52.0,False,False,False,abu teramati
+c1dbf808-6654-444a-9ac8-60dc5a388ca2,IBU,Ibu,2026-10-18 18:18:00,False,,,,,,28.0,62.0,28.0,62.0,False,False,False,visual tidak teramati
+ca894ff5-b1bd-4ea7-89ad-369dfcb9301f,IBU,Ibu,2026-10-18 17:04:00,True,400.0,1725.0,hitam,tebal,timur laut,28.0,62.0,28.0,62.0,False,False,False,abu teramati
+92b8e5dd-a1af-4069-8bac-eb79201f1881,IBU,Ibu,2026-10-18 09:22:00,True,500.0,1825.0,kelabu,tebal,". 
+
+Letusan ini terekam di seismogram dengan amplitudo maksimum 28",28.0,63.0,28.0,63.0,False,False,False,abu teramati
+aba2de14-ca6e-4d49-85ca-d0b197ca2555,IBU,Ibu,2026-10-18 08:39:00,True,500.0,1825.0,kelabu,tebal,utara,28.0,63.0,28.0,63.0,False,False,False,abu teramati
+a544fc44-2d10-46f5-93c3-830b12815c11,IBU,Ibu,2026-10-18 05:42:00,True,500.0,1825.0,kelabu,tebal,utara,28.0,58.0,28.0,58.0,False,False,False,abu teramati
+f81b07b8-4040-451e-be0f-6935bc6be01c,IBU,Ibu,2026-10-17 23:44:00,True,500.0,1825.0,kelabu,sedang,barat,28.0,70.0,28.0,70.0,False,False,False,abu teramati
+3cd4cd7f-cee2-4255-9040-6e0ef20e752d,IBU,Ibu,2026-10-17 23:10:00,True,300.0,1625.0,kelabu,sedang,barat,28.0,46.0,28.0,46.0,False,False,False,abu teramati
+21b7a230-a8aa-452e-8706-e3a549ddc78e,IBU,Ibu,2026-10-17 19:41:00,False,,,,,,28.0,56.0,28.0,56.0,False,False,False,visual tidak teramati
+1f5e567d-88bc-4470-96bc-8249220bae2b,IBU,Ibu,2026-10-17 18:11:00,False,,,,,,28.0,52.0,28.0,52.0,False,False,False,visual tidak teramati
+73a37dda-50ea-4849-b48a-9e5946e736b7,IBU,Ibu,2026-10-17 16:07:00,False,,,,,,28.0,61.0,28.0,61.0,False,False,False,visual tidak teramati
+78c59093-68f0-4bbe-b628-02301a3c1fd7,IBU,Ibu,2026-10-17 15:32:00,False,,,,,,28.0,47.0,28.0,47.0,False,False,False,visual tidak teramati
+9acf99b9-de07-4d49-9bc3-0daaa7a6e74c,IBU,Ibu,2026-10-17 14:41:00,False,,,,,,28.0,57.0,28.0,57.0,False,False,False,visual tidak teramati
+404ec8ce-c132-4ad6-9351-885e00170065,IBU,Ibu,2026-10-17 13:50:00,False,,,,,,28.0,62.0,28.0,62.0,False,False,False,visual tidak teramati
+830e22ab-fc94-4db6-9fbd-ef03dbc37312,IBU,Ibu,2026-10-17 11:59:00,True,500.0,1825.0,kelabu,sedang,barat,28.0,102.0,28.0,102.0,False,False,False,abu teramati
+1113667a-1744-45ed-bfac-5e7e247ff835,IBU,Ibu,2026-10-17 10:53:00,False,,,,,,28.0,66.0,28.0,66.0,False,False,False,visual tidak teramati
+5effc3b7-fe0f-494a-b2c0-a0e297d7bd7f,IBU,Ibu,2026-10-16 23:49:00,True,300.0,1625.0,kelabu,sedang,barat,28.0,57.0,28.0,57.0,False,False,False,abu teramati
+69492a06-2fda-45e0-987d-f73e62df012e,IBU,Ibu,2026-10-16 23:31:00,True,600.0,1925.0,kelabu,sedang,barat,28.0,45.0,28.0,45.0,False,False,False,abu teramati
+27f8cde0-ad1f-4649-a493-7c58e7b08227,IBU,Ibu,2026-10-16 20:44:00,True,500.0,1825.0,kelabu,sedang,barat,28.0,77.0,28.0,77.0,False,False,False,abu teramati
+3af58b88-550a-4214-8fb6-1094f03f1659,IBU,Ibu,2026-10-16 20:31:00,True,400.0,1725.0,kelabu,sedang,barat,28.0,58.0,28.0,58.0,False,False,False,abu teramati
+e77185e9-6416-4967-967a-43db91402ec0,IBU,Ibu,2026-10-16 20:05:00,True,500.0,1825.0,kelabu,sedang,barat laut,28.0,70.0,28.0,70.0,False,False,False,abu teramati
+8e8c5935-ad07-4d1a-866c-608da414a7b2,IBU,Ibu,2026-10-16 16:15:00,False,,,,,,28.0,68.0,28.0,68.0,False,False,False,visual tidak teramati
+12c64656-f469-4147-bf44-d95311944c99,IBU,Ibu,2026-10-16 14:50:00,False,,,,,,28.0,50.0,28.0,50.0,False,False,True,visual tidak teramati
+40c0469a-760f-4e71-9a60-5e9b6e5ced7d,IBU,Ibu,2026-10-16 10:32:00,False,,,,,,28.0,87.0,28.0,87.0,False,False,False,visual tidak teramati
+483ef6c7-96cf-4cfd-ad9e-a8d55ca2ec98,IBU,Ibu,2026-10-16 09:48:00,False,,,,,,28.0,53.0,28.0,53.0,False,False,False,visual tidak teramati
+e6f6fcb5-2086-44f3-801a-9cbce64facd0,IBU,Ibu,2026-10-16 00:21:00,False,,,,,,28.0,52.0,28.0,52.0,False,False,False,visual tidak teramati
+84fee280-1c4a-42a9-a5a5-393016ba6824,IBU,Ibu,2026-10-15 22:52:00,True,500.0,1825.0,kelabu,tebal,barat laut,28.0,54.0,28.0,54.0,False,False,False,abu teramati
+35043963-c89f-44e7-804c-d990d0caf5fb,IBU,Ibu,2026-10-15 21:20:00,False,,,,,,28.0,41.0,28.0,41.0,False,False,False,visual tidak teramati
+a21e829b-cf98-428f-a962-db8dac5cca0a,IBU,Ibu,2026-10-15 18:07:00,False,,,,,,28.0,58.0,28.0,58.0,False,False,False,visual tidak teramati
+a336eaf2-724d-49a8-bfc5-48640f1e9b25,IBU,Ibu,2026-10-15 16:34:00,False,,,,,,28.0,63.0,28.0,63.0,False,False,False,visual tidak teramati
+e2e150ee-c929-465a-865a-d3b172ffc5c3,IBU,Ibu,2026-10-15 15:02:00,False,,,,,,28.0,54.0,28.0,54.0,False,False,False,visual tidak teramati
+8185d54c-9b22-4950-8ef8-1a3946cc0f6e,IBU,Ibu,2026-10-15 13:19:00,True,200.0,1525.0,kelabu,tebal,barat,28.0,40.0,28.0,40.0,False,False,False,abu teramati
+6cd92b5b-cf35-4506-8831-247eed66b08f,IBU,Ibu,2026-10-15 11:34:00,False,,,,,,28.0,62.0,28.0,62.0,False,False,False,visual tidak teramati
+113b0857-2314-4696-9dfd-4bf1268db4bb,IBU,Ibu,2026-10-15 11:03:00,False,,,,,,28.0,43.0,28.0,43.0,False,False,False,visual tidak teramati
+279435fa-ef0b-4c48-ad76-55d3390b1320,IBU,Ibu,2026-10-15 01:23:00,True,600.0,1925.0,kelabu,sedang,tenggara,28.0,56.0,28.0,56.0,False,False,False,abu teramati
+b8c50bf3-c78b-4e77-bd7d-dc8144de86a9,IBU,Ibu,2026-10-14 16:41:00,False,,,,,,28.0,51.0,28.0,51.0,False,False,False,visual tidak teramati
+b96c09d0-4266-473f-aa57-c98853e52362,IBU,Ibu,2026-10-14 11:41:00,True,400.0,1725.0,kelabu,sedang,barat,28.0,37.0,28.0,37.0,False,False,False,abu teramati
+be2d6782-6358-4970-bdcb-8d63969794f4,IBU,Ibu,2026-10-14 09:40:00,False,,,,,,28.0,66.0,28.0,66.0,False,False,False,visual tidak teramati
+382886e7-c78c-4a12-afca-11f5c4c4e170,IBU,Ibu,2026-10-14 09:19:00,True,400.0,1725.0,kelabu,sedang,barat,28.0,42.0,28.0,42.0,False,False,False,abu teramati
+96bd011b-774d-48f2-870b-ae60a55f623b,IBU,Ibu,2026-10-14 00:17:00,False,,,,,,28.0,42.0,28.0,42.0,False,False,False,visual tidak teramati
+814d847d-a7fd-45af-8b11-eb84325fdb32,IBU,Ibu,2026-10-13 21:54:00,True,300.0,1625.0,kelabu,sedang,barat,28.0,39.0,28.0,39.0,False,False,False,abu teramati
+4be64065-813e-4c3f-ad91-68c23bcb9063,IBU,Ibu,2026-10-13 16:35:00,False,,,,,,28.0,37.0,28.0,37.0,False,False,False,visual tidak teramati
+7f4f3ed2-439c-4af8-902c-e9cf1d8bc7e0,IBU,Ibu,2026-10-13 14:43:00,False,,,,,,28.0,41.0,28.0,41.0,False,False,False,visual tidak teramati
+d4305f34-c34b-433c-8dd4-d1855db14c21,IBU,Ibu,2026-10-13 10:22:00,False,,,,,,28.0,37.0,28.0,37.0,False,False,False,visual tidak teramati
+b3676261-8a50-4e5b-a2ac-fae9c9326ff4,IBU,Ibu,2026-10-13 09:46:00,False,,,,,,28.0,50.0,28.0,50.0,False,False,False,visual tidak teramati
+df3901e8-dae1-4b0c-8a86-1897a687591c,IBU,Ibu,2026-10-13 07:52:00,False,,,,,,12.0,41.0,12.0,41.0,False,False,False,visual tidak teramati
+2a1d1d67-2fd8-4385-97e0-d12592c6295b,IBU,Ibu,2026-10-13 00:03:00,True,200.0,1525.0,kelabu,tebal,barat,28.0,63.0,28.0,63.0,False,False,False,abu teramati
+7750b1cf-a351-4bd6-bc57-1091ec443a2c,IBU,Ibu,2026-10-12 22:14:00,False,,,,,,28.0,54.0,28.0,54.0,False,False,False,visual tidak teramati
+e9660795-6e02-4c13-8a10-891f12d96a94,IBU,Ibu,2026-10-12 20:32:00,False,,,,,,28.0,51.0,28.0,51.0,False,False,False,visual tidak teramati
+1e82e6b6-0ab6-44a3-a02f-f2f47cc44a7f,IBU,Ibu,2026-10-12 19:00:00,False,,,,,,28.0,54.0,28.0,54.0,False,False,False,visual tidak teramati
+bfaf89a6-5708-4b14-9a67-2e2e5ca23b6d,IBU,Ibu,2026-10-12 17:50:00,False,,,,,,28.0,44.0,28.0,44.0,False,False,False,visual tidak teramati
+d1d57c82-c7e6-4a2b-84ac-5a307799bdc2,IBU,Ibu,2026-10-12 15:46:00,False,,,,,,28.0,43.0,28.0,43.0,False,False,False,visual tidak teramati
+eb9745f5-d01c-49aa-8439-4991136c9aae,IBU,Ibu,2026-10-12 10:37:00,False,,,,,,28.0,44.0,28.0,44.0,False,False,False,visual tidak teramati
+9a21da24-259d-481f-962c-39636b141188,IBU,Ibu,2026-10-12 09:41:00,True,200.0,1525.0,kelabu,tebal,barat laut,28.0,55.0,28.0,55.0,False,False,False,abu teramati
+e7838a86-d093-46bb-aca9-973dd814fb83,IBU,Ibu,2026-10-12 08:09:00,True,200.0,1525.0,kelabu,tebal,barat laut,28.0,57.0,28.0,57.0,False,False,False,abu teramati
+15039eed-11d9-4e07-ab14-00772d5ddf7c,IBU,Ibu,2026-10-11 19:59:00,False,,,,,,28.0,69.0,28.0,69.0,False,False,False,visual tidak teramati
+839b4638-317d-4605-a241-25de16627c3c,IBU,Ibu,2026-10-11 18:59:00,False,,,,,,28.0,51.0,28.0,51.0,False,False,False,visual tidak teramati
+483e996e-c21d-4d14-8d52-4e244389a994,IBU,Ibu,2026-10-11 17:47:00,False,,,,,,28.0,60.0,28.0,60.0,False,False,False,visual tidak teramati
+1e4a3493-5191-4f76-b580-0e6ee349c731,IBU,Ibu,2026-10-11 17:15:00,False,,,,,,28.0,61.0,28.0,61.0,False,False,True,visual tidak teramati
+64a17b37-4402-4e3c-ac9b-d84f4b2fe3ba,IBU,Ibu,2026-10-11 13:44:00,True,200.0,1525.0,kelabu,tebal,barat laut,28.0,41.0,28.0,41.0,False,False,False,abu teramati
+98000c70-3f13-4446-a948-1013c71c9088,IBU,Ibu,2026-10-11 08:50:00,True,600.0,1925.0,kelabu,sedang,timur laut,28.0,59.0,28.0,59.0,False,False,True,abu teramati
+a0f045f3-88d1-4196-aa60-0d1da93ab88c,IBU,Ibu,2026-10-11 07:32:00,True,800.0,2125.0,kelabu,sedang,utara,28.0,46.88,28.0,46.88,False,False,False,abu teramati
+35531ca1-bc9b-42e8-b5f3-7235128fd5b4,IBU,Ibu,2026-10-10 23:48:00,True,500.0,1825.0,putih hingga kelabu,sedang hingga tebal,timur laut dan timur,15.0,141.0,15.0,141.0,False,False,True,abu teramati
+ad12deb4-7947-4378-9205-1e4da6abc45c,IBU,Ibu,2026-10-10 23:08:00,True,500.0,1825.0,putih hingga kelabu,sedang hingga tebal,"timur laut, timur dan tenggara",28.0,40.0,28.0,40.0,False,False,True,abu teramati
+d2b71277-17aa-47f3-843d-1d9fd7fb8e3e,IBU,Ibu,2026-10-10 20:24:00,False,,,,,,28.0,53.0,28.0,53.0,False,False,True,visual tidak teramati
+3aac0392-2989-4eb9-8abb-8d8a715e8fa0,IBU,Ibu,2026-10-10 19:07:00,False,,,,,,28.0,58.0,28.0,58.0,False,False,True,visual tidak teramati
+da9b94f3-7f21-4427-8442-10d76fc10f0c,IBU,Ibu,2026-10-10 18:46:00,False,,,,,,28.0,57.0,28.0,57.0,False,False,True,visual tidak teramati
+300e7f46-c3ab-4379-8f02-6072ecdd8e78,IBU,Ibu,2026-10-10 18:00:00,False,,,,,,28.0,58.0,28.0,58.0,False,False,True,visual tidak teramati
+3f5fe59e-ef82-4da0-898f-74430d3e62e1,IBU,Ibu,2026-10-10 12:54:00,False,,,,,,28.0,43.0,28.0,43.0,False,False,True,visual tidak teramati
+3c7cfc1f-ac51-44ce-9267-eb57b2c1932d,IBU,Ibu,2026-10-10 09:52:00,True,700.0,2025.0,putih hingga kelabu,sedang hingga tebal,timur laut dan timur,28.0,71.0,28.0,71.0,False,False,True,abu teramati
+eccc4981-32f8-4ac3-87aa-2dd8c3c5ddc7,IBU,Ibu,2026-10-10 09:32:00,True,700.0,2025.0,putih hingga kelabu,sedang hingga tebal,timur laut dan timur,28.0,34.0,28.0,34.0,False,False,True,abu teramati
+afba1e31-78a1-4008-b9b6-ed3bc1712f64,IBU,Ibu,2026-10-09 23:52:00,True,600.0,1925.0,kelabu,sedang,timur laut,28.0,43.0,28.0,43.0,False,False,False,abu teramati
+0b41c46e-17f8-4abd-8c02-f5f7d0ec6e26,IBU,Ibu,2026-10-09 19:18:00,True,300.0,1625.0,kelabu,sedang,timur laut,15.0,41.0,15.0,41.0,False,False,False,abu teramati
+cacaa379-1de1-4aea-8c50-580ce6134bbc,IBU,Ibu,2026-10-09 17:22:00,True,600.0,1925.0,kelabu,sedang,timur laut dan timur,28.0,64.62,28.0,64.62,False,False,False,abu teramati
+144cabb6-ad32-499e-b7a1-21b7114d456d,IBU,Ibu,2026-10-09 14:55:00,False,,,,,,18.0,42.0,18.0,42.0,False,False,False,visual tidak teramati
+e308e71e-a6bf-4ed3-9a44-1d7ef1a7dc85,IBU,Ibu,2026-10-09 10:37:00,True,400.0,1725.0,kelabu,sedang,timur,28.0,40.0,28.0,40.0,False,False,False,abu teramati
+57902f83-4928-47cf-ade5-61b1a4db0eb1,IBU,Ibu,2026-10-09 09:16:00,False,,,,,,28.0,36.0,28.0,36.0,False,False,False,visual tidak teramati
+863479d9-08a6-4e62-ab7a-6437ad0e47fd,IBU,Ibu,2026-10-09 08:39:00,False,,,,,,28.0,47.38,28.0,47.38,False,False,False,visual tidak teramati
+ec4ec197-9a4d-43a6-b02e-eb5189b79f84,IBU,Ibu,2026-10-09 00:17:00,True,500.0,1825.0,kelabu,tebal,timur laut,28.0,59.0,28.0,59.0,False,False,False,abu teramati
+f50a0765-36a8-4c92-bcf9-130513c564bd,IBU,Ibu,2026-10-08 23:21:00,True,500.0,1825.0,kelabu,tebal,timur laut,28.0,28.0,28.0,28.0,False,False,False,abu teramati
+8a00672c-7863-4d9f-b802-9d9daecc51d1,IBU,Ibu,2026-10-08 21:56:00,True,400.0,1725.0,kelabu,tebal,timur laut,28.0,53.0,28.0,53.0,False,False,False,abu teramati
+5b1f8185-ef83-43a4-943a-efbfeafad7e3,IBU,Ibu,2026-10-08 19:06:00,False,,,,,,28.0,60.0,28.0,60.0,False,False,False,visual tidak teramati
+057a3a4c-fb61-44da-bd33-014b0a025b25,IBU,Ibu,2026-10-08 18:05:00,True,600.0,1925.0,kelabu,tebal,timur dan timur laut,28.0,51.0,28.0,51.0,False,False,False,abu teramati
+72022439-d19b-4966-8e31-7bb0637e4bab,IBU,Ibu,2026-10-08 14:39:00,True,500.0,1825.0,kelabu,tebal,timur laut,28.0,57.0,28.0,57.0,False,False,False,abu teramati
+ff87a45a-56b7-4747-9a87-be45671b0a58,IBU,Ibu,2026-10-08 12:26:00,True,500.0,1825.0,kelabu,tebal,timur dan timur laut,28.0,51.0,28.0,51.0,False,False,False,abu teramati
+05e421e5-2fef-49af-8af2-9e86e529e3c7,IBU,Ibu,2026-10-08 10:07:00,True,400.0,1725.0,kelabu,tebal,timur,28.0,65.0,28.0,65.0,False,False,False,abu teramati
+3a21e240-68a2-4b6f-97ad-e0608de93359,IBU,Ibu,2026-10-08 00:09:00,True,600.0,1925.0,putih hingga kelabu,sedang hingga tebal,"timur laut, timur dan tenggara",28.0,37.0,28.0,37.0,False,False,True,abu teramati
+7963f1ef-c3dd-4686-86d4-4d2ed8727065,IBU,Ibu,2026-10-07 21:53:00,True,700.0,2025.0,putih hingga kelabu,sedang hingga tebal,timur dan tenggara,28.0,46.0,28.0,46.0,False,False,True,abu teramati
+6e0660bd-6252-443a-b7df-238b72bc4755,IBU,Ibu,2026-10-07 19:02:00,False,,,,,,28.0,48.0,28.0,48.0,False,False,True,visual tidak teramati
+35daf926-f63d-4544-8364-58e23cb44e09,IBU,Ibu,2026-10-07 11:58:00,True,600.0,1925.0,putih hingga kelabu,sedang hingga tebal,timur dan tenggara,28.0,51.0,28.0,51.0,False,False,True,abu teramati
+dfba6612-a350-4218-88ef-c582a2b87b0b,IBU,Ibu,2026-10-07 08:50:00,True,700.0,2025.0,putih hingga kelabu,sedang hingga tebal,timur laut dan timur,28.0,44.0,28.0,44.0,False,False,True,abu teramati
+ec827fc2-1695-40c2-bebe-5b9bef913def,IBU,Ibu,2026-10-07 00:55:00,True,400.0,1725.0,kelabu,sedang,timur,20.0,49.0,20.0,49.0,False,False,False,abu teramati
+4bf8b225-999c-424d-b988-5da0ee365b46,IBU,Ibu,2026-10-06 22:38:00,True,500.0,1825.0,kelabu,sedang,timur laut,28.0,43.0,28.0,43.0,False,False,False,abu teramati
+aef6f9b0-e46f-4b50-bf4d-9244b329208e,IBU,Ibu,2026-10-06 22:21:00,True,400.0,1725.0,kelabu,sedang,timur laut,28.0,34.0,28.0,34.0,False,False,False,abu teramati
+a556c710-a3a2-4d16-a844-c52eeb603c42,IBU,Ibu,2026-10-06 21:42:00,True,600.0,1925.0,kelabu,sedang,timur laut,28.0,45.0,28.0,45.0,False,False,False,abu teramati
+669fdc6d-0e96-4f51-996a-6ce26cd9bdba,IBU,Ibu,2026-10-06 16:51:00,True,400.0,1725.0,kelabu,sedang,timur,28.0,41.0,28.0,41.0,False,False,False,abu teramati
+234a4e99-5d3a-46a8-8067-4bde5ad67617,IBU,Ibu,2026-10-06 15:28:00,True,600.0,1925.0,kelabu,sedang,timur,28.0,53.0,28.0,53.0,False,False,False,abu teramati
+a886e0dd-2ac7-42f1-9ede-50dd4398e1d9,IBU,Ibu,2026-10-06 09:19:00,False,,,,,,20.0,38.0,20.0,38.0,False,False,False,visual tidak teramati
+e8cbe70c-a32b-4ebf-9424-ac0c437e9c98,IBU,Ibu,2026-10-05 23:09:00,True,500.0,1825.0,kelabu,tebal,timur laut,28.0,45.0,28.0,45.0,False,False,False,abu teramati
+d0a946be-fe16-4f3e-8b03-532eaa213266,IBU,Ibu,2026-10-05 21:41:00,True,500.0,1825.0,kelabu,tebal,timur laut,28.0,51.0,28.0,51.0,False,False,False,abu teramati
+a57ac559-03ae-4020-b240-8cdd4d8f274a,IBU,Ibu,2026-10-05 20:26:00,True,500.0,1825.0,kelabu,tebal,timur laut,28.0,48.0,28.0,48.0,False,False,False,abu teramati
+d4d832f2-401b-4ecb-87d8-4c4b94351476,IBU,Ibu,2026-10-05 17:59:00,True,400.0,1725.0,kelabu,tebal,timur laut,28.0,63.0,28.0,63.0,False,False,False,abu teramati
+823fded1-b5eb-4100-9f19-d861ea50b2aa,IBU,Ibu,2026-10-05 16:20:00,True,400.0,1725.0,kelabu,tebal,timur laut,28.0,54.0,28.0,54.0,False,False,False,abu teramati
+ab9c4035-aba9-41a7-9a54-77093cb23e45,IBU,Ibu,2026-10-05 15:03:00,True,200.0,1525.0,kelabu,tebal,timur laut,28.0,45.0,28.0,45.0,False,False,False,abu teramati
+1cf77f7b-2a0a-489b-875b-6af0f9a865fb,IBU,Ibu,2026-10-05 12:34:00,True,200.0,1525.0,kelabu,tebal,timur laut,28.0,59.0,28.0,59.0,False,False,False,abu teramati
+489976b4-7b8b-4b17-b9d7-08433f19385b,IBU,Ibu,2026-10-05 11:44:00,False,,,,,,28.0,59.0,28.0,59.0,False,False,False,visual tidak teramati
+bcd41743-d853-4895-954f-be372626802f,IBU,Ibu,2026-10-05 10:33:00,True,400.0,1725.0,kelabu,tebal,timur laut,28.0,61.0,28.0,61.0,False,False,False,abu teramati
+0463384b-5c8c-47c9-b2fa-a14c576da164,IBU,Ibu,2026-10-05 00:29:00,True,400.0,1725.0,putih hingga kelabu,sedang hingga tebal,timur laut dan timur,28.0,46.0,28.0,46.0,False,False,True,abu teramati
+09eab2b3-b179-4ac2-9948-17af5baa40d0,IBU,Ibu,2026-10-04 22:37:00,True,400.0,1725.0,putih hingga kelabu,sedang hingga tebal,timur laut dan timur,28.0,34.0,28.0,34.0,False,False,True,abu teramati
+65b80d75-d89a-4a9f-af1a-7c6f2380ec2f,IBU,Ibu,2026-10-04 18:16:00,True,500.0,1825.0,putih hingga kelabu,sedang hingga tebal,timur laut dan timur,28.0,47.0,28.0,47.0,False,False,True,abu teramati
+e3a5b0b6-68dd-4565-9d4b-0f81f89f5a53,IBU,Ibu,2026-10-04 08:20:00,False,,,,,,28.0,34.0,28.0,34.0,False,False,True,visual tidak teramati
+c5d00ef5-df40-417a-922d-76db0bb9d7bc,IBU,Ibu,2026-10-04 02:11:00,True,300.0,1625.0,kelabu,sedang,timur,28.0,39.0,28.0,39.0,False,False,False,abu teramati
+31012d4b-95db-4536-b0b9-f2389d3d1326,IBU,Ibu,2026-10-03 20:59:00,True,600.0,1925.0,kelabu,sedang,timur laut,28.0,72.0,28.0,72.0,False,False,False,abu teramati
+4d710fb8-7792-451a-a4cd-9c7d35308579,IBU,Ibu,2026-10-03 15:30:00,True,400.0,1725.0,kelabu,sedang,timur laut,28.0,42.0,28.0,42.0,False,False,False,abu teramati
+ce08bb2d-bea0-4919-9f63-bba4d8375972,IBU,Ibu,2026-10-03 10:30:00,False,,,,,,28.0,30.0,28.0,30.0,False,False,False,visual tidak teramati
+2039a1b4-a17b-42a5-bbca-3fb8c6f0201b,IBU,Ibu,2026-10-03 09:29:00,True,500.0,1825.0,kelabu,sedang,timur,28.0,51.0,28.0,51.0,False,False,False,abu teramati
+b8b28068-ccdb-4415-aa83-8dca38887b21,IBU,Ibu,2026-10-03 01:00:00,True,400.0,1725.0,kelabu,tebal,". 
+
+Letusan ini terekam di seismogram dengan amplitudo maksimum 28",28.0,47.0,28.0,47.0,False,False,False,abu teramati
+b7a647f4-8546-4a7f-82dc-93170778d00a,IBU,Ibu,2026-10-02 22:42:00,True,400.0,1725.0,kelabu,tebal,timur,28.0,52.0,28.0,52.0,False,False,False,abu teramati
+472bb31f-80ca-4969-837e-0e0cf135b0eb,IBU,Ibu,2026-10-02 21:15:00,True,400.0,1725.0,kelabu,tebal,timur,28.0,63.0,28.0,63.0,False,False,False,abu teramati
+3d5ae0be-552c-42f6-a8a4-61d2677a3922,IBU,Ibu,2026-10-02 20:08:00,True,300.0,1625.0,kelabu,tebal,timur,28.0,52.0,28.0,52.0,False,False,False,abu teramati
+d27555db-6f3a-49e7-ad0f-55259eb211d3,IBU,Ibu,2026-10-02 16:06:00,True,500.0,1825.0,kelabu,tebal,timur,28.0,60.0,28.0,60.0,False,False,False,abu teramati
+8de8fc8d-8eef-41f8-89b1-f5fe5f865cc4,IBU,Ibu,2026-10-02 15:05:00,True,300.0,1625.0,kelabu,tebal,timur,28.0,52.0,28.0,52.0,False,False,False,abu teramati
+d06b5ee4-ddf4-4b1e-ae2c-81883119b3be,IBU,Ibu,2026-10-02 11:54:00,True,400.0,1725.0,kelabu,tebal,timur laut,28.0,45.0,28.0,45.0,False,False,False,abu teramati
+0205cdc9-eb4d-48e6-8516-aa553e9620c8,IBU,Ibu,2026-10-02 11:17:00,True,400.0,1725.0,kelabu,tebal,timur laut,28.0,47.0,28.0,47.0,False,False,False,abu teramati
+8600d251-f4fc-4ffa-8a47-a8d0c424fe1a,IBU,Ibu,2026-10-02 01:28:00,True,500.0,1825.0,putih hingga kelabu,sedang hingga tebal,"timur laut, timur dan tenggara",28.0,52.0,28.0,52.0,False,False,True,abu teramati
+3ce08d49-d58f-4a9d-b29c-8bbc1d8e5a88,IBU,Ibu,2026-10-01 21:26:00,True,700.0,2025.0,putih hingga kelabu,sedang hingga tebal,timur laut dan timur,28.0,44.0,28.0,44.0,False,False,True,abu teramati
+272a4b12-b408-46f7-b196-0f2a70996402,IBU,Ibu,2026-10-01 19:02:00,True,600.0,1925.0,putih hingga kelabu,sedang hingga tebal,timur laut dan timur,28.0,135.0,28.0,135.0,False,False,True,abu teramati
+b048d7b6-6edd-4fff-bd8e-e1f940fdce58,IBU,Ibu,2026-10-01 14:10:00,True,800.0,2125.0,putih hingga kelabu,sedang hingga tebal,utara dan barat laut,28.0,52.0,28.0,52.0,False,False,True,abu teramati
+6db95dee-05f1-488a-b446-4bd35785d74c,IBU,Ibu,2026-10-01 13:47:00,True,600.0,1925.0,putih hingga kelabu,sedang hingga tebal,utara dan timur laut,28.0,40.0,28.0,40.0,False,False,True,abu teramati
+f39a8b50-fe83-4f2c-a6bc-10501ae05989,IBU,Ibu,2026-10-01 10:02:00,False,,,,,,28.0,41.0,28.0,41.0,False,False,True,visual tidak teramati
+ba42da2d-1a63-4f0d-ae09-deb859b22569,IBU,Ibu,2026-10-01 00:33:00,True,500.0,1825.0,kelabu,tebal,timur laut,28.0,51.0,28.0,51.0,False,False,False,abu teramati
+c5829154-3348-4125-8839-90fe5d8523e6,IBU,Ibu,2026-09-30 23:06:00,True,500.0,1825.0,kelabu,tebal,timur laut,28.0,57.0,28.0,57.0,False,False,False,abu teramati
+7dcac5df-020f-4348-ab35-9892ae66d4be,IBU,Ibu,2026-09-30 22:22:00,True,400.0,1725.0,kelabu,tebal,utara,28.0,53.0,28.0,53.0,False,False,False,abu teramati
+73a85a56-02af-46ee-b28e-f05dd30cbdf2,IBU,Ibu,2026-09-30 21:20:00,False,,,,,,28.0,52.0,28.0,52.0,False,False,False,visual tidak teramati
+40e578ff-e420-4c3e-942f-953586fa3671,IBU,Ibu,2026-09-30 18:16:00,False,,,,,,25.0,59.0,25.0,59.0,False,False,False,visual tidak teramati
+e35727dc-e2c8-44e6-8a40-720b19200444,IBU,Ibu,2026-09-30 16:45:00,True,200.0,1525.0,kelabu,tebal,utara,28.0,55.0,28.0,55.0,False,False,False,abu teramati
+d1aa6d21-6c05-4be1-9714-4419a0228c53,IBU,Ibu,2026-09-30 15:31:00,True,200.0,1525.0,kelabu,tebal,utara,28.0,53.0,28.0,53.0,False,False,False,abu teramati
+39b9ab46-3f4b-4930-8480-4d0a6419c6c3,IBU,Ibu,2026-09-30 14:28:00,True,400.0,1725.0,kelabu,tebal,utara,28.0,52.0,28.0,52.0,False,False,False,abu teramati
+5ff844e1-e38b-4600-a1a3-42f94eda1134,IBU,Ibu,2026-09-30 06:41:00,True,600.0,1925.0,kelabu,tebal,utara,28.0,56.0,28.0,56.0,False,False,False,abu teramati
+fe46b1b2-9492-42b6-91ef-0aa50f38cc6c,IBU,Ibu,2026-09-30 00:23:00,False,,,,,,28.0,47.0,28.0,47.0,False,False,True,visual tidak teramati
+06c70072-343a-4683-acc8-6d091d2138c5,IBU,Ibu,2026-09-29 23:49:00,False,,,,,,28.0,83.0,28.0,83.0,False,False,True,visual tidak teramati
+97005a08-4bab-47f6-a849-e12e0e5e10af,IBU,Ibu,2026-09-29 21:13:00,True,800.0,2125.0,putih hingga kelabu,sedang hingga tebal,"timur laut, timur dan tenggara",28.0,47.0,28.0,47.0,False,False,True,abu teramati
+ddfdfd05-451a-4ca9-9976-9c75537a1fba,IBU,Ibu,2026-09-29 19:22:00,False,,,,,,28.0,43.0,28.0,43.0,False,False,True,visual tidak teramati
+0fd5bcba-fee0-4367-ab61-fc1842d08ff1,IBU,Ibu,2026-09-29 12:42:00,False,,,,,,28.0,58.0,28.0,58.0,False,False,True,visual tidak teramati
+0dd58a27-4583-408b-bade-e5cb2ba1d7c7,IBU,Ibu,2026-09-29 10:46:00,False,,,,,,28.0,38.0,28.0,38.0,False,False,True,visual tidak teramati
+e446ed95-2398-488a-9247-4c4b315996a3,IBU,Ibu,2026-09-29 00:59:00,False,,,,,,28.0,75.0,28.0,75.0,False,False,False,visual tidak teramati
+cf063f7a-4af7-40f5-b048-829b22a1fecb,IBU,Ibu,2026-09-28 22:42:00,False,,,,,,28.0,48.0,28.0,48.0,False,False,False,visual tidak teramati

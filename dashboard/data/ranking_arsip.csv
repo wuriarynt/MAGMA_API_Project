@@ -1,6 +1,6 @@
 ﻿kode,nama,total_katalog,total_halaman,n_di_file_ven,selisih,status_arsip,peringkat
 SMR,Semeru,5531,369,5531,0,sesuai_katalog,1
-IBU,Ibu,4996,334,0,4996,belum_diperoleh,2
+IBU,Ibu,4996,334,570,4426,selisih_perlu_dicek,2
 LWK,Lewotobi Laki-laki,1561,105,1561,0,sesuai_katalog,3
 DUK,Dukono,772,52,771,1,selisih_perlu_dicek,4
 LEW,Ili Lewotolok,465,31,465,0,sesuai_katalog,5
