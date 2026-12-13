@@ -82,10 +82,6 @@ pasang_gaya()
 pio.templates["plotly"].layout.font = {"size": 14}
 pio.templates.default = "plotly"
 
-st.info(f"Mode arsip (snapshot): aplikasi tidak tersambung langsung ke API MAGMA. "
-        f"Status resmi diambil {var_teks}; riwayat erupsi hingga {akhir_wib:%d %b %Y}. "
-        "Sumber: MAGMA Indonesia, PVMBG. Bukan kanal peringatan resmi.", icon=":material/inventory_2:")
-
 beranda_aktif = halaman.endswith("Beranda")
 tgl = f"{akhir_wib:%d} {akhir_wib:%b %Y}"
 if beranda_aktif:
