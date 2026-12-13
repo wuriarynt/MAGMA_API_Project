@@ -157,8 +157,27 @@ def get_data(endpoint, params=None, use_cache=False, ttl_minutes=60):
         )
 
     if response.status_code == 403:
+        content_type = response.headers.get(
+            "Content-Type",
+            "tidak diketahui"
+        )
+
+        body_start = response.text[:500].lower()
+
+        if (
+            "text/html" in content_type.lower()
+            or "request rejected" in body_start
+        ):
+            raise RuntimeError(
+                "HTTP 403: Permintaan ditolak oleh sistem keamanan "
+                "atau WAF MAGMA. "
+                f"Content-Type: {content_type}. "
+                "Periksa status akses melalui pengelola API."
+            )
+
         raise RuntimeError(
-            "HTTP 403: Akses ditolak oleh server."
+            "HTTP 403: Akses ditolak oleh API. "
+            f"Content-Type: {content_type}."
         )
 
     response.raise_for_status()

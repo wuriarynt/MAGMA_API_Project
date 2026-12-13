@@ -22,7 +22,7 @@ with open(DATA_DIR / "ven_coverage.json", "r", encoding="utf-8") as file:
 # Hanya ambil gunung dengan total data lebih dari 0
 volcanoes = [
     v for v in volcanoes
-    if v["total_data"] > 0 and v["code"] != "IBU"
+    if v["total_data"] > 0
 ]
 
 print(f"Jumlah gunung yang akan diunduh: {len(volcanoes)}")
@@ -104,12 +104,13 @@ for index, volcano in enumerate(volcanoes, start=1):
             raise SystemExit(1)
 
     # Periksa jumlah data sebelum menyelesaikan file
-    if len(all_data) != total_data:
+    id_unik = {item["id"] for item in all_data}
+    if len(id_unik) != total_data:
         print(
-            f"Jumlah data tidak sesuai! "
-            f"Seharusnya {total_data}, diperoleh {len(all_data)}."
+            f"ID unik {len(id_unik)} tidak sama dengan total katalog {total_data} "
+            f"(data mentah {len(all_data)})."
         )
-        print("File sementara dipertahankan untuk pemeriksaan.")
+        print("Kemungkinan paginasi bergeser. File sementara dipertahankan.")
         raise SystemExit(1)
 
     # Ubah file sementara menjadi file final

@@ -1,0 +1,11 @@
+Cara pasang (dari folder utama proyek, yang berisi app.py):
+1. Cadangkan folder data/analisis lama (atau biarkan Git yang menyimpannya).
+2. Ekstrak ZIP ini di folder utama proyek dan pilih "Replace" bila diminta.
+3. Jalankan: streamlit run app.py, lalu uji halaman Analisis untuk Semeru, Lewotobi Laki-laki, Ibu, Marapi, Bromo.
+
+Isi:
+- src/analysis.py            halaman Analisis baru (pakai penjelasan_awam) + ringkasan_lanjutan (tetap ada)
+- src/penjelasan_awam.py     modul dari tim analisis (tidak diubah)
+- tampilan/gaya.py           footer kini memuat DISCLAIMER; Google Fonts sudah dihapus
+- data/analisis/*.csv        6 berkas hasil analisis terbaru (sudah memuat Ibu)
+- data/analisis/figures/*.png grafik untuk tombol unduh PNG dan pemeriksaan statistik
